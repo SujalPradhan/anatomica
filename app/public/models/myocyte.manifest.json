@@ -1,0 +1,473 @@
+{
+ "subject": "myocyte",
+ "parentLevel": "heartwall",
+ "scale": "Cardiac muscle cell, about 100 \u00b5m long",
+ "title": "Cardiac muscle cell",
+ "model": "/models/myocyte.glb",
+ "units": "meters",
+ "up": "y",
+ "attribution": "Procedural model by Anatomica, based on OpenStax Anatomy and Physiology 2e (CC BY 4.0)",
+ "groups": [
+  {
+   "id": "contractile",
+   "name": "Contractile apparatus",
+   "color": "#ff3b6b",
+   "description": "Myofibrils, the bundles of contractile proteins that run the length of the cell and give cardiac muscle its striated look."
+  },
+  {
+   "id": "nucleus",
+   "name": "Nuclei",
+   "color": "#9b6bff",
+   "description": "Cardiac muscle cells usually have one nucleus, and sometimes two, located near the centre of the cell."
+  },
+  {
+   "id": "energy",
+   "name": "Mitochondria",
+   "color": "#ff8a2b",
+   "description": "The organelles that make most of the ATP the cell uses. Cardiac muscle cells contain many of them."
+  },
+  {
+   "id": "membranes",
+   "name": "Membrane systems",
+   "color": "#27e0ff",
+   "description": "The sarcolemma (plasma membrane), the T-tubules that fold in from it, and the sarcoplasmic reticulum that stores calcium."
+  },
+  {
+   "id": "junctions",
+   "name": "Intercalated discs",
+   "color": "#ff5cd2",
+   "description": "The junctions that join cardiac muscle cells end to end. Each disc contains gap junctions and desmosomes."
+  },
+  {
+   "id": "neighbours",
+   "name": "Neighbouring cells",
+   "color": "#7aa2ff",
+   "description": "The cardiac muscle cells that this cell is joined to at its intercalated discs."
+  }
+ ],
+ "parts": [
+  {
+   "id": "myofibril",
+   "mesh": "myofibril",
+   "name": "Myofibril",
+   "group": "contractile",
+   "parent": null,
+   "description": "A rod-shaped bundle of contractile proteins that runs along the length of the cell. It is made of sarcomeres joined end to end, and their regular pattern produces the striations.",
+   "facts": [
+    "Made of repeating sarcomeres",
+    "Contains actin and myosin filaments"
+   ],
+   "center": [
+    0.03052,
+    0.20124,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "layer": 0,
+   "drill": "sarcomere"
+  },
+  {
+   "id": "nucleus-1",
+   "mesh": "nucleus-1",
+   "name": "Nucleus 1",
+   "group": "nucleus",
+   "parent": null,
+   "description": "One of the nuclei of this cell. Cardiac muscle cells usually have a single nucleus near the centre, and sometimes two.",
+   "facts": [
+    "Located near the centre of the cell"
+   ],
+   "center": [
+    -0.37561,
+    0.20071,
+    -0.00118
+   ],
+   "explode": [
+    -0.1437,
+    0.575,
+    -0.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "nucleus-2",
+   "mesh": "nucleus-2",
+   "name": "Nucleus 2",
+   "group": "nucleus",
+   "parent": null,
+   "description": "The second nucleus of this cell. Some cardiac muscle cells have two nuclei, both near the centre.",
+   "facts": [
+    "Located near the centre of the cell"
+   ],
+   "center": [
+    -0.03844,
+    0.20173,
+    0.00091
+   ],
+   "explode": [
+    0.1437,
+    0.575,
+    -0.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "mitochondria",
+   "mesh": "mitochondria",
+   "name": "Mitochondria",
+   "group": "energy",
+   "parent": null,
+   "description": "Organelles that make ATP by aerobic metabolism. Cardiac muscle cells contain many mitochondria, which supply the energy the heart needs to keep beating.",
+   "facts": [
+    "Packed between the myofibrils",
+    "Many more than in most other cell types"
+   ],
+   "center": [
+    -0.00606,
+    0.19697,
+    -0.00074
+   ],
+   "explode": [
+    0.0,
+    0.1437,
+    -0.6828
+   ],
+   "layer": 1
+  },
+  {
+   "id": "sarcoplasmic-reticulum",
+   "mesh": "sarcoplasmic-reticulum",
+   "name": "Sarcoplasmic reticulum",
+   "group": "membranes",
+   "parent": null,
+   "description": "A network of membrane-bound tubes wrapped around the myofibrils. It stores calcium ions and releases them to trigger contraction.",
+   "facts": [
+    "A specialised smooth endoplasmic reticulum",
+    "Releases calcium ions to start contraction"
+   ],
+   "center": [
+    0.0254,
+    0.20124,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.1437,
+    0.6828
+   ],
+   "layer": 1
+  },
+  {
+   "id": "t-tubules",
+   "mesh": "t-tubules",
+   "name": "T-tubules",
+   "group": "membranes",
+   "parent": null,
+   "description": "Narrow tubes formed by inward folds of the sarcolemma. They carry the electrical signal from the cell surface into the interior.",
+   "facts": [
+    "Continuous with the sarcolemma",
+    "Run close to the sarcoplasmic reticulum"
+   ],
+   "center": [
+    -0.27222,
+    0.20124,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.3594,
+    -0.0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "sarcolemma",
+   "mesh": "sarcolemma",
+   "name": "Sarcolemma",
+   "group": "membranes",
+   "parent": null,
+   "description": "The plasma membrane of the muscle cell. It surrounds the cell and folds inward to form the T-tubules.",
+   "facts": [
+    "Carries the electrical signal that triggers contraction"
+   ],
+   "center": [
+    0.04913,
+    0.20124,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    1.0781,
+    0.1797
+   ],
+   "layer": 3
+  },
+  {
+   "id": "intercalated-disc-a",
+   "mesh": "intercalated-disc-a",
+   "name": "Intercalated disc A",
+   "group": "junctions",
+   "parent": null,
+   "description": "A junction that joins this cell to the neighbouring cell at its left end. It holds the cells together and lets signals pass between them.",
+   "facts": [
+    "Contains gap junctions and desmosomes"
+   ],
+   "center": [
+    -0.71424,
+    0.20124,
+    -0.0
+   ],
+   "explode": [
+    -0.3234,
+    0.2516,
+    -0.0
+   ],
+   "layer": 4
+  },
+  {
+   "id": "gap-junctions-a",
+   "mesh": "gap-junctions-a",
+   "name": "Gap junctions A",
+   "group": "junctions",
+   "parent": "intercalated-disc-a",
+   "description": "Channels that connect the cytoplasm of two neighbouring cells. Ions can pass through them, so the electrical signal spreads quickly from cell to cell.",
+   "facts": [
+    "Part of the intercalated disc"
+   ],
+   "center": [
+    -0.71064,
+    0.22105,
+    0.03941
+   ],
+   "explode": [
+    -0.3234,
+    0.6109,
+    -0.0
+   ],
+   "layer": 4
+  },
+  {
+   "id": "desmosomes-a",
+   "mesh": "desmosomes-a",
+   "name": "Desmosomes A",
+   "group": "junctions",
+   "parent": "intercalated-disc-a",
+   "description": "Strong anchoring junctions that hold neighbouring cells together so they do not pull apart as the heart contracts.",
+   "facts": [
+    "Part of the intercalated disc"
+   ],
+   "center": [
+    -0.71424,
+    0.18085,
+    0.00025
+   ],
+   "explode": [
+    -0.3234,
+    0.3234,
+    0.3953
+   ],
+   "layer": 4
+  },
+  {
+   "id": "neighbour-cell-a",
+   "mesh": "neighbour-cell-a",
+   "name": "Neighbouring cell A",
+   "group": "neighbours",
+   "parent": null,
+   "description": "A neighbouring cardiac muscle cell, joined to this cell at an intercalated disc.",
+   "facts": [
+    "Cardiac muscle cells are joined end to end"
+   ],
+   "center": [
+    -1.0197,
+    0.20124,
+    -0.0
+   ],
+   "explode": [
+    -0.7115,
+    0.0,
+    -0.0
+   ],
+   "layer": 5
+  },
+  {
+   "id": "intercalated-disc-b",
+   "mesh": "intercalated-disc-b",
+   "name": "Intercalated disc B",
+   "group": "junctions",
+   "parent": null,
+   "description": "A junction that joins one branch of this cell to a neighbouring cell. It holds the cells together and lets signals pass between them.",
+   "facts": [
+    "Contains gap junctions and desmosomes"
+   ],
+   "center": [
+    0.75249,
+    0.20124,
+    -0.30022
+   ],
+   "explode": [
+    0.2508,
+    0.2516,
+    -0.1405
+   ],
+   "layer": 4
+  },
+  {
+   "id": "gap-junctions-b",
+   "mesh": "gap-junctions-b",
+   "name": "Gap junctions B",
+   "group": "junctions",
+   "parent": "intercalated-disc-b",
+   "description": "Channels that connect the cytoplasm of two neighbouring cells. Ions can pass through them, so the electrical signal spreads quickly from cell to cell.",
+   "facts": [
+    "Part of the intercalated disc"
+   ],
+   "center": [
+    0.75269,
+    0.17845,
+    -0.2842
+   ],
+   "explode": [
+    0.2508,
+    0.6109,
+    -0.1405
+   ],
+   "layer": 4
+  },
+  {
+   "id": "desmosomes-b",
+   "mesh": "desmosomes-b",
+   "name": "Desmosomes B",
+   "group": "junctions",
+   "parent": "intercalated-disc-b",
+   "description": "Strong anchoring junctions that hold neighbouring cells together so they do not pull apart as the heart contracts.",
+   "facts": [
+    "Part of the intercalated disc"
+   ],
+   "center": [
+    0.75505,
+    0.17839,
+    -0.31222
+   ],
+   "explode": [
+    0.2508,
+    0.3234,
+    0.2548
+   ],
+   "layer": 4
+  },
+  {
+   "id": "neighbour-cell-b",
+   "mesh": "neighbour-cell-b",
+   "name": "Neighbouring cell B",
+   "group": "neighbours",
+   "parent": null,
+   "description": "A neighbouring cardiac muscle cell, joined to one branch of this cell at an intercalated disc.",
+   "facts": [
+    "Cardiac muscle cells are branched"
+   ],
+   "center": [
+    1.00031,
+    0.20124,
+    -0.42763
+   ],
+   "explode": [
+    0.5518,
+    0.0,
+    -0.309
+   ],
+   "layer": 5
+  },
+  {
+   "id": "intercalated-disc-c",
+   "mesh": "intercalated-disc-c",
+   "name": "Intercalated disc C",
+   "group": "junctions",
+   "parent": null,
+   "description": "A junction that joins the other branch of this cell to a neighbouring cell. It holds the cells together and lets signals pass between them.",
+   "facts": [
+    "Contains gap junctions and desmosomes"
+   ],
+   "center": [
+    0.75249,
+    0.20124,
+    0.30022
+   ],
+   "explode": [
+    0.2508,
+    0.2516,
+    0.1405
+   ],
+   "layer": 4
+  },
+  {
+   "id": "gap-junctions-c",
+   "mesh": "gap-junctions-c",
+   "name": "Gap junctions C",
+   "group": "junctions",
+   "parent": "intercalated-disc-c",
+   "description": "Channels that connect the cytoplasm of two neighbouring cells. Ions can pass through them, so the electrical signal spreads quickly from cell to cell.",
+   "facts": [
+    "Part of the intercalated disc"
+   ],
+   "center": [
+    0.75082,
+    0.18137,
+    0.27032
+   ],
+   "explode": [
+    0.2508,
+    0.6109,
+    0.1405
+   ],
+   "layer": 4
+  },
+  {
+   "id": "desmosomes-c",
+   "mesh": "desmosomes-c",
+   "name": "Desmosomes C",
+   "group": "junctions",
+   "parent": "intercalated-disc-c",
+   "description": "Strong anchoring junctions that hold neighbouring cells together so they do not pull apart as the heart contracts.",
+   "facts": [
+    "Part of the intercalated disc"
+   ],
+   "center": [
+    0.74797,
+    0.17073,
+    0.29137
+   ],
+   "explode": [
+    0.2508,
+    0.3234,
+    0.5358
+   ],
+   "layer": 4
+  },
+  {
+   "id": "neighbour-cell-c",
+   "mesh": "neighbour-cell-c",
+   "name": "Neighbouring cell C",
+   "group": "neighbours",
+   "parent": null,
+   "description": "A neighbouring cardiac muscle cell, joined to the other branch of this cell at an intercalated disc.",
+   "facts": [
+    "Cardiac muscle cells are branched"
+   ],
+   "center": [
+    1.00031,
+    0.20124,
+    0.42763
+   ],
+   "explode": [
+    0.5518,
+    0.0,
+    0.309
+   ],
+   "layer": 5
+  }
+ ]
+}

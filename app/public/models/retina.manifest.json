@@ -1,0 +1,687 @@
+{
+ "subject": "retina",
+ "parentLevel": "eye",
+ "scale": "Retina, about 0.25 mm thick",
+ "title": "Retina",
+ "model": "/models/retina.glb",
+ "units": "meters",
+ "up": "y",
+ "attribution": "Procedural model by Anatomica, based on OpenStax Anatomy and Physiology 2e (CC BY 4.0)",
+ "groups": [
+  {
+   "id": "choroid",
+   "name": "Choroid",
+   "color": "#ff5d73",
+   "description": "The vascular layer behind the retina. Its blood vessels, including a bed of capillaries beside Bruch's membrane, supply oxygen and nutrients to the outer retina."
+  },
+  {
+   "id": "bruchs-membrane",
+   "name": "Bruch's membrane",
+   "color": "#ffe08a",
+   "description": "A thin sheet of extracellular matrix between the choroid and the retinal pigment epithelium. Nutrients and waste products pass across it."
+  },
+  {
+   "id": "rpe",
+   "name": "Retinal pigment epithelium",
+   "color": "#e08a3a",
+   "description": "A single sheet of pigmented cells under the photoreceptors. The pigment absorbs scattered light, and the cells take up the old discs shed from photoreceptor outer segments."
+  },
+  {
+   "id": "photoreceptor-layer",
+   "name": "Photoreceptor layer",
+   "color": "#ffc233",
+   "description": "The layer of rod and cone outer and inner segments. The outer segments, which detect light, point towards the pigmented epithelium, away from the incoming light."
+  },
+  {
+   "id": "outer-limiting-membrane",
+   "name": "Outer limiting membrane",
+   "color": "#f2e9a0",
+   "description": "A thin line of junctions between M\u00fcller glia and the photoreceptor inner segments, marking the border between the inner segments and the cell bodies."
+  },
+  {
+   "id": "outer-nuclear-layer",
+   "name": "Outer nuclear layer",
+   "color": "#4aa3ff",
+   "description": "The layer that holds the nuclei of the rods and cones."
+  },
+  {
+   "id": "outer-plexiform-layer",
+   "name": "Outer plexiform layer",
+   "color": "#2de2e6",
+   "description": "The layer where photoreceptor terminals form synapses with bipolar cells and horizontal cells."
+  },
+  {
+   "id": "inner-nuclear-layer",
+   "name": "Inner nuclear layer",
+   "color": "#36d39a",
+   "description": "The layer that holds the nuclei of bipolar, horizontal and amacrine cells, together with the nuclei of M\u00fcller glia."
+  },
+  {
+   "id": "inner-plexiform-layer",
+   "name": "Inner plexiform layer",
+   "color": "#b6e04a",
+   "description": "The layer where bipolar cells and amacrine cells form synapses with the dendrites of ganglion cells."
+  },
+  {
+   "id": "ganglion-cell-layer",
+   "name": "Ganglion cell layer",
+   "color": "#ff8fd0",
+   "description": "The layer that holds the cell bodies of the ganglion cells, the output neurons of the retina."
+  },
+  {
+   "id": "nerve-fibre-layer",
+   "name": "Nerve fibre layer",
+   "color": "#b07cff",
+   "description": "The layer of ganglion cell axons running across the retina towards the optic disc, where they leave the eye as the optic nerve."
+  },
+  {
+   "id": "inner-limiting-membrane",
+   "name": "Inner limiting membrane",
+   "color": "#c9e8ff",
+   "description": "The innermost boundary of the retina, formed by the end feet of M\u00fcller glia. It faces the vitreous body, where incoming light arrives."
+  }
+ ],
+ "parts": [
+  {
+   "id": "choroid",
+   "mesh": "Choroid",
+   "name": "Choroid",
+   "group": "choroid",
+   "parent": null,
+   "description": "The vascular layer behind the retina. Its blood vessels, including a bed of capillaries beside Bruch's membrane, supply oxygen and nutrients to the outer retina.",
+   "facts": [
+    "Lies between the sclera and the retina",
+    "Rich in blood vessels"
+   ],
+   "center": [
+    0.0,
+    0.07,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "bruchs-membrane",
+   "mesh": "Bruch's membrane",
+   "name": "Bruch's membrane",
+   "group": "bruchs-membrane",
+   "parent": null,
+   "description": "A thin sheet of extracellular matrix between the choroid and the retinal pigment epithelium. Nutrients and waste products pass across it.",
+   "facts": [
+    "Separates choroid from retina"
+   ],
+   "center": [
+    0.0,
+    0.155,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.19,
+    0.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "photoreceptor-layer",
+   "mesh": "Photoreceptor layer",
+   "name": "Photoreceptor layer",
+   "group": "photoreceptor-layer",
+   "parent": null,
+   "description": "The layer of rod and cone outer and inner segments. The outer segments, which detect light, point towards the pigmented epithelium, away from the incoming light.",
+   "facts": [
+    "Contains rods and cones",
+    "Light must pass through the inner retina first"
+   ],
+   "center": [
+    0.0,
+    0.41,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.57,
+    0.0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "outer-limiting-membrane",
+   "mesh": "Outer limiting membrane",
+   "name": "Outer limiting membrane",
+   "group": "outer-limiting-membrane",
+   "parent": null,
+   "description": "A thin line of junctions between M\u00fcller glia and the photoreceptor inner segments, marking the border between the inner segments and the cell bodies.",
+   "facts": [
+    "Formed by junctions with M\u00fcller glia"
+   ],
+   "center": [
+    0.0,
+    0.585,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.76,
+    0.0
+   ],
+   "layer": 4
+  },
+  {
+   "id": "outer-nuclear-layer",
+   "mesh": "Outer nuclear layer",
+   "name": "Outer nuclear layer",
+   "group": "outer-nuclear-layer",
+   "parent": null,
+   "description": "The layer that holds the nuclei of the rods and cones.",
+   "facts": [
+    "Rod nuclei far outnumber cone nuclei"
+   ],
+   "center": [
+    0.0,
+    0.68,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.95,
+    0.0
+   ],
+   "layer": 5
+  },
+  {
+   "id": "outer-plexiform-layer",
+   "mesh": "Outer plexiform layer",
+   "name": "Outer plexiform layer",
+   "group": "outer-plexiform-layer",
+   "parent": null,
+   "description": "The layer where photoreceptor terminals form synapses with bipolar cells and horizontal cells.",
+   "facts": [
+    "A synaptic layer, with few cell bodies"
+   ],
+   "center": [
+    0.0,
+    0.795,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    1.14,
+    0.0
+   ],
+   "layer": 6
+  },
+  {
+   "id": "inner-nuclear-layer",
+   "mesh": "Inner nuclear layer",
+   "name": "Inner nuclear layer",
+   "group": "inner-nuclear-layer",
+   "parent": null,
+   "description": "The layer that holds the nuclei of bipolar, horizontal and amacrine cells, together with the nuclei of M\u00fcller glia.",
+   "facts": [
+    "Home of the retinal interneurons"
+   ],
+   "center": [
+    0.0,
+    0.91,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    1.33,
+    0.0
+   ],
+   "layer": 7
+  },
+  {
+   "id": "inner-plexiform-layer",
+   "mesh": "Inner plexiform layer",
+   "name": "Inner plexiform layer",
+   "group": "inner-plexiform-layer",
+   "parent": null,
+   "description": "The layer where bipolar cells and amacrine cells form synapses with the dendrites of ganglion cells.",
+   "facts": [
+    "A synaptic layer, with few cell bodies"
+   ],
+   "center": [
+    0.0,
+    1.08,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    1.52,
+    0.0
+   ],
+   "layer": 8
+  },
+  {
+   "id": "ganglion-cell-layer",
+   "mesh": "Ganglion cell layer",
+   "name": "Ganglion cell layer",
+   "group": "ganglion-cell-layer",
+   "parent": null,
+   "description": "The layer that holds the cell bodies of the ganglion cells, the output neurons of the retina.",
+   "facts": [
+    "Ganglion cell axons form the optic nerve"
+   ],
+   "center": [
+    0.0,
+    1.21,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    1.71,
+    0.0
+   ],
+   "layer": 9
+  },
+  {
+   "id": "nerve-fibre-layer",
+   "mesh": "Nerve fibre layer",
+   "name": "Nerve fibre layer",
+   "group": "nerve-fibre-layer",
+   "parent": null,
+   "description": "The layer of ganglion cell axons running across the retina towards the optic disc, where they leave the eye as the optic nerve.",
+   "facts": [
+    "Axons run parallel to the retinal surface"
+   ],
+   "center": [
+    0.0,
+    1.285,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    1.9,
+    0.0
+   ],
+   "layer": 10
+  },
+  {
+   "id": "inner-limiting-membrane",
+   "mesh": "Inner limiting membrane",
+   "name": "Inner limiting membrane",
+   "group": "inner-limiting-membrane",
+   "parent": null,
+   "description": "The innermost boundary of the retina, formed by the end feet of M\u00fcller glia. It faces the vitreous body, where incoming light arrives.",
+   "facts": [
+    "Light enters the retina from this side"
+   ],
+   "center": [
+    0.0,
+    1.335,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    2.09,
+    0.0
+   ],
+   "layer": 11
+  },
+  {
+   "id": "rpe",
+   "mesh": "Retinal pigment epithelium",
+   "name": "Retinal pigment epithelium",
+   "group": "rpe",
+   "parent": null,
+   "description": "A single sheet of pigmented cells under the photoreceptors. The pigment absorbs scattered light, and the cells take up the old discs shed from photoreceptor outer segments.",
+   "facts": [
+    "Cells are packed with dark pigment",
+    "Takes up shed photoreceptor discs"
+   ],
+   "center": [
+    -0.0131,
+    0.21,
+    0.018
+   ],
+   "explode": [
+    0.0,
+    0.38,
+    0.0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "choroid-capillaries",
+   "mesh": "Choroid capillaries",
+   "name": "Choroid capillaries",
+   "group": "choroid",
+   "parent": "choroid",
+   "description": "Capillaries and small vessels in the choroid. They carry blood to the outer retina, which includes the photoreceptors.",
+   "facts": [
+    "Supply the outer retina"
+   ],
+   "center": [
+    0.03017,
+    0.0675,
+    -0.03009
+   ],
+   "explode": [
+    0,
+    0.0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "other-rods",
+   "mesh": "Other rods",
+   "name": "Other rods",
+   "group": "photoreceptor-layer",
+   "parent": "photoreceptor-layer",
+   "description": "Other rod outer and inner segments. Rods work in dim light and give no colour information.",
+   "facts": [
+    "Rods are used for night vision",
+    "Rods far outnumber cones in the retina"
+   ],
+   "center": [
+    -0.00213,
+    0.4225,
+    0.02112
+   ],
+   "explode": [
+    0.0,
+    0.57,
+    0.0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "other-cones",
+   "mesh": "Other cones",
+   "name": "Other cones",
+   "group": "photoreceptor-layer",
+   "parent": "photoreceptor-layer",
+   "description": "Other cone outer and inner segments in the three colour types. Cones work in bright light and give colour vision.",
+   "facts": [
+    "Cones are used in bright light",
+    "Concentrated in the fovea"
+   ],
+   "center": [
+    0.00763,
+    0.44,
+    0.03273
+   ],
+   "explode": [
+    0,
+    0.57,
+    0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "photoreceptor-nuclei",
+   "mesh": "Photoreceptor nuclei",
+   "name": "Photoreceptor nuclei",
+   "group": "outer-nuclear-layer",
+   "parent": "outer-nuclear-layer",
+   "description": "The nuclei of rods and cones, packed together in the outer nuclear layer.",
+   "facts": [
+    "Rods and cones each have one nucleus"
+   ],
+   "center": [
+    0.00645,
+    0.68033,
+    0.02999
+   ],
+   "explode": [
+    0.0,
+    0.95,
+    0.0
+   ],
+   "layer": 5
+  },
+  {
+   "id": "photoreceptor-terminals",
+   "mesh": "Photoreceptor terminals",
+   "name": "Photoreceptor terminals",
+   "group": "outer-plexiform-layer",
+   "parent": "outer-plexiform-layer",
+   "description": "The synaptic terminals of photoreceptors in the outer plexiform layer. They release glutamate onto bipolar and horizontal cells.",
+   "facts": [
+    "Rods end in spherules and cones in pedicles"
+   ],
+   "center": [
+    0.00763,
+    0.79467,
+    0.03273
+   ],
+   "explode": [
+    0.0,
+    1.14,
+    0.0
+   ],
+   "layer": 6
+  },
+  {
+   "id": "rod-cell",
+   "mesh": "Rod cell",
+   "name": "Rod cell",
+   "group": "photoreceptor-layer",
+   "parent": "photoreceptor-layer",
+   "description": "A rod photoreceptor, highlighted. Rods respond to dim light and give no colour information. Go inside to see its outer segment discs, rhodopsin and organelles.",
+   "facts": [
+    "Rods are used for night vision",
+    "Visual pigment is rhodopsin"
+   ],
+   "center": [
+    0.00011,
+    0.54882,
+    0.41962
+   ],
+   "explode": [
+    0,
+    0.67,
+    0.72
+   ],
+   "layer": 3,
+   "drill": "rod"
+  },
+  {
+   "id": "cone-s",
+   "mesh": "Cone S",
+   "name": "Cone S",
+   "group": "photoreceptor-layer",
+   "parent": "photoreceptor-layer",
+   "description": "A short-wavelength (blue) cone. Its pigment responds best to blue light.",
+   "facts": [
+    "Cones work in bright light"
+   ],
+   "center": [
+    -0.62,
+    0.55539,
+    0.3
+   ],
+   "explode": [
+    0,
+    0.67,
+    0.434
+   ],
+   "layer": 3
+  },
+  {
+   "id": "cone-m",
+   "mesh": "Cone M",
+   "name": "Cone M",
+   "group": "photoreceptor-layer",
+   "parent": "photoreceptor-layer",
+   "description": "A medium-wavelength (green) cone. Its pigment responds best to green light.",
+   "facts": [
+    "Cones work in bright light"
+   ],
+   "center": [
+    0.5,
+    0.55539,
+    0.3
+   ],
+   "explode": [
+    0,
+    0.67,
+    0.434
+   ],
+   "layer": 3
+  },
+  {
+   "id": "cone-l",
+   "mesh": "Cone L",
+   "name": "Cone L",
+   "group": "photoreceptor-layer",
+   "parent": "photoreceptor-layer",
+   "description": "A long-wavelength (red) cone. Its pigment responds best to red light.",
+   "facts": [
+    "Cones work in bright light"
+   ],
+   "center": [
+    -0.4,
+    0.55539,
+    0.18
+   ],
+   "explode": [
+    0,
+    0.67,
+    0.434
+   ],
+   "layer": 3
+  },
+  {
+   "id": "bipolar-cell",
+   "mesh": "Bipolar cell",
+   "name": "Bipolar cell",
+   "group": "inner-nuclear-layer",
+   "parent": "inner-nuclear-layer",
+   "description": "A bipolar cell. Its dendrites receive input from photoreceptors in the outer plexiform layer, and its axon passes the signal to ganglion cells in the inner plexiform layer.",
+   "facts": [
+    "Links photoreceptors to ganglion cells"
+   ],
+   "center": [
+    0.03284,
+    0.99321,
+    0.42028
+   ],
+   "explode": [
+    0,
+    1.38,
+    0.67
+   ],
+   "layer": 7
+  },
+  {
+   "id": "horizontal-cell",
+   "mesh": "Horizontal cell",
+   "name": "Horizontal cell",
+   "group": "inner-nuclear-layer",
+   "parent": "inner-nuclear-layer",
+   "description": "A horizontal cell. Its wide branches run sideways in the outer plexiform layer and link neighbouring photoreceptors and bipolar cells.",
+   "facts": [
+    "Helps sharpen contrast"
+   ],
+   "center": [
+    -0.18775,
+    0.86126,
+    0.49759
+   ],
+   "explode": [
+    -0.25,
+    1.38,
+    0.82
+   ],
+   "layer": 7
+  },
+  {
+   "id": "amacrine-cell",
+   "mesh": "Amacrine cell",
+   "name": "Amacrine cell",
+   "group": "inner-nuclear-layer",
+   "parent": "inner-nuclear-layer",
+   "description": "An amacrine cell. It sends processes sideways in the inner plexiform layer and links bipolar cells and ganglion cells.",
+   "facts": [
+    "Modulates signals before the ganglion cells"
+   ],
+   "center": [
+    0.42,
+    0.99595,
+    0.5
+   ],
+   "explode": [
+    0.3,
+    1.38,
+    0.67
+   ],
+   "layer": 7
+  },
+  {
+   "id": "ganglion-cell",
+   "mesh": "Ganglion cell",
+   "name": "Ganglion cell",
+   "group": "ganglion-cell-layer",
+   "parent": "ganglion-cell-layer",
+   "description": "A retinal ganglion cell. Its dendrites receive signals in the inner plexiform layer, and its axon runs through the nerve fibre layer towards the optic nerve.",
+   "facts": [
+    "Output neuron of the retina"
+   ],
+   "center": [
+    0.56558,
+    1.20187,
+    0.41388
+   ],
+   "explode": [
+    0.0,
+    1.76,
+    0.62
+   ],
+   "layer": 9
+  },
+  {
+   "id": "ganglion-axons",
+   "mesh": "Ganglion axons",
+   "name": "Ganglion axons",
+   "group": "nerve-fibre-layer",
+   "parent": "nerve-fibre-layer",
+   "description": "Bundles of ganglion cell axons in the nerve fibre layer, converging towards the optic nerve. They are unmyelinated inside the retina.",
+   "facts": [
+    "Together they make up the optic nerve"
+   ],
+   "center": [
+    0.00594,
+    1.285,
+    0.02
+   ],
+   "explode": [
+    0.0,
+    1.9,
+    0.0
+   ],
+   "layer": 10
+  },
+  {
+   "id": "muller-glia",
+   "mesh": "M\u00fcller glia",
+   "name": "M\u00fcller glia",
+   "group": "inner-nuclear-layer",
+   "parent": "inner-nuclear-layer",
+   "description": "M\u00fcller glia, supporting cells that span almost the whole thickness of the retina. Their end feet form the inner limiting membrane, and junctions with photoreceptors form the outer limiting membrane.",
+   "facts": [
+    "Span from the inner to the outer limiting membrane"
+   ],
+   "center": [
+    0.02905,
+    0.91306,
+    0.394
+   ],
+   "explode": [
+    0.0,
+    1.33,
+    0.62
+   ],
+   "layer": 7
+  }
+ ]
+}

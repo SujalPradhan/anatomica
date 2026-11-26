@@ -1,0 +1,457 @@
+{
+ "subject": "cortex",
+ "parentLevel": "brain",
+ "scale": "Cortical block, about 2.5 mm thick; cells enlarged for clarity",
+ "title": "Cerebral cortex",
+ "model": "/models/cortex.glb",
+ "units": "meters",
+ "up": "y",
+ "attribution": "Procedural model by Anatomica, based on OpenStax Anatomy and Physiology 2e (CC BY 4.0)",
+ "groups": [
+  {
+   "id": "meninges",
+   "name": "Pia mater",
+   "color": "#ff8fb8",
+   "description": "The thin pia mater, the innermost of the three meninges, which clings to the surface of the brain."
+  },
+  {
+   "id": "layers",
+   "name": "Cortical layers",
+   "color": "#ffe27a",
+   "description": "The six layers of the cerebral cortex, numbered I to VI from the surface inwards. They differ in the kinds of neurons they contain and in the connections they make."
+  },
+  {
+   "id": "white-matter",
+   "name": "White matter",
+   "color": "#cfc4ff",
+   "description": "Deep to the cortex, the white matter is made of myelinated axons that carry signals to and from the cortex."
+  },
+  {
+   "id": "neurons",
+   "name": "Neurons",
+   "color": "#ff5fa8",
+   "description": "Pyramidal neurons and stellate cells, shown enlarged and in small numbers. The cortex holds vastly more neurons than can be drawn."
+  },
+  {
+   "id": "glia",
+   "name": "Glial cells",
+   "color": "#35e0b0",
+   "description": "Glial cells support neurons. Astrocytes, oligodendrocytes and microglia are three types found in the central nervous system."
+  },
+  {
+   "id": "vessels",
+   "name": "Blood vessels",
+   "color": "#ff4d5e",
+   "description": "A vessel on the brain surface and the capillaries that supply the cortex with blood."
+  }
+ ],
+ "parts": [
+  {
+   "id": "white-matter",
+   "mesh": "White matter",
+   "name": "White matter",
+   "group": "white-matter",
+   "parent": null,
+   "description": "The layer beneath the cortex, made mostly of myelinated axons. It is pale because of the fatty myelin around them.",
+   "facts": [
+    "Carries signals between cortical areas and to other parts of the nervous system",
+    "Contains few neuron cell bodies"
+   ],
+   "center": [
+    -0.03201,
+    0.11976,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "layer-vi",
+   "mesh": "Layer VI: multiform layer",
+   "name": "Layer VI: multiform layer",
+   "group": "layers",
+   "parent": null,
+   "description": "The deepest layer of the cortex, containing neurons of varied shapes. Many of its neurons send axons to the thalamus.",
+   "facts": [
+    "Also called the multiform layer",
+    "Sits directly above the white matter"
+   ],
+   "center": [
+    -0.03201,
+    0.36601,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.2239,
+    -0.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "layer-v",
+   "mesh": "Layer V: internal pyramidal layer",
+   "name": "Layer V: internal pyramidal layer",
+   "group": "layers",
+   "parent": null,
+   "description": "A layer of large pyramidal neurons. Their axons leave the cortex to reach deeper brain regions and the spinal cord.",
+   "facts": [
+    "The largest pyramidal neurons of the cortex are found here",
+    "Called the internal pyramidal layer"
+   ],
+   "center": [
+    -0.03201,
+    0.63464,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.4477,
+    -0.0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "layer-iv",
+   "mesh": "Layer IV: internal granular layer",
+   "name": "Layer IV: internal granular layer",
+   "group": "layers",
+   "parent": null,
+   "description": "A layer packed with small stellate cells. It is the main layer that receives incoming signals from the thalamus.",
+   "facts": [
+    "Also called the internal granular layer",
+    "Especially thick in sensory areas"
+   ],
+   "center": [
+    -0.03201,
+    0.85849,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.6716,
+    -0.0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "layer-iii",
+   "mesh": "Layer III: external pyramidal layer",
+   "name": "Layer III: external pyramidal layer",
+   "group": "layers",
+   "parent": null,
+   "description": "A layer of medium-sized pyramidal neurons. Many of its axons link one cortical area with another.",
+   "facts": [
+    "Also called the external pyramidal layer"
+   ],
+   "center": [
+    -0.03201,
+    1.09354,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.8954,
+    -0.0
+   ],
+   "layer": 4
+  },
+  {
+   "id": "layer-ii",
+   "mesh": "Layer II: external granular layer",
+   "name": "Layer II: external granular layer",
+   "group": "layers",
+   "parent": null,
+   "description": "A thin layer of small, densely packed neurons.",
+   "facts": [
+    "Also called the external granular layer"
+   ],
+   "center": [
+    -0.03201,
+    1.3118,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    1.1193,
+    -0.0
+   ],
+   "layer": 5
+  },
+  {
+   "id": "layer-i",
+   "mesh": "Layer I: molecular layer",
+   "name": "Layer I: molecular layer",
+   "group": "layers",
+   "parent": null,
+   "description": "The outermost layer of the cortex. It has very few neuron cell bodies and is made mostly of dendrites and axons running through it.",
+   "facts": [
+    "Also called the molecular layer",
+    "Lies just beneath the pia mater"
+   ],
+   "center": [
+    -0.03201,
+    1.45731,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    1.3431,
+    -0.0
+   ],
+   "layer": 6
+  },
+  {
+   "id": "pia-mater",
+   "mesh": "Pia mater",
+   "name": "Pia mater",
+   "group": "meninges",
+   "parent": null,
+   "description": "The thinnest and innermost of the three meninges. It follows the surface of the brain closely.",
+   "facts": [
+    "Lies directly on the surface of the brain",
+    "The arachnoid mater and dura mater lie outside it"
+   ],
+   "center": [
+    -0.03201,
+    1.55469,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    1.567,
+    -0.0
+   ],
+   "layer": 7
+  },
+  {
+   "id": "surface-blood-vessel",
+   "mesh": "Surface blood vessel",
+   "name": "Surface blood vessel",
+   "group": "vessels",
+   "parent": null,
+   "description": "A blood vessel running along the brain surface above the pia mater. Smaller vessels branch from vessels like this and dive into the cortex to supply it.",
+   "facts": [
+    "Branches dive into the cortex and give rise to capillaries"
+   ],
+   "center": [
+    -0.0333,
+    1.18099,
+    0.22386
+   ],
+   "explode": [
+    0.0,
+    1.7349,
+    0.3358
+   ],
+   "layer": 8
+  },
+  {
+   "id": "pyramidal-neuron",
+   "mesh": "Pyramidal neuron",
+   "name": "Pyramidal neuron",
+   "group": "neurons",
+   "parent": "layer-v",
+   "description": "A large layer V pyramidal neuron. Its long apical dendrite climbs through the layers towards the cortical surface, and its axon descends into the white matter.",
+   "facts": [
+    "Pyramidal cells have a triangular cell body",
+    "Dendrites carry small spines that receive inputs"
+   ],
+   "center": [
+    0.05917,
+    0.86872,
+    0.23571
+   ],
+   "explode": [
+    0.0,
+    0.6156,
+    0.8395
+   ],
+   "layer": 2,
+   "drill": "neuron"
+  },
+  {
+   "id": "layer-v-pyramidal-neurons",
+   "mesh": "Layer V pyramidal neurons",
+   "name": "Layer V pyramidal neurons",
+   "group": "neurons",
+   "parent": "layer-v",
+   "description": "More pyramidal neurons of layer V, drawn smaller than the highlighted one. Like it, each has an apical dendrite pointing towards the surface and an axon heading deep.",
+   "facts": [
+    "Their axons can leave the cortex"
+   ],
+   "center": [
+    0.05101,
+    0.83271,
+    -0.03955
+   ],
+   "explode": [
+    0.0,
+    0.3918,
+    0.5596
+   ],
+   "layer": 2
+  },
+  {
+   "id": "layer-iii-pyramidal-neurons",
+   "mesh": "Layer III pyramidal neurons",
+   "name": "Layer III pyramidal neurons",
+   "group": "neurons",
+   "parent": "layer-iii",
+   "description": "Medium-sized pyramidal neurons of layer III. Their axons tend to connect one area of the cortex with other cortical areas.",
+   "facts": [
+    "Smaller than the layer V pyramidal neurons"
+   ],
+   "center": [
+    0.02501,
+    0.84885,
+    -0.02493
+   ],
+   "explode": [
+    0.0,
+    0.8395,
+    0.5596
+   ],
+   "layer": 4
+  },
+  {
+   "id": "stellate-cells",
+   "mesh": "Stellate cells",
+   "name": "Stellate cells",
+   "group": "neurons",
+   "parent": "layer-iv",
+   "description": "Small star-shaped neurons concentrated in layer IV. They receive much of the input arriving from the thalamus.",
+   "facts": [
+    "Also called granule cells in some layers",
+    "Their dendrites radiate in all directions"
+   ],
+   "center": [
+    0.03101,
+    0.84881,
+    0.05801
+   ],
+   "explode": [
+    0.0,
+    0.7275,
+    0.5596
+   ],
+   "layer": 3
+  },
+  {
+   "id": "astrocytes",
+   "mesh": "Astrocytes",
+   "name": "Astrocytes",
+   "group": "glia",
+   "parent": null,
+   "description": "Star-shaped glial cells that support neurons and help maintain the chemical environment around them. Some of their processes contact capillaries and help form the blood-brain barrier.",
+   "facts": [
+    "Support the blood-brain barrier",
+    "Star-shaped, with many fine processes"
+   ],
+   "center": [
+    -0.05004,
+    0.81854,
+    -0.00237
+   ],
+   "explode": [
+    0.8395,
+    0.3358,
+    0.6156
+   ],
+   "layer": 1
+  },
+  {
+   "id": "oligodendrocytes",
+   "mesh": "Oligodendrocytes",
+   "name": "Oligodendrocytes",
+   "group": "glia",
+   "parent": null,
+   "description": "Glial cells that make the myelin sheath around axons in the central nervous system. A single oligodendrocyte extends processes to myelinate several axons.",
+   "facts": [
+    "Produce myelin in the central nervous system",
+    "Myelin speeds up signal conduction"
+   ],
+   "center": [
+    -0.03218,
+    0.36364,
+    0.02185
+   ],
+   "explode": [
+    -0.8395,
+    0.1679,
+    0.6156
+   ],
+   "layer": 1
+  },
+  {
+   "id": "microglia",
+   "mesh": "Microglia",
+   "name": "Microglia",
+   "group": "glia",
+   "parent": null,
+   "description": "Small glial cells with fine branching processes. They act as the phagocytes of the central nervous system, clearing away debris and damaged cells.",
+   "facts": [
+    "The immune defence cells of the central nervous system"
+   ],
+   "center": [
+    -0.03122,
+    1.00927,
+    0.06391
+   ],
+   "explode": [
+    0.2239,
+    1.0074,
+    0.8395
+   ],
+   "layer": 1
+  },
+  {
+   "id": "capillaries",
+   "mesh": "Capillaries",
+   "name": "Capillaries",
+   "group": "vessels",
+   "parent": null,
+   "description": "The smallest blood vessels. Their thin walls let oxygen and nutrients pass to the surrounding nervous tissue.",
+   "facts": [
+    "Branch from larger vessels on the brain surface"
+   ],
+   "center": [
+    0.02396,
+    0.89721,
+    0.01111
+   ],
+   "explode": [
+    -0.3358,
+    0.6156,
+    0.7835
+   ],
+   "layer": 1
+  },
+  {
+   "id": "white-matter-fibres",
+   "mesh": "Myelinated axons",
+   "name": "Myelinated axons",
+   "group": "white-matter",
+   "parent": "white-matter",
+   "description": "Bundles of myelinated axons run through the white matter, carrying signals to and from the cortex.",
+   "facts": [
+    "Myelin is made by oligodendrocytes in the central nervous system"
+   ],
+   "center": [
+    -0.03195,
+    0.12379,
+    0.01643
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.6156
+   ],
+   "layer": 0
+  }
+ ]
+}

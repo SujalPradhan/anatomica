@@ -1,0 +1,1070 @@
+{
+ "subject": "head",
+ "parentLevel": "body",
+ "scale": "Head, about 24 cm tall; shown at 4 times life size",
+ "title": "Head",
+ "model": "/models/head.glb",
+ "units": "meters",
+ "up": "y",
+ "attribution": "BodyParts3D, (c) The Database Center for Life Science, licensed under CC BY 4.0 (originally CC BY-SA 2.1 Japan)",
+ "groups": [
+  {
+   "id": "skeleton",
+   "name": "Skull, jaw and teeth",
+   "color": "#EADFC2",
+   "description": "The bones of the skull and face, the mandible, the teeth and the hyoid bone."
+  },
+  {
+   "id": "brain",
+   "name": "Brain",
+   "color": "#FF7AA8",
+   "description": "The cerebral hemispheres, cerebellum and brainstem."
+  },
+  {
+   "id": "eye",
+   "name": "Eyes and optic pathway",
+   "color": "#4CC9F0",
+   "description": "The eyeballs, optic nerves and optic chiasm."
+  },
+  {
+   "id": "muscle",
+   "name": "Muscles and tongue",
+   "color": "#F0803C",
+   "description": "The extraocular muscles, the tongue and muscles of the floor of the mouth."
+  },
+  {
+   "id": "vessel",
+   "name": "Arteries",
+   "color": "#E5303F",
+   "description": "The arteries that supply the brain and eyes."
+  }
+ ],
+ "parts": [
+  {
+   "id": "frontal-bone",
+   "mesh": "frontal-bone",
+   "name": "Frontal bone",
+   "group": "skeleton",
+   "parent": null,
+   "description": "Forms the forehead and the roof of each orbit.",
+   "facts": [],
+   "center": [
+    0.0,
+    0.7079,
+    0.2224
+   ],
+   "explode": [
+    0.0,
+    0.154,
+    0.1557
+   ],
+   "layer": 3
+  },
+  {
+   "id": "parietal-bone-right",
+   "mesh": "parietal-bone-right",
+   "name": "Right parietal bone",
+   "group": "skeleton",
+   "parent": null,
+   "description": "The parietal bones form most of the roof and upper sides of the cranium.",
+   "facts": [],
+   "center": [
+    -0.1397,
+    0.7146,
+    -0.1196
+   ],
+   "explode": [
+    -0.1118,
+    0.1573,
+    -0.0837
+   ],
+   "layer": 3
+  },
+  {
+   "id": "parietal-bone-left",
+   "mesh": "parietal-bone-left",
+   "name": "Left parietal bone",
+   "group": "skeleton",
+   "parent": null,
+   "description": "The parietal bones form most of the roof and upper sides of the cranium.",
+   "facts": [],
+   "center": [
+    0.1366,
+    0.7145,
+    -0.1122
+   ],
+   "explode": [
+    0.1093,
+    0.1573,
+    -0.0785
+   ],
+   "layer": 3
+  },
+  {
+   "id": "occipital-bone",
+   "mesh": "occipital-bone",
+   "name": "Occipital bone",
+   "group": "skeleton",
+   "parent": null,
+   "description": "Forms the back and base of the skull. The spinal cord passes through its large opening, the foramen magnum.",
+   "facts": [],
+   "center": [
+    0.0002,
+    0.5309,
+    -0.1797
+   ],
+   "explode": [
+    0.0002,
+    0.0655,
+    -0.1258
+   ],
+   "layer": 3
+  },
+  {
+   "id": "temporal-bone-right",
+   "mesh": "temporal-bone-right",
+   "name": "Right temporal bone",
+   "group": "skeleton",
+   "parent": null,
+   "description": "The temporal bones form the lower sides of the skull and house the structures of the middle and inner ear.",
+   "facts": [],
+   "center": [
+    -0.1708,
+    0.4606,
+    -0.0082
+   ],
+   "explode": [
+    -0.1366,
+    0.0303,
+    -0.0057
+   ],
+   "layer": 3
+  },
+  {
+   "id": "temporal-bone-left",
+   "mesh": "temporal-bone-left",
+   "name": "Left temporal bone",
+   "group": "skeleton",
+   "parent": null,
+   "description": "The temporal bones form the lower sides of the skull and house the structures of the middle and inner ear.",
+   "facts": [],
+   "center": [
+    0.171,
+    0.4603,
+    -0.0085
+   ],
+   "explode": [
+    0.1368,
+    0.0302,
+    -0.0059
+   ],
+   "layer": 3
+  },
+  {
+   "id": "sphenoid-bone",
+   "mesh": "sphenoid-bone",
+   "name": "Sphenoid bone",
+   "group": "skeleton",
+   "parent": null,
+   "description": "A bat-shaped bone in the base of the skull that meets all the other cranial bones.",
+   "facts": [],
+   "center": [
+    0.0002,
+    0.461,
+    0.1253
+   ],
+   "explode": [
+    0.0002,
+    0.0305,
+    0.0877
+   ],
+   "layer": 3
+  },
+  {
+   "id": "ethmoid-bone",
+   "mesh": "ethmoid-bone",
+   "name": "Ethmoid bone",
+   "group": "skeleton",
+   "parent": null,
+   "description": "Forms part of the nasal cavity, the medial wall of each orbit and part of the floor of the cranial cavity.",
+   "facts": [],
+   "center": [
+    0.0001,
+    0.4656,
+    0.2284
+   ],
+   "explode": [
+    0.0001,
+    0.0328,
+    0.1599
+   ],
+   "layer": 3
+  },
+  {
+   "id": "maxilla-right",
+   "mesh": "maxilla-right",
+   "name": "Right maxilla",
+   "group": "skeleton",
+   "parent": null,
+   "description": "The maxillae form the upper jaw and hold the upper teeth.",
+   "facts": [],
+   "center": [
+    -0.0931,
+    0.401,
+    0.2811
+   ],
+   "explode": [
+    -0.0745,
+    0.0005,
+    0.1968
+   ],
+   "layer": 3
+  },
+  {
+   "id": "maxilla-left",
+   "mesh": "maxilla-left",
+   "name": "Left maxilla",
+   "group": "skeleton",
+   "parent": null,
+   "description": "The maxillae form the upper jaw and hold the upper teeth.",
+   "facts": [],
+   "center": [
+    0.0882,
+    0.4009,
+    0.2737
+   ],
+   "explode": [
+    0.0705,
+    0.0005,
+    0.1916
+   ],
+   "layer": 3
+  },
+  {
+   "id": "zygomatic-bone-right",
+   "mesh": "zygomatic-bone-right",
+   "name": "Right zygomatic bone",
+   "group": "skeleton",
+   "parent": null,
+   "description": "The cheekbone; it forms part of the lateral wall and floor of the orbit.",
+   "facts": [],
+   "center": [
+    -0.193,
+    0.4409,
+    0.2208
+   ],
+   "explode": [
+    -0.1544,
+    0.0204,
+    0.1545
+   ],
+   "layer": 3
+  },
+  {
+   "id": "zygomatic-bone-left",
+   "mesh": "zygomatic-bone-left",
+   "name": "Left zygomatic bone",
+   "group": "skeleton",
+   "parent": null,
+   "description": "The cheekbone; it forms part of the lateral wall and floor of the orbit.",
+   "facts": [],
+   "center": [
+    0.1929,
+    0.4413,
+    0.2205
+   ],
+   "explode": [
+    0.1543,
+    0.0206,
+    0.1544
+   ],
+   "layer": 3
+  },
+  {
+   "id": "small-facial-bones",
+   "mesh": "small-facial-bones",
+   "name": "Nasal, lacrimal, palatine and vomer bones",
+   "group": "skeleton",
+   "parent": null,
+   "description": "The small bones of the face that form the bridge of the nose, the nasal septum, the hard palate and the medial orbit.",
+   "facts": [],
+   "center": [
+    -0.0001,
+    0.4137,
+    0.2426
+   ],
+   "explode": [
+    -0.0,
+    0.0068,
+    0.1698
+   ],
+   "layer": 3
+  },
+  {
+   "id": "mandible",
+   "mesh": "mandible",
+   "name": "Mandible",
+   "group": "skeleton",
+   "parent": null,
+   "description": "The lower jaw, the only movable bone of the skull.",
+   "facts": [],
+   "center": [
+    0.0001,
+    0.2617,
+    0.1817
+   ],
+   "explode": [
+    0,
+    -0.32,
+    0.2
+   ],
+   "layer": 3
+  },
+  {
+   "id": "teeth",
+   "mesh": "teeth",
+   "name": "Teeth",
+   "group": "skeleton",
+   "parent": null,
+   "description": "The upper and lower teeth cut and grind food during chewing.",
+   "facts": [],
+   "center": [
+    0.0001,
+    0.2297,
+    0.2737
+   ],
+   "explode": [
+    0,
+    -0.15,
+    0.4
+   ],
+   "layer": 3
+  },
+  {
+   "id": "hyoid-bone",
+   "mesh": "hyoid-bone",
+   "name": "Hyoid bone",
+   "group": "skeleton",
+   "parent": null,
+   "description": "A U-shaped bone in the neck that does not articulate directly with any other bone.",
+   "facts": [],
+   "center": [
+    0.0002,
+    0.1327,
+    0.1013
+   ],
+   "explode": [
+    0,
+    -0.3,
+    0.0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "cerebral-hemisphere-right",
+   "mesh": "cerebral-hemisphere-right",
+   "name": "Right cerebral hemisphere",
+   "group": "brain",
+   "parent": null,
+   "description": "The largest part of the brain. Each hemisphere mainly controls the opposite side of the body.",
+   "facts": [],
+   "center": [
+    -0.1425,
+    0.6943,
+    -0.0268
+   ],
+   "explode": [
+    -0.114,
+    0.4777,
+    -0.0188
+   ],
+   "layer": 0,
+   "drill": "brain"
+  },
+  {
+   "id": "cerebral-hemisphere-left",
+   "mesh": "cerebral-hemisphere-left",
+   "name": "Left cerebral hemisphere",
+   "group": "brain",
+   "parent": null,
+   "description": "The largest part of the brain. Each hemisphere mainly controls the opposite side of the body.",
+   "facts": [],
+   "center": [
+    0.1421,
+    0.6943,
+    -0.027
+   ],
+   "explode": [
+    0.1137,
+    0.4777,
+    -0.0189
+   ],
+   "layer": 0,
+   "drill": "brain"
+  },
+  {
+   "id": "cerebellum",
+   "mesh": "cerebellum",
+   "name": "Cerebellum",
+   "group": "brain",
+   "parent": null,
+   "description": "Coordinates movement and helps maintain balance and posture.",
+   "facts": [],
+   "center": [
+    0.0001,
+    0.4619,
+    -0.1844
+   ],
+   "explode": [
+    0.0001,
+    0.3847,
+    -0.3791
+   ],
+   "layer": 0,
+   "drill": "brain"
+  },
+  {
+   "id": "brainstem",
+   "mesh": "brainstem",
+   "name": "Brainstem",
+   "group": "brain",
+   "parent": null,
+   "description": "Made of the midbrain, pons and medulla oblongata. It connects the brain to the spinal cord.",
+   "facts": [],
+   "center": [
+    0.0001,
+    0.4264,
+    -0.0492
+   ],
+   "explode": [
+    0.0,
+    0.2206,
+    -0.0845
+   ],
+   "layer": 0,
+   "drill": "brain"
+  },
+  {
+   "id": "eyeball-right",
+   "mesh": "eyeball-right",
+   "name": "Right eyeball",
+   "group": "eye",
+   "parent": null,
+   "description": "Sits in the bony orbit and focuses light onto the retina.",
+   "facts": [],
+   "center": [
+    -0.1192,
+    0.4787,
+    0.2641
+   ],
+   "explode": [
+    -0.25,
+    0,
+    0.45
+   ],
+   "layer": 1,
+   "drill": "eye"
+  },
+  {
+   "id": "eyeball-left",
+   "mesh": "eyeball-left",
+   "name": "Left eyeball",
+   "group": "eye",
+   "parent": null,
+   "description": "Sits in the bony orbit and focuses light onto the retina.",
+   "facts": [],
+   "center": [
+    0.1193,
+    0.4787,
+    0.2641
+   ],
+   "explode": [
+    0.25,
+    0,
+    0.45
+   ],
+   "layer": 1,
+   "drill": "eye"
+  },
+  {
+   "id": "optic-nerve-right",
+   "mesh": "optic-nerve-right",
+   "name": "Right optic nerve",
+   "group": "eye",
+   "parent": null,
+   "description": "Carries visual signals from the retina to the brain.",
+   "facts": [],
+   "center": [
+    -0.0665,
+    0.5314,
+    0.1622
+   ],
+   "explode": [
+    -0.1,
+    0.1,
+    0.35
+   ],
+   "layer": 1
+  },
+  {
+   "id": "optic-nerve-left",
+   "mesh": "optic-nerve-left",
+   "name": "Left optic nerve",
+   "group": "eye",
+   "parent": null,
+   "description": "Carries visual signals from the retina to the brain.",
+   "facts": [],
+   "center": [
+    0.0667,
+    0.5314,
+    0.1621
+   ],
+   "explode": [
+    0.1,
+    0.1,
+    0.35
+   ],
+   "layer": 1
+  },
+  {
+   "id": "optic-chiasm",
+   "mesh": "optic-chiasm",
+   "name": "Optic chiasm",
+   "group": "eye",
+   "parent": null,
+   "description": "Where the optic nerves meet and fibres from the nasal half of each retina cross to the opposite side.",
+   "facts": [],
+   "center": [
+    -0.0,
+    0.5662,
+    0.0754
+   ],
+   "explode": [
+    0,
+    0.15,
+    0.3
+   ],
+   "layer": 1
+  },
+  {
+   "id": "superior-rectus-right",
+   "mesh": "superior-rectus-right",
+   "name": "Right superior rectus",
+   "group": "muscle",
+   "parent": null,
+   "description": "Raises the eye.",
+   "facts": [],
+   "center": [
+    -0.0988,
+    0.5232,
+    0.2197
+   ],
+   "explode": [
+    -0.2214,
+    0.0623,
+    0.4278
+   ],
+   "layer": 1
+  },
+  {
+   "id": "inferior-rectus-right",
+   "mesh": "inferior-rectus-right",
+   "name": "Right inferior rectus",
+   "group": "muscle",
+   "parent": null,
+   "description": "Lowers the eye.",
+   "facts": [],
+   "center": [
+    -0.0954,
+    0.4686,
+    0.2124
+   ],
+   "explode": [
+    -0.2167,
+    -0.0141,
+    0.4242
+   ],
+   "layer": 1
+  },
+  {
+   "id": "medial-rectus-right",
+   "mesh": "medial-rectus-right",
+   "name": "Right medial rectus",
+   "group": "muscle",
+   "parent": null,
+   "description": "Turns the eye toward the nose.",
+   "facts": [],
+   "center": [
+    -0.0675,
+    0.4913,
+    0.2186
+   ],
+   "explode": [
+    -0.1777,
+    0.0176,
+    0.4272
+   ],
+   "layer": 1
+  },
+  {
+   "id": "lateral-rectus-right",
+   "mesh": "lateral-rectus-right",
+   "name": "Right lateral rectus",
+   "group": "muscle",
+   "parent": null,
+   "description": "Turns the eye away from the nose.",
+   "facts": [],
+   "center": [
+    -0.1209,
+    0.4942,
+    0.21
+   ],
+   "explode": [
+    -0.2524,
+    0.0217,
+    0.4229
+   ],
+   "layer": 1
+  },
+  {
+   "id": "superior-oblique-right",
+   "mesh": "superior-oblique-right",
+   "name": "Right superior oblique",
+   "group": "muscle",
+   "parent": null,
+   "description": "Rotates the eye downward and outward.",
+   "facts": [],
+   "center": [
+    -0.1038,
+    0.5224,
+    0.2295
+   ],
+   "explode": [
+    -0.2284,
+    0.0612,
+    0.4327
+   ],
+   "layer": 1
+  },
+  {
+   "id": "inferior-oblique-right",
+   "mesh": "inferior-oblique-right",
+   "name": "Right inferior oblique",
+   "group": "muscle",
+   "parent": null,
+   "description": "Rotates the eye upward and outward.",
+   "facts": [],
+   "center": [
+    -0.1115,
+    0.4517,
+    0.2679
+   ],
+   "explode": [
+    -0.2393,
+    -0.0378,
+    0.4519
+   ],
+   "layer": 1
+  },
+  {
+   "id": "superior-rectus-left",
+   "mesh": "superior-rectus-left",
+   "name": "Left superior rectus",
+   "group": "muscle",
+   "parent": null,
+   "description": "Raises the eye.",
+   "facts": [],
+   "center": [
+    0.0989,
+    0.5232,
+    0.2197
+   ],
+   "explode": [
+    0.2215,
+    0.0623,
+    0.4278
+   ],
+   "layer": 1
+  },
+  {
+   "id": "inferior-rectus-left",
+   "mesh": "inferior-rectus-left",
+   "name": "Left inferior rectus",
+   "group": "muscle",
+   "parent": null,
+   "description": "Lowers the eye.",
+   "facts": [],
+   "center": [
+    0.0955,
+    0.4686,
+    0.2125
+   ],
+   "explode": [
+    0.2167,
+    -0.0141,
+    0.4242
+   ],
+   "layer": 1
+  },
+  {
+   "id": "medial-rectus-left",
+   "mesh": "medial-rectus-left",
+   "name": "Left medial rectus",
+   "group": "muscle",
+   "parent": null,
+   "description": "Turns the eye toward the nose.",
+   "facts": [],
+   "center": [
+    0.0676,
+    0.4912,
+    0.2186
+   ],
+   "explode": [
+    0.1777,
+    0.0176,
+    0.4272
+   ],
+   "layer": 1
+  },
+  {
+   "id": "lateral-rectus-left",
+   "mesh": "lateral-rectus-left",
+   "name": "Left lateral rectus",
+   "group": "muscle",
+   "parent": null,
+   "description": "Turns the eye away from the nose.",
+   "facts": [],
+   "center": [
+    0.121,
+    0.4941,
+    0.21
+   ],
+   "explode": [
+    0.2524,
+    0.0216,
+    0.4229
+   ],
+   "layer": 1
+  },
+  {
+   "id": "superior-oblique-left",
+   "mesh": "superior-oblique-left",
+   "name": "Left superior oblique",
+   "group": "muscle",
+   "parent": null,
+   "description": "Rotates the eye downward and outward.",
+   "facts": [],
+   "center": [
+    0.1038,
+    0.5224,
+    0.2296
+   ],
+   "explode": [
+    0.2284,
+    0.0612,
+    0.4327
+   ],
+   "layer": 1
+  },
+  {
+   "id": "inferior-oblique-left",
+   "mesh": "inferior-oblique-left",
+   "name": "Left inferior oblique",
+   "group": "muscle",
+   "parent": null,
+   "description": "Rotates the eye upward and outward.",
+   "facts": [],
+   "center": [
+    0.1116,
+    0.4517,
+    0.2679
+   ],
+   "explode": [
+    0.2393,
+    -0.0378,
+    0.4519
+   ],
+   "layer": 1
+  },
+  {
+   "id": "tongue",
+   "mesh": "tongue",
+   "name": "Tongue",
+   "group": "muscle",
+   "parent": null,
+   "description": "A muscular organ used in tasting, chewing, swallowing and speech.",
+   "facts": [],
+   "center": [
+    0.0003,
+    0.1917,
+    0.2151
+   ],
+   "explode": [
+    0,
+    -0.25,
+    0.35
+   ],
+   "layer": 2
+  },
+  {
+   "id": "mylohyoid-right",
+   "mesh": "mylohyoid-right",
+   "name": "Right mylohyoid",
+   "group": "muscle",
+   "parent": null,
+   "description": "Forms the muscular floor of the mouth.",
+   "facts": [],
+   "center": [
+    -0.052,
+    0.1815,
+    0.2164
+   ],
+   "explode": [
+    -0.0208,
+    -0.3637,
+    0.2866
+   ],
+   "layer": 2
+  },
+  {
+   "id": "mylohyoid-left",
+   "mesh": "mylohyoid-left",
+   "name": "Left mylohyoid",
+   "group": "muscle",
+   "parent": null,
+   "description": "Forms the muscular floor of the mouth.",
+   "facts": [],
+   "center": [
+    0.0523,
+    0.1814,
+    0.2163
+   ],
+   "explode": [
+    0.0209,
+    -0.3637,
+    0.2865
+   ],
+   "layer": 2
+  },
+  {
+   "id": "geniohyoid",
+   "mesh": "geniohyoid",
+   "name": "Geniohyoid",
+   "group": "muscle",
+   "parent": null,
+   "description": "A narrow muscle above the mylohyoid that runs from the chin to the hyoid bone.",
+   "facts": [],
+   "center": [
+    0.0,
+    0.1263,
+    0.2167
+   ],
+   "explode": [
+    0.0,
+    -0.3747,
+    0.2867
+   ],
+   "layer": 2
+  },
+  {
+   "id": "digastric-right",
+   "mesh": "digastric-right",
+   "name": "Right digastric",
+   "group": "muscle",
+   "parent": null,
+   "description": "Has two bellies; it helps open the mouth and raises the hyoid bone.",
+   "facts": [],
+   "center": [
+    -0.1202,
+    0.2538,
+    0.1037
+   ],
+   "explode": [
+    -0.0481,
+    -0.3492,
+    0.2415
+   ],
+   "layer": 2
+  },
+  {
+   "id": "digastric-left",
+   "mesh": "digastric-left",
+   "name": "Left digastric",
+   "group": "muscle",
+   "parent": null,
+   "description": "Has two bellies; it helps open the mouth and raises the hyoid bone.",
+   "facts": [],
+   "center": [
+    0.1201,
+    0.2536,
+    0.1037
+   ],
+   "explode": [
+    0.0481,
+    -0.3493,
+    0.2415
+   ],
+   "layer": 2
+  },
+  {
+   "id": "internal-carotid-right",
+   "mesh": "internal-carotid-right",
+   "name": "Right internal carotid artery",
+   "group": "vessel",
+   "parent": null,
+   "description": "Supplies the brain and, through the ophthalmic artery, the eye.",
+   "facts": [],
+   "center": [
+    -0.0919,
+    0.3508,
+    0.0715
+   ],
+   "explode": [
+    -0.0735,
+    -0.0297,
+    -0.25
+   ],
+   "layer": 1
+  },
+  {
+   "id": "internal-carotid-left",
+   "mesh": "internal-carotid-left",
+   "name": "Left internal carotid artery",
+   "group": "vessel",
+   "parent": null,
+   "description": "Supplies the brain and, through the ophthalmic artery, the eye.",
+   "facts": [],
+   "center": [
+    0.0972,
+    0.3508,
+    0.0715
+   ],
+   "explode": [
+    0.0778,
+    -0.0297,
+    -0.25
+   ],
+   "layer": 1
+  },
+  {
+   "id": "vertebral-artery-right",
+   "mesh": "vertebral-artery-right",
+   "name": "Right vertebral artery",
+   "group": "vessel",
+   "parent": null,
+   "description": "Runs up the neck to supply the brainstem and cerebellum.",
+   "facts": [],
+   "center": [
+    -0.0638,
+    0.2151,
+    -0.0547
+   ],
+   "explode": [
+    -0.0511,
+    -0.084,
+    -0.3383
+   ],
+   "layer": 1
+  },
+  {
+   "id": "vertebral-artery-left",
+   "mesh": "vertebral-artery-left",
+   "name": "Left vertebral artery",
+   "group": "vessel",
+   "parent": null,
+   "description": "Runs up the neck to supply the brainstem and cerebellum.",
+   "facts": [],
+   "center": [
+    0.0692,
+    0.2151,
+    -0.0547
+   ],
+   "explode": [
+    0.0553,
+    -0.084,
+    -0.3383
+   ],
+   "layer": 1
+  },
+  {
+   "id": "basilar-artery",
+   "mesh": "basilar-artery",
+   "name": "Basilar artery",
+   "group": "vessel",
+   "parent": null,
+   "description": "Formed by the two vertebral arteries; it runs along the front of the brainstem.",
+   "facts": [],
+   "center": [
+    0.0007,
+    0.4761,
+    0.0178
+   ],
+   "explode": [
+    0.0005,
+    0.0205,
+    -0.2875
+   ],
+   "layer": 1
+  },
+  {
+   "id": "ophthalmic-artery-right",
+   "mesh": "ophthalmic-artery-right",
+   "name": "Right ophthalmic artery",
+   "group": "vessel",
+   "parent": null,
+   "description": "A branch of the internal carotid artery that supplies the eye.",
+   "facts": [],
+   "center": [
+    -0.0455,
+    0.5529,
+    0.207
+   ],
+   "explode": [
+    -0.0364,
+    0.0512,
+    -0.1551
+   ],
+   "layer": 1
+  },
+  {
+   "id": "ophthalmic-artery-left",
+   "mesh": "ophthalmic-artery-left",
+   "name": "Left ophthalmic artery",
+   "group": "vessel",
+   "parent": null,
+   "description": "A branch of the internal carotid artery that supplies the eye.",
+   "facts": [],
+   "center": [
+    0.0508,
+    0.5529,
+    0.207
+   ],
+   "explode": [
+    0.0406,
+    0.0512,
+    -0.1551
+   ],
+   "layer": 1
+  },
+  {
+   "id": "cerebral-arteries",
+   "mesh": "cerebral-arteries",
+   "name": "Cerebral and cerebellar arteries",
+   "group": "vessel",
+   "parent": null,
+   "description": "The branches that spread over the brain and cerebellum.",
+   "facts": [],
+   "center": [
+    0.0027,
+    0.5993,
+    -0.0267
+   ],
+   "explode": [
+    0.0021,
+    0.0697,
+    -0.3187
+   ],
+   "layer": 1
+  }
+ ]
+}

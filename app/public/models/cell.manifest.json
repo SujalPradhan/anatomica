@@ -1,0 +1,1715 @@
+{
+ "subject": "cell",
+ "title": "Plant cell",
+ "model": "/models/cell.glb",
+ "units": "meters",
+ "up": "y",
+ "attribution": "Procedural model built for this app. Not to scale.",
+ "groups": [
+  {
+   "id": "envelope",
+   "name": "Cell envelope",
+   "color": "#9fe870",
+   "description": "The outer boundary of the cell: a rigid cellulose cell wall outside a selectively permeable plasma membrane, crossed by plasmodesmata. The cell wall and plasmodesmata are found only in plant cells, not in animal cells."
+  },
+  {
+   "id": "nucleus",
+   "name": "Nucleus",
+   "color": "#9b7bff",
+   "description": "The control centre of the cell. A double-membrane envelope with pores surrounds the nucleoplasm, which holds the nucleolus and the chromatin (DNA with proteins). Plant and animal cells both have one nucleus."
+  },
+  {
+   "id": "endomembrane",
+   "name": "Endomembrane system",
+   "color": "#3b82ff",
+   "description": "The membrane factory and delivery network: rough and smooth endoplasmic reticulum, the Golgi apparatus and the vesicles that shuttle material between them and out to the plasma membrane. Animal cells share this system and also contain lysosomes, which are not shown here."
+  },
+  {
+   "id": "energy",
+   "name": "Energy organelles",
+   "color": "#ff8a3d",
+   "description": "Mitochondria release energy from food molecules as ATP in cell respiration. Chloroplasts capture light energy and build sugars in photosynthesis. Chloroplasts are found only in plants and algae; animal cells have mitochondria but no chloroplasts."
+  },
+  {
+   "id": "storage",
+   "name": "Storage and recycling",
+   "color": "#4cc3ff",
+   "description": "The large central vacuole with its membrane (the tonoplast), peroxisomes and starch granules. A large central vacuole and starch storage are typical of plant cells; animal cells store carbohydrate as glycogen and have only small vacuoles, if any."
+  },
+  {
+   "id": "cytoskeleton",
+   "name": "Cytoskeleton",
+   "color": "#ffd23f",
+   "description": "A network of protein filaments that supports the cell, moves organelles and guides growth. Microtubules and actin filaments are shown as representative examples. Centrioles, which help organise cell division in animal cells, are absent from most plant cells and are not modelled."
+  },
+  {
+   "id": "cytoplasm",
+   "name": "Cytoplasm",
+   "color": "#f6c9a1",
+   "description": "The jelly-like cytosol that fills the space between the plasma membrane and the organelles, plus the free ribosomes within it. It is drawn here as a floor so the organelles above it stay visible."
+  }
+ ],
+ "parts": [
+  {
+   "id": "nucleus",
+   "mesh": "",
+   "name": "Nucleus",
+   "group": "nucleus",
+   "parent": null,
+   "description": "The nucleus stores the cell's DNA and controls its activities. It is shown cut open so the inside is visible.",
+   "facts": [
+    "Surrounded by a double membrane",
+    "Holds the genetic information as DNA"
+   ],
+   "center": [
+    0.19946,
+    0.26806,
+    0.12072
+   ],
+   "explode": [
+    0.0772,
+    0.2825,
+    0.0463
+   ],
+   "layer": 0
+  },
+  {
+   "id": "golgi-apparatus",
+   "mesh": "",
+   "name": "Golgi apparatus",
+   "group": "endomembrane",
+   "parent": null,
+   "description": "A stack of flat membrane sacs called cisternae. It modifies, sorts and packages proteins and lipids that arrive from the ER.",
+   "facts": [
+    "The side facing the ER is the cis face; the shipping side is the trans face",
+    "In plant cells it also makes some of the materials used to build the cell wall"
+   ],
+   "center": [
+    -0.03171,
+    0.18867,
+    0.33341
+   ],
+   "explode": [
+    -0.0154,
+    0.13,
+    0.1693
+   ],
+   "layer": 2
+  },
+  {
+   "id": "mitochondrion-1",
+   "mesh": "",
+   "name": "Mitochondrion 1",
+   "group": "energy",
+   "parent": null,
+   "description": "A mitochondrion cut open to show its layers. Mitochondria release usable energy as ATP from food molecules in cell respiration.",
+   "facts": [
+    "Present in plant and animal cells",
+    "Has its own small circular DNA"
+   ],
+   "center": [
+    0.12053,
+    0.10469,
+    0.38531
+   ],
+   "explode": [
+    0.0565,
+    0.1175,
+    0.1814
+   ],
+   "layer": 1
+  },
+  {
+   "id": "mitochondrion-2",
+   "mesh": "",
+   "name": "Mitochondrion 2",
+   "group": "energy",
+   "parent": null,
+   "description": "A second mitochondrion cut open to show its layers. Cells that need more energy tend to have more mitochondria.",
+   "facts": [
+    "Present in plant and animal cells",
+    "Divides by splitting in two"
+   ],
+   "center": [
+    0.03506,
+    0.12024,
+    -0.00109
+   ],
+   "explode": [
+    0.1344,
+    0.1175,
+    0.1344
+   ],
+   "layer": 1
+  },
+  {
+   "id": "chloroplast-1",
+   "mesh": "",
+   "name": "Chloroplast 1",
+   "group": "energy",
+   "parent": null,
+   "description": "A chloroplast cut open to show its layers. Chloroplasts carry out photosynthesis, turning light energy into chemical energy stored in sugars. This organelle is found only in plants and algae.",
+   "facts": [
+    "Plant-only organelle; animal cells have none",
+    "Has its own small circular DNA"
+   ],
+   "center": [
+    0.29954,
+    0.10992,
+    0.30011
+   ],
+   "explode": [
+    0.1344,
+    0.135,
+    0.1344
+   ],
+   "layer": 1
+  },
+  {
+   "id": "chloroplast-2",
+   "mesh": "",
+   "name": "Chloroplast 2",
+   "group": "energy",
+   "parent": null,
+   "description": "A second chloroplast cut open to show its layers. Cells in the green parts of a plant, especially leaves, contain many chloroplasts.",
+   "facts": [
+    "Plant-only organelle; animal cells have none",
+    "Gives plants their green colour through chlorophyll"
+   ],
+   "center": [
+    0.31956,
+    0.10987,
+    -0.03046
+   ],
+   "explode": [
+    0.1892,
+    0.135,
+    -0.0177
+   ],
+   "layer": 1
+  },
+  {
+   "id": "cell-wall",
+   "mesh": "Cell wall",
+   "name": "Cell wall",
+   "group": "envelope",
+   "parent": null,
+   "description": "A rigid outer layer made mainly of cellulose fibres that lies outside the plasma membrane. It gives the plant cell its fixed shape and stops the cell bursting when water pushes in.",
+   "facts": [
+    "Plant-only structure; animal cells have none",
+    "Made mainly of cellulose",
+    "Fully permeable to water and small molecules"
+   ],
+   "center": [
+    -0.00015,
+    0.3098,
+    3e-05
+   ],
+   "explode": [
+    -0.36,
+    0.78,
+    -0.36
+   ],
+   "layer": 5
+  },
+  {
+   "id": "plasma-membrane",
+   "mesh": "Plasma membrane",
+   "name": "Plasma membrane",
+   "group": "envelope",
+   "parent": null,
+   "description": "A thin, flexible layer of phospholipids and proteins just inside the cell wall. It controls which substances enter and leave the cell.",
+   "facts": [
+    "Selectively permeable",
+    "Embedded proteins act as channels, pumps and carriers",
+    "Found in every cell, plant or animal"
+   ],
+   "center": [
+    4e-05,
+    0.3099,
+    0.00016
+   ],
+   "explode": [
+    -0.19,
+    0.56,
+    -0.19
+   ],
+   "layer": 4
+  },
+  {
+   "id": "plasmodesmata",
+   "mesh": "Plasmodesmata",
+   "name": "Plasmodesmata",
+   "group": "envelope",
+   "parent": null,
+   "description": "Tiny channels that pass through the cell wall and link the cytoplasm of neighbouring plant cells. Water, small molecules and signals can move between cells through them. A few are shown as a representative set.",
+   "facts": [
+    "Plant-only structure; animal cells use gap junctions instead",
+    "Lined by the plasma membrane",
+    "A thin strand of ER runs through each channel"
+   ],
+   "center": [
+    -0.15019,
+    0.2924,
+    -0.09497
+   ],
+   "explode": [
+    -0.36,
+    0.78,
+    -0.36
+   ],
+   "layer": 5
+  },
+  {
+   "id": "nuclear-envelope-outer-membrane",
+   "mesh": "Nuclear envelope - outer membrane",
+   "name": "Nuclear envelope - outer membrane",
+   "group": "nucleus",
+   "parent": "nucleus",
+   "description": "The outer layer of the double membrane around the nucleus. It is continuous with the rough ER and can carry ribosomes on its outer face.",
+   "facts": [
+    "Continuous with the endoplasmic reticulum",
+    "Separated from the inner membrane by a narrow gap"
+   ],
+   "center": [
+    0.2006,
+    0.26947,
+    0.12063
+   ],
+   "explode": [
+    0.0772,
+    0.39,
+    0.0463
+   ],
+   "layer": 2
+  },
+  {
+   "id": "nuclear-envelope-inner-membrane",
+   "mesh": "Nuclear envelope - inner membrane",
+   "name": "Nuclear envelope - inner membrane",
+   "group": "nucleus",
+   "parent": "nucleus",
+   "description": "The inner layer of the nuclear envelope, facing the nucleoplasm. A meshwork of proteins called the nuclear lamina lines it and supports the shape of the nucleus.",
+   "facts": [
+    "Forms the second membrane of the double envelope",
+    "Lined by the nuclear lamina"
+   ],
+   "center": [
+    0.20055,
+    0.26952,
+    0.12057
+   ],
+   "explode": [
+    0.0772,
+    0.3,
+    0.0463
+   ],
+   "layer": 1
+  },
+  {
+   "id": "nuclear-pores",
+   "mesh": "Nuclear pores",
+   "name": "Nuclear pores",
+   "group": "nucleus",
+   "parent": "nucleus",
+   "description": "Ring-shaped protein channels that cross both membranes of the nuclear envelope. They control which molecules move between the nucleus and the cytoplasm.",
+   "facts": [
+    "Let mRNA leave the nucleus to be read by ribosomes",
+    "Let proteins needed in the nucleus move in",
+    "Act as selective gatekeepers"
+   ],
+   "center": [
+    0.19056,
+    0.26758,
+    0.12072
+   ],
+   "explode": [
+    0.0772,
+    0.44,
+    0.0463
+   ],
+   "layer": 2
+  },
+  {
+   "id": "nucleoplasm",
+   "mesh": "Nucleoplasm",
+   "name": "Nucleoplasm",
+   "group": "nucleus",
+   "parent": "nucleus",
+   "description": "The jelly-like fluid inside the nucleus. It surrounds the nucleolus and the chromatin and holds the molecules needed to copy and read DNA.",
+   "facts": [
+    "Also called nuclear sap",
+    "Contains enzymes and nucleotides"
+   ],
+   "center": [
+    0.20052,
+    0.26954,
+    0.12054
+   ],
+   "explode": [
+    0.0772,
+    0.225,
+    0.0463
+   ],
+   "layer": 1
+  },
+  {
+   "id": "nucleolus",
+   "mesh": "Nucleolus",
+   "name": "Nucleolus",
+   "group": "nucleus",
+   "parent": "nucleus",
+   "description": "A dense region inside the nucleus where ribosomal RNA is made and ribosome subunits are assembled.",
+   "facts": [
+    "Has no membrane around it",
+    "Ribosome parts made here leave through the nuclear pores"
+   ],
+   "center": [
+    0.16978,
+    0.27539,
+    0.09006
+   ],
+   "explode": [
+    0.0772,
+    0.15,
+    0.0463
+   ],
+   "layer": 0
+  },
+  {
+   "id": "chromatin",
+   "mesh": "Chromatin",
+   "name": "Chromatin",
+   "group": "nucleus",
+   "parent": "nucleus",
+   "description": "DNA wound around histone proteins. It is spread out and thread-like when the cell is not dividing, and coils into visible chromosomes before cell division.",
+   "facts": [
+    "Carries the cell's genes",
+    "Made of DNA and histone proteins"
+   ],
+   "center": [
+    0.1777,
+    0.26326,
+    0.10276
+   ],
+   "explode": [
+    0.0772,
+    0.19,
+    0.0463
+   ],
+   "layer": 0
+  },
+  {
+   "id": "rough-er",
+   "mesh": "Rough ER",
+   "name": "Rough ER",
+   "group": "endomembrane",
+   "parent": null,
+   "description": "A network of flattened, membrane-bound sacs continuous with the nuclear envelope. Its surface is studded with ribosomes that make proteins which enter the ER to be folded and processed.",
+   "facts": [
+    "Called rough because of its ribosomes",
+    "Proteins made here can be sent on to the Golgi apparatus in vesicles"
+   ],
+   "center": [
+    0.25031,
+    0.31069,
+    -0.01997
+   ],
+   "explode": [
+    0.1458,
+    0.07,
+    0.0875
+   ],
+   "layer": 2
+  },
+  {
+   "id": "rough-er-ribosomes",
+   "mesh": "Rough ER ribosomes",
+   "name": "Rough ER ribosomes",
+   "group": "endomembrane",
+   "parent": null,
+   "description": "Ribosomes attached to the outer surface of the rough ER. They make proteins that are threaded into the ER as they are built.",
+   "facts": [
+    "Built from RNA and protein",
+    "Have no membrane around them",
+    "Identical to free ribosomes; their location decides where the protein goes"
+   ],
+   "center": [
+    0.24917,
+    0.30738,
+    -0.03333
+   ],
+   "explode": [
+    0.1458,
+    0.07,
+    0.0875
+   ],
+   "layer": 2
+  },
+  {
+   "id": "smooth-er",
+   "mesh": "Smooth ER",
+   "name": "Smooth ER",
+   "group": "endomembrane",
+   "parent": null,
+   "description": "A branching network of membrane tubes with no ribosomes on its surface. It makes lipids for the cell's membranes.",
+   "facts": [
+    "Continuous with the rough ER",
+    "No ribosomes on its surface"
+   ],
+   "center": [
+    0.05654,
+    0.21768,
+    0.09248
+   ],
+   "explode": [
+    0.0279,
+    0.07,
+    0.1677
+   ],
+   "layer": 2
+  },
+  {
+   "id": "golgi-cisterna-1",
+   "mesh": "Golgi cisterna 1",
+   "name": "Golgi cisterna 1",
+   "group": "endomembrane",
+   "parent": "golgi-apparatus",
+   "description": "The first cisterna of the Golgi stack, on the cis face. It receives vesicles arriving from the ER.",
+   "facts": [
+    "The cis face points towards the ER"
+   ],
+   "center": [
+    -0.03171,
+    0.14901,
+    0.35516
+   ],
+   "explode": [
+    -0.0154,
+    0.07,
+    0.1693
+   ],
+   "layer": 2
+  },
+  {
+   "id": "golgi-cisterna-2",
+   "mesh": "Golgi cisterna 2",
+   "name": "Golgi cisterna 2",
+   "group": "endomembrane",
+   "parent": "golgi-apparatus",
+   "description": "A middle cisterna of the Golgi stack. Enzymes here modify proteins and lipids as they pass through from the cis to the trans face.",
+   "facts": [
+    "Products move through the stack one cisterna to the next"
+   ],
+   "center": [
+    -0.03205,
+    0.1707,
+    0.34195
+   ],
+   "explode": [
+    -0.0154,
+    0.1,
+    0.1693
+   ],
+   "layer": 2
+  },
+  {
+   "id": "golgi-cisterna-3",
+   "mesh": "Golgi cisterna 3",
+   "name": "Golgi cisterna 3",
+   "group": "endomembrane",
+   "parent": "golgi-apparatus",
+   "description": "A middle cisterna of the Golgi stack. Enzymes here modify proteins and lipids as they pass through from the cis to the trans face.",
+   "facts": [
+    "Products move through the stack one cisterna to the next"
+   ],
+   "center": [
+    -0.02974,
+    0.19175,
+    0.32835
+   ],
+   "explode": [
+    -0.0154,
+    0.13,
+    0.1693
+   ],
+   "layer": 2
+  },
+  {
+   "id": "golgi-cisterna-4",
+   "mesh": "Golgi cisterna 4",
+   "name": "Golgi cisterna 4",
+   "group": "endomembrane",
+   "parent": "golgi-apparatus",
+   "description": "A middle cisterna of the Golgi stack. Enzymes here modify proteins and lipids as they pass through from the cis to the trans face.",
+   "facts": [
+    "Products move through the stack one cisterna to the next"
+   ],
+   "center": [
+    -0.0295,
+    0.21439,
+    0.31514
+   ],
+   "explode": [
+    -0.0154,
+    0.16,
+    0.1693
+   ],
+   "layer": 2
+  },
+  {
+   "id": "golgi-cisterna-5",
+   "mesh": "Golgi cisterna 5",
+   "name": "Golgi cisterna 5",
+   "group": "endomembrane",
+   "parent": "golgi-apparatus",
+   "description": "The last cisterna of the Golgi stack, on the trans face. Finished products are sorted here and packed into vesicles to be sent on.",
+   "facts": [
+    "The trans face points towards the plasma membrane"
+   ],
+   "center": [
+    -0.02553,
+    0.23602,
+    0.30081
+   ],
+   "explode": [
+    -0.0154,
+    0.19,
+    0.1693
+   ],
+   "layer": 2
+  },
+  {
+   "id": "transport-vesicle-1",
+   "mesh": "Transport vesicle 1",
+   "name": "Transport vesicle 1",
+   "group": "endomembrane",
+   "parent": null,
+   "description": "A small membrane-bound bubble that carries proteins and lipids from one compartment to another, such as from the ER to the Golgi apparatus.",
+   "facts": [
+    "Buds from one membrane and fuses with the next",
+    "Keeps its cargo enclosed while it travels"
+   ],
+   "center": [
+    0.10489,
+    0.19,
+    0.2849
+   ],
+   "explode": [
+    0.0588,
+    0.07,
+    0.1595
+   ],
+   "layer": 2
+  },
+  {
+   "id": "transport-vesicle-2",
+   "mesh": "Transport vesicle 2",
+   "name": "Transport vesicle 2",
+   "group": "endomembrane",
+   "parent": null,
+   "description": "A small membrane-bound bubble that carries proteins and lipids from one compartment to another, such as from the ER to the Golgi apparatus.",
+   "facts": [
+    "Buds from one membrane and fuses with the next",
+    "Keeps its cargo enclosed while it travels"
+   ],
+   "center": [
+    0.07003,
+    0.25027,
+    0.31999
+   ],
+   "explode": [
+    0.0363,
+    0.07,
+    0.1661
+   ],
+   "layer": 2
+  },
+  {
+   "id": "transport-vesicle-3",
+   "mesh": "Transport vesicle 3",
+   "name": "Transport vesicle 3",
+   "group": "endomembrane",
+   "parent": null,
+   "description": "A small membrane-bound bubble that carries proteins and lipids from one compartment to another, such as from the ER to the Golgi apparatus.",
+   "facts": [
+    "Buds from one membrane and fuses with the next",
+    "Keeps its cargo enclosed while it travels"
+   ],
+   "center": [
+    0.04517,
+    0.11989,
+    0.255
+   ],
+   "explode": [
+    0.0295,
+    0.07,
+    0.1674
+   ],
+   "layer": 2
+  },
+  {
+   "id": "transport-vesicle-4",
+   "mesh": "Transport vesicle 4",
+   "name": "Transport vesicle 4",
+   "group": "endomembrane",
+   "parent": null,
+   "description": "A small membrane-bound bubble that carries proteins and lipids from one compartment to another, such as from the ER to the Golgi apparatus.",
+   "facts": [
+    "Buds from one membrane and fuses with the next",
+    "Keeps its cargo enclosed while it travels"
+   ],
+   "center": [
+    0.12985,
+    0.10006,
+    0.32993
+   ],
+   "explode": [
+    0.0623,
+    0.07,
+    0.1582
+   ],
+   "layer": 2
+  },
+  {
+   "id": "secretory-vesicle-1",
+   "mesh": "Secretory vesicle 1",
+   "name": "Secretory vesicle 1",
+   "group": "endomembrane",
+   "parent": null,
+   "description": "A vesicle that buds from the trans face of the Golgi apparatus and carries its contents to the plasma membrane. When it fuses with the membrane the contents are released outside the cell.",
+   "facts": [
+    "Fusing adds membrane to the cell surface",
+    "In plants it delivers cell wall materials"
+   ],
+   "center": [
+    -0.11481,
+    0.24017,
+    0.37006
+   ],
+   "explode": [
+    -0.0505,
+    0.07,
+    0.1623
+   ],
+   "layer": 2
+  },
+  {
+   "id": "secretory-vesicle-2",
+   "mesh": "Secretory vesicle 2",
+   "name": "Secretory vesicle 2",
+   "group": "endomembrane",
+   "parent": null,
+   "description": "A vesicle that buds from the trans face of the Golgi apparatus and carries its contents to the plasma membrane. When it fuses with the membrane the contents are released outside the cell.",
+   "facts": [
+    "Fusing adds membrane to the cell surface",
+    "In plants it delivers cell wall materials"
+   ],
+   "center": [
+    -0.0702,
+    0.13999,
+    0.43045
+   ],
+   "explode": [
+    -0.0273,
+    0.07,
+    0.1678
+   ],
+   "layer": 2
+  },
+  {
+   "id": "mitochondrion-1-outer-membrane",
+   "mesh": "Mitochondrion 1 - outer membrane",
+   "name": "Mitochondrion 1 - outer membrane",
+   "group": "energy",
+   "parent": "mitochondrion-1",
+   "description": "The smooth outer membrane of the mitochondrion. It is the boundary of the organelle and lets small molecules pass.",
+   "facts": [
+    "Part of the double membrane",
+    "The gap between the two membranes is the intermembrane space"
+   ],
+   "center": [
+    0.12053,
+    0.10469,
+    0.38531
+   ],
+   "explode": [
+    0.0565,
+    0.2,
+    0.1814
+   ],
+   "layer": 2
+  },
+  {
+   "id": "mitochondrion-1-inner-membrane",
+   "mesh": "Mitochondrion 1 - inner membrane",
+   "name": "Mitochondrion 1 - inner membrane",
+   "group": "energy",
+   "parent": "mitochondrion-1",
+   "description": "The inner membrane of the mitochondrion. It is folded into cristae and carries the enzymes of the electron transport chain and ATP synthase.",
+   "facts": [
+    "Most ATP is made at this membrane",
+    "Much more selective than the outer membrane"
+   ],
+   "center": [
+    0.12054,
+    0.10475,
+    0.38529
+   ],
+   "explode": [
+    0.0565,
+    0.125,
+    0.1814
+   ],
+   "layer": 1
+  },
+  {
+   "id": "mitochondrion-1-cristae",
+   "mesh": "Mitochondrion 1 - cristae",
+   "name": "Mitochondrion 1 - cristae",
+   "group": "energy",
+   "parent": "mitochondrion-1",
+   "description": "The folds of the inner membrane. They greatly increase the surface area available for making ATP.",
+   "facts": [
+    "More folds mean more room for ATP-making enzymes",
+    "Shown as plates for clarity"
+   ],
+   "center": [
+    0.12013,
+    0.10504,
+    0.38466
+   ],
+   "explode": [
+    0.0565,
+    0.095,
+    0.1814
+   ],
+   "layer": 1
+  },
+  {
+   "id": "mitochondrion-1-matrix",
+   "mesh": "Mitochondrion 1 - matrix",
+   "name": "Mitochondrion 1 - matrix",
+   "group": "energy",
+   "parent": "mitochondrion-1",
+   "description": "The fluid space enclosed by the inner membrane. It contains enzymes for the Krebs cycle, along with mitochondrial DNA and ribosomes.",
+   "facts": [
+    "The Krebs cycle takes place here",
+    "Holds the mitochondrion's own DNA"
+   ],
+   "center": [
+    0.12049,
+    0.10478,
+    0.38526
+   ],
+   "explode": [
+    0.0565,
+    0.05,
+    0.1814
+   ],
+   "layer": 1
+  },
+  {
+   "id": "mitochondrion-2-outer-membrane",
+   "mesh": "Mitochondrion 2 - outer membrane",
+   "name": "Mitochondrion 2 - outer membrane",
+   "group": "energy",
+   "parent": "mitochondrion-2",
+   "description": "The smooth outer membrane of the mitochondrion. It is the boundary of the organelle and lets small molecules pass.",
+   "facts": [
+    "Part of the double membrane",
+    "The gap between the two membranes is the intermembrane space"
+   ],
+   "center": [
+    0.03506,
+    0.12024,
+    -0.00109
+   ],
+   "explode": [
+    0.1344,
+    0.2,
+    0.1344
+   ],
+   "layer": 2
+  },
+  {
+   "id": "mitochondrion-2-inner-membrane",
+   "mesh": "Mitochondrion 2 - inner membrane",
+   "name": "Mitochondrion 2 - inner membrane",
+   "group": "energy",
+   "parent": "mitochondrion-2",
+   "description": "The inner membrane of the mitochondrion. It is folded into cristae and carries the enzymes of the electron transport chain and ATP synthase.",
+   "facts": [
+    "Most ATP is made at this membrane",
+    "Much more selective than the outer membrane"
+   ],
+   "center": [
+    0.03502,
+    0.12019,
+    -0.00096
+   ],
+   "explode": [
+    0.1344,
+    0.125,
+    0.1344
+   ],
+   "layer": 1
+  },
+  {
+   "id": "mitochondrion-2-cristae",
+   "mesh": "Mitochondrion 2 - cristae",
+   "name": "Mitochondrion 2 - cristae",
+   "group": "energy",
+   "parent": "mitochondrion-2",
+   "description": "The folds of the inner membrane. They greatly increase the surface area available for making ATP.",
+   "facts": [
+    "More folds mean more room for ATP-making enzymes",
+    "Shown as plates for clarity"
+   ],
+   "center": [
+    0.03474,
+    0.12139,
+    -5e-05
+   ],
+   "explode": [
+    0.1344,
+    0.095,
+    0.1344
+   ],
+   "layer": 1
+  },
+  {
+   "id": "mitochondrion-2-matrix",
+   "mesh": "Mitochondrion 2 - matrix",
+   "name": "Mitochondrion 2 - matrix",
+   "group": "energy",
+   "parent": "mitochondrion-2",
+   "description": "The fluid space enclosed by the inner membrane. It contains enzymes for the Krebs cycle, along with mitochondrial DNA and ribosomes.",
+   "facts": [
+    "The Krebs cycle takes place here",
+    "Holds the mitochondrion's own DNA"
+   ],
+   "center": [
+    0.035,
+    0.12018,
+    -0.00088
+   ],
+   "explode": [
+    0.1344,
+    0.05,
+    0.1344
+   ],
+   "layer": 1
+  },
+  {
+   "id": "mitochondrion-3",
+   "mesh": "Mitochondrion 3",
+   "name": "Mitochondrion 3",
+   "group": "energy",
+   "parent": null,
+   "description": "A whole mitochondrion seen from outside. Mitochondria release energy as ATP in cell respiration. Plant cells have mitochondria as well as chloroplasts.",
+   "facts": [
+    "Present in plant and animal cells",
+    "Have a double membrane"
+   ],
+   "center": [
+    -0.27009,
+    0.12974,
+    0.27078
+   ],
+   "explode": [
+    -0.1344,
+    0.05,
+    0.1344
+   ],
+   "layer": 2
+  },
+  {
+   "id": "mitochondrion-4",
+   "mesh": "Mitochondrion 4",
+   "name": "Mitochondrion 4",
+   "group": "energy",
+   "parent": null,
+   "description": "A whole mitochondrion seen from outside. Mitochondria release energy as ATP in cell respiration. Plant cells have mitochondria as well as chloroplasts.",
+   "facts": [
+    "Present in plant and animal cells",
+    "Have a double membrane"
+   ],
+   "center": [
+    0.29973,
+    0.12023,
+    -0.31956
+   ],
+   "explode": [
+    0.1299,
+    0.05,
+    -0.1386
+   ],
+   "layer": 2
+  },
+  {
+   "id": "mitochondrion-5",
+   "mesh": "Mitochondrion 5",
+   "name": "Mitochondrion 5",
+   "group": "energy",
+   "parent": null,
+   "description": "A whole mitochondrion seen from outside. Mitochondria release energy as ATP in cell respiration. Plant cells have mitochondria as well as chloroplasts.",
+   "facts": [
+    "Present in plant and animal cells",
+    "Have a double membrane"
+   ],
+   "center": [
+    -0.00027,
+    0.10957,
+    -0.34029
+   ],
+   "explode": [
+    0.0,
+    0.05,
+    -0.19
+   ],
+   "layer": 2
+  },
+  {
+   "id": "chloroplast-1-outer-envelope",
+   "mesh": "Chloroplast 1 - outer envelope",
+   "name": "Chloroplast 1 - outer envelope",
+   "group": "energy",
+   "parent": "chloroplast-1",
+   "description": "The outer membrane of the chloroplast envelope. It is the outer boundary of the organelle and is permeable to small molecules.",
+   "facts": [
+    "Plant-only structure",
+    "Part of the double-membrane envelope"
+   ],
+   "center": [
+    0.29954,
+    0.10992,
+    0.30011
+   ],
+   "explode": [
+    0.1344,
+    0.22,
+    0.1344
+   ],
+   "layer": 2
+  },
+  {
+   "id": "chloroplast-1-inner-envelope",
+   "mesh": "Chloroplast 1 - inner envelope",
+   "name": "Chloroplast 1 - inner envelope",
+   "group": "energy",
+   "parent": "chloroplast-1",
+   "description": "The inner membrane of the chloroplast envelope. It controls which substances move into and out of the stroma.",
+   "facts": [
+    "Plant-only structure",
+    "Lies just inside the outer envelope"
+   ],
+   "center": [
+    0.29958,
+    0.10993,
+    0.3001
+   ],
+   "explode": [
+    0.1344,
+    0.165,
+    0.1344
+   ],
+   "layer": 1
+  },
+  {
+   "id": "chloroplast-1-stroma",
+   "mesh": "Chloroplast 1 - stroma",
+   "name": "Chloroplast 1 - stroma",
+   "group": "energy",
+   "parent": "chloroplast-1",
+   "description": "The fluid inside the inner envelope. The reactions that build sugars from carbon dioxide (the Calvin cycle) take place here.",
+   "facts": [
+    "Surrounds the grana",
+    "Also holds chloroplast DNA, ribosomes and starch grains"
+   ],
+   "center": [
+    0.29969,
+    0.10994,
+    0.30008
+   ],
+   "explode": [
+    0.1344,
+    0.05,
+    0.1344
+   ],
+   "layer": 1
+  },
+  {
+   "id": "chloroplast-1-grana-thylakoid-stacks",
+   "mesh": "Chloroplast 1 - grana (thylakoid stacks)",
+   "name": "Chloroplast 1 - grana (thylakoid stacks)",
+   "group": "energy",
+   "parent": "chloroplast-1",
+   "description": "Stacks of flattened, disc-shaped sacs called thylakoids that contain chlorophyll. The light-dependent reactions of photosynthesis happen on their membranes.",
+   "facts": [
+    "One stack is a granum; several are grana",
+    "Chlorophyll in the membranes absorbs light"
+   ],
+   "center": [
+    0.30194,
+    0.11076,
+    0.30024
+   ],
+   "explode": [
+    0.1344,
+    0.105,
+    0.1344
+   ],
+   "layer": 1
+  },
+  {
+   "id": "chloroplast-1-stroma-lamellae",
+   "mesh": "Chloroplast 1 - stroma lamellae",
+   "name": "Chloroplast 1 - stroma lamellae",
+   "group": "energy",
+   "parent": "chloroplast-1",
+   "description": "Thylakoid membranes that run through the stroma and link one granum to the next.",
+   "facts": [
+    "Join the grana into one connected membrane system"
+   ],
+   "center": [
+    0.30192,
+    0.10998,
+    0.3013
+   ],
+   "explode": [
+    0.1344,
+    0.135,
+    0.1344
+   ],
+   "layer": 1
+  },
+  {
+   "id": "chloroplast-2-outer-envelope",
+   "mesh": "Chloroplast 2 - outer envelope",
+   "name": "Chloroplast 2 - outer envelope",
+   "group": "energy",
+   "parent": "chloroplast-2",
+   "description": "The outer membrane of the chloroplast envelope. It is the outer boundary of the organelle and is permeable to small molecules.",
+   "facts": [
+    "Plant-only structure",
+    "Part of the double-membrane envelope"
+   ],
+   "center": [
+    0.31956,
+    0.10987,
+    -0.03046
+   ],
+   "explode": [
+    0.1892,
+    0.22,
+    -0.0177
+   ],
+   "layer": 2
+  },
+  {
+   "id": "chloroplast-2-inner-envelope",
+   "mesh": "Chloroplast 2 - inner envelope",
+   "name": "Chloroplast 2 - inner envelope",
+   "group": "energy",
+   "parent": "chloroplast-2",
+   "description": "The inner membrane of the chloroplast envelope. It controls which substances move into and out of the stroma.",
+   "facts": [
+    "Plant-only structure",
+    "Lies just inside the outer envelope"
+   ],
+   "center": [
+    0.31962,
+    0.10989,
+    -0.03043
+   ],
+   "explode": [
+    0.1892,
+    0.165,
+    -0.0177
+   ],
+   "layer": 1
+  },
+  {
+   "id": "chloroplast-2-stroma",
+   "mesh": "Chloroplast 2 - stroma",
+   "name": "Chloroplast 2 - stroma",
+   "group": "energy",
+   "parent": "chloroplast-2",
+   "description": "The fluid inside the inner envelope. The reactions that build sugars from carbon dioxide (the Calvin cycle) take place here.",
+   "facts": [
+    "Surrounds the grana",
+    "Also holds chloroplast DNA, ribosomes and starch grains"
+   ],
+   "center": [
+    0.31969,
+    0.1099,
+    -0.03038
+   ],
+   "explode": [
+    0.1892,
+    0.05,
+    -0.0177
+   ],
+   "layer": 1
+  },
+  {
+   "id": "chloroplast-2-grana-thylakoid-stacks",
+   "mesh": "Chloroplast 2 - grana (thylakoid stacks)",
+   "name": "Chloroplast 2 - grana (thylakoid stacks)",
+   "group": "energy",
+   "parent": "chloroplast-2",
+   "description": "Stacks of flattened, disc-shaped sacs called thylakoids that contain chlorophyll. The light-dependent reactions of photosynthesis happen on their membranes.",
+   "facts": [
+    "One stack is a granum; several are grana",
+    "Chlorophyll in the membranes absorbs light"
+   ],
+   "center": [
+    0.32255,
+    0.11059,
+    -0.0252
+   ],
+   "explode": [
+    0.1892,
+    0.105,
+    -0.0177
+   ],
+   "layer": 1
+  },
+  {
+   "id": "chloroplast-2-stroma-lamellae",
+   "mesh": "Chloroplast 2 - stroma lamellae",
+   "name": "Chloroplast 2 - stroma lamellae",
+   "group": "energy",
+   "parent": "chloroplast-2",
+   "description": "Thylakoid membranes that run through the stroma and link one granum to the next.",
+   "facts": [
+    "Join the grana into one connected membrane system"
+   ],
+   "center": [
+    0.3233,
+    0.11088,
+    -0.02442
+   ],
+   "explode": [
+    0.1892,
+    0.135,
+    -0.0177
+   ],
+   "layer": 1
+  },
+  {
+   "id": "chloroplast-3",
+   "mesh": "Chloroplast 3",
+   "name": "Chloroplast 3",
+   "group": "energy",
+   "parent": null,
+   "description": "A whole chloroplast seen from outside. Chloroplasts carry out photosynthesis and are found only in plants and algae.",
+   "facts": [
+    "Plant-only organelle",
+    "Has a double membrane envelope"
+   ],
+   "center": [
+    -0.35945,
+    0.38132,
+    0.14002
+   ],
+   "explode": [
+    -0.1771,
+    0.05,
+    0.0689
+   ],
+   "layer": 2
+  },
+  {
+   "id": "chloroplast-4",
+   "mesh": "Chloroplast 4",
+   "name": "Chloroplast 4",
+   "group": "energy",
+   "parent": null,
+   "description": "A whole chloroplast seen from outside. Chloroplasts carry out photosynthesis and are found only in plants and algae.",
+   "facts": [
+    "Plant-only organelle",
+    "Has a double membrane envelope"
+   ],
+   "center": [
+    0.07885,
+    0.37954,
+    -0.38504
+   ],
+   "explode": [
+    0.0387,
+    0.05,
+    -0.186
+   ],
+   "layer": 2
+  },
+  {
+   "id": "chloroplast-5",
+   "mesh": "Chloroplast 5",
+   "name": "Chloroplast 5",
+   "group": "energy",
+   "parent": null,
+   "description": "A whole chloroplast seen from outside. Chloroplasts carry out photosynthesis and are found only in plants and algae.",
+   "facts": [
+    "Plant-only organelle",
+    "Has a double membrane envelope"
+   ],
+   "center": [
+    -0.10095,
+    0.09983,
+    -0.38481
+   ],
+   "explode": [
+    -0.0478,
+    0.05,
+    -0.1839
+   ],
+   "layer": 2
+  },
+  {
+   "id": "chloroplast-6",
+   "mesh": "Chloroplast 6",
+   "name": "Chloroplast 6",
+   "group": "energy",
+   "parent": null,
+   "description": "A whole chloroplast seen from outside. Chloroplasts carry out photosynthesis and are found only in plants and algae.",
+   "facts": [
+    "Plant-only organelle",
+    "Has a double membrane envelope"
+   ],
+   "center": [
+    -0.32085,
+    0.09993,
+    0.33011
+   ],
+   "explode": [
+    -0.1323,
+    0.05,
+    0.1364
+   ],
+   "layer": 2
+  },
+  {
+   "id": "tonoplast",
+   "mesh": "Tonoplast",
+   "name": "Tonoplast",
+   "group": "storage",
+   "parent": null,
+   "description": "The membrane that surrounds the central vacuole. Pumps and channels in it control the movement of water and ions between the cytoplasm and the vacuole.",
+   "facts": [
+    "Plant-only structure",
+    "Controls what enters and leaves the vacuole"
+   ],
+   "center": [
+    -0.18987,
+    0.29824,
+    -0.16278
+   ],
+   "explode": [
+    -0.1071,
+    0.14,
+    -0.0902
+   ],
+   "layer": 3
+  },
+  {
+   "id": "central-vacuole",
+   "mesh": "Central vacuole",
+   "name": "Central vacuole",
+   "group": "storage",
+   "parent": null,
+   "description": "A large fluid-filled sac that can take up most of a mature plant cell. It stores water, sugars, ions and waste, and its pressure pushes the cell against the wall to keep it firm.",
+   "facts": [
+    "Plant-only feature; animal cells have only small vacuoles, if any",
+    "Its fluid is called cell sap",
+    "Water pressure inside it helps keep non-woody plants upright"
+   ],
+   "center": [
+    -0.18982,
+    0.29833,
+    -0.16268
+   ],
+   "explode": [
+    -0.1071,
+    0.02,
+    -0.0902
+   ],
+   "layer": 2
+  },
+  {
+   "id": "peroxisome-1",
+   "mesh": "Peroxisome 1",
+   "name": "Peroxisome 1",
+   "group": "storage",
+   "parent": null,
+   "description": "A small membrane-bound organelle that contains enzymes for breaking down fatty acids and for dealing with hydrogen peroxide, a harmful by-product.",
+   "facts": [
+    "The enzyme catalase breaks hydrogen peroxide into water and oxygen",
+    "In leaves they work alongside chloroplasts and mitochondria"
+   ],
+   "center": [
+    0.25995,
+    0.0703,
+    -0.20015
+   ],
+   "explode": [
+    0.111,
+    0.02,
+    -0.0854
+   ],
+   "layer": 2
+  },
+  {
+   "id": "peroxisome-2",
+   "mesh": "Peroxisome 2",
+   "name": "Peroxisome 2",
+   "group": "storage",
+   "parent": null,
+   "description": "A small membrane-bound organelle that contains enzymes for breaking down fatty acids and for dealing with hydrogen peroxide, a harmful by-product.",
+   "facts": [
+    "The enzyme catalase breaks hydrogen peroxide into water and oxygen",
+    "In leaves they work alongside chloroplasts and mitochondria"
+   ],
+   "center": [
+    -0.19001,
+    0.06994,
+    0.14004
+   ],
+   "explode": [
+    -0.1127,
+    0.02,
+    0.083
+   ],
+   "layer": 2
+  },
+  {
+   "id": "peroxisome-3",
+   "mesh": "Peroxisome 3",
+   "name": "Peroxisome 3",
+   "group": "storage",
+   "parent": null,
+   "description": "A small membrane-bound organelle that contains enzymes for breaking down fatty acids and for dealing with hydrogen peroxide, a harmful by-product.",
+   "facts": [
+    "The enzyme catalase breaks hydrogen peroxide into water and oxygen",
+    "In leaves they work alongside chloroplasts and mitochondria"
+   ],
+   "center": [
+    0.44986,
+    0.06011,
+    0.17018
+   ],
+   "explode": [
+    0.131,
+    0.02,
+    0.0495
+   ],
+   "layer": 2
+  },
+  {
+   "id": "starch-granule-1",
+   "mesh": "Starch granule 1",
+   "name": "Starch granule 1",
+   "group": "storage",
+   "parent": null,
+   "description": "A compact store of starch, a polymer of glucose. It builds up in chloroplasts when the plant makes more sugar than it needs and is broken down again when energy is needed.",
+   "facts": [
+    "Plants store carbohydrate as starch; animals store it as glycogen",
+    "Not surrounded by its own membrane"
+   ],
+   "center": [
+    0.36461,
+    0.11543,
+    0.28979
+   ],
+   "explode": [
+    0.099,
+    0.075,
+    0.099
+   ],
+   "layer": 1
+  },
+  {
+   "id": "starch-granule-2",
+   "mesh": "Starch granule 2",
+   "name": "Starch granule 2",
+   "group": "storage",
+   "parent": null,
+   "description": "A compact store of starch, a polymer of glucose. It builds up in chloroplasts when the plant makes more sugar than it needs and is broken down again when energy is needed.",
+   "facts": [
+    "Plants store carbohydrate as starch; animals store it as glycogen",
+    "Not surrounded by its own membrane"
+   ],
+   "center": [
+    0.3127,
+    0.117,
+    0.27495
+   ],
+   "explode": [
+    0.099,
+    0.075,
+    0.099
+   ],
+   "layer": 1
+  },
+  {
+   "id": "starch-granule-3",
+   "mesh": "Starch granule 3",
+   "name": "Starch granule 3",
+   "group": "storage",
+   "parent": null,
+   "description": "A compact store of starch, a polymer of glucose. It builds up in chloroplasts when the plant makes more sugar than it needs and is broken down again when energy is needed.",
+   "facts": [
+    "Plants store carbohydrate as starch; animals store it as glycogen",
+    "Not surrounded by its own membrane"
+   ],
+   "center": [
+    0.29543,
+    0.10171,
+    -0.01906
+   ],
+   "explode": [
+    0.1394,
+    0.075,
+    -0.0131
+   ],
+   "layer": 1
+  },
+  {
+   "id": "starch-granule-4",
+   "mesh": "Starch granule 4",
+   "name": "Starch granule 4",
+   "group": "storage",
+   "parent": null,
+   "description": "A compact store of starch, a polymer of glucose. It builds up in chloroplasts when the plant makes more sugar than it needs and is broken down again when energy is needed.",
+   "facts": [
+    "Plants store carbohydrate as starch; animals store it as glycogen",
+    "Not surrounded by its own membrane"
+   ],
+   "center": [
+    0.31848,
+    0.09356,
+    0.0258
+   ],
+   "explode": [
+    0.1394,
+    0.075,
+    -0.0131
+   ],
+   "layer": 1
+  },
+  {
+   "id": "microtubules-1",
+   "mesh": "Microtubules 1",
+   "name": "Microtubules 1",
+   "group": "cytoskeleton",
+   "parent": null,
+   "description": "Hollow tubes of the protein tubulin. In plant cells they lie just under the plasma membrane, where they help guide how cellulose is laid down in the cell wall, and they form the spindle during cell division.",
+   "facts": [
+    "Made of tubulin",
+    "Hollow, and thicker than actin filaments",
+    "Shown as representative bundles"
+   ],
+   "center": [
+    -0.00081,
+    0.41448,
+    -0.43903
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.14
+   ],
+   "layer": 2
+  },
+  {
+   "id": "microtubules-2",
+   "mesh": "Microtubules 2",
+   "name": "Microtubules 2",
+   "group": "cytoskeleton",
+   "parent": null,
+   "description": "Hollow tubes of the protein tubulin. In plant cells they lie just under the plasma membrane, where they help guide how cellulose is laid down in the cell wall, and they form the spindle during cell division.",
+   "facts": [
+    "Made of tubulin",
+    "Hollow, and thicker than actin filaments",
+    "Shown as representative bundles"
+   ],
+   "center": [
+    -0.43788,
+    0.28413,
+    -0.00091
+   ],
+   "explode": [
+    -0.14,
+    0.0,
+    -0.0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "microtubules-3",
+   "mesh": "Microtubules 3",
+   "name": "Microtubules 3",
+   "group": "cytoskeleton",
+   "parent": null,
+   "description": "Hollow tubes of the protein tubulin. In plant cells they lie just under the plasma membrane, where they help guide how cellulose is laid down in the cell wall, and they form the spindle during cell division.",
+   "facts": [
+    "Made of tubulin",
+    "Hollow, and thicker than actin filaments",
+    "Shown as representative bundles"
+   ],
+   "center": [
+    0.43885,
+    0.24399,
+    -0.00158
+   ],
+   "explode": [
+    0.14,
+    0.0,
+    -0.0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "actin-filaments-1",
+   "mesh": "Actin filaments 1",
+   "name": "Actin filaments 1",
+   "group": "cytoskeleton",
+   "parent": null,
+   "description": "Thin threads of the protein actin. They help move organelles around the cell and take part in the streaming of cytoplasm seen in many plant cells.",
+   "facts": [
+    "Made of actin",
+    "Thinner than microtubules",
+    "Shown as representative filaments"
+   ],
+   "center": [
+    0.0978,
+    0.22284,
+    0.12343
+   ],
+   "explode": [
+    0.099,
+    0.0,
+    0.099
+   ],
+   "layer": 2
+  },
+  {
+   "id": "actin-filaments-2",
+   "mesh": "Actin filaments 2",
+   "name": "Actin filaments 2",
+   "group": "cytoskeleton",
+   "parent": null,
+   "description": "Thin threads of the protein actin. They help move organelles around the cell and take part in the streaming of cytoplasm seen in many plant cells.",
+   "facts": [
+    "Made of actin",
+    "Thinner than microtubules",
+    "Shown as representative filaments"
+   ],
+   "center": [
+    -0.1242,
+    0.35693,
+    0.09094
+   ],
+   "explode": [
+    -0.0626,
+    0.0,
+    -0.1252
+   ],
+   "layer": 2
+  },
+  {
+   "id": "actin-filaments-3",
+   "mesh": "Actin filaments 3",
+   "name": "Actin filaments 3",
+   "group": "cytoskeleton",
+   "parent": null,
+   "description": "Thin threads of the protein actin. They help move organelles around the cell and take part in the streaming of cytoplasm seen in many plant cells.",
+   "facts": [
+    "Made of actin",
+    "Thinner than microtubules",
+    "Shown as representative filaments"
+   ],
+   "center": [
+    -0.04695,
+    0.19768,
+    0.09135
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.14
+   ],
+   "layer": 2
+  },
+  {
+   "id": "cytoplasm-floor",
+   "mesh": "Cytoplasm floor",
+   "name": "Cytoplasm floor",
+   "group": "cytoplasm",
+   "parent": null,
+   "description": "The cytoplasm is the jelly-like cytosol that fills the cell between the plasma membrane and the nucleus, and it holds all the organelles. It is drawn as a floor here so the organelles stay visible.",
+   "facts": [
+    "Mostly water with dissolved salts and molecules",
+    "Many reactions, such as glycolysis, take place in the cytosol"
+   ],
+   "center": [
+    0.0,
+    0.035,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "free-ribosomes",
+   "mesh": "Free ribosomes",
+   "name": "Free ribosomes",
+   "group": "cytoplasm",
+   "parent": null,
+   "description": "Ribosomes that float loose in the cytosol. They make proteins that are used inside the cell, such as enzymes of the cytosol.",
+   "facts": [
+    "Built from RNA and protein",
+    "Have no membrane around them"
+   ],
+   "center": [
+    0.00344,
+    0.29873,
+    -0.01102
+   ],
+   "explode": [
+    0.0,
+    0.3,
+    -0.0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "polysomes",
+   "mesh": "Polysomes",
+   "name": "Polysomes",
+   "group": "cytoplasm",
+   "parent": null,
+   "description": "Several ribosomes reading the same strand of messenger RNA at the same time. Each ribosome makes its own copy of the protein.",
+   "facts": [
+    "Let many copies of a protein be made quickly from one mRNA",
+    "Shown as beads on a thread"
+   ],
+   "center": [
+    -0.07933,
+    0.29803,
+    -0.14058
+   ],
+   "explode": [
+    0.02,
+    0.38,
+    0.02
+   ],
+   "layer": 2
+  }
+ ]
+}

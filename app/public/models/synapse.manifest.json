@@ -1,0 +1,332 @@
+{
+ "subject": "synapse",
+ "parentLevel": "neuron",
+ "scale": "Synaptic cleft about 20 nm wide; drawn greatly enlarged and not to scale",
+ "title": "Chemical synapse",
+ "model": "/models/synapse.glb",
+ "units": "meters",
+ "up": "y",
+ "attribution": "Procedural model by Anatomica, based on OpenStax Anatomy and Physiology 2e (CC BY 4.0)",
+ "groups": [
+  {
+   "id": "presynaptic",
+   "name": "Presynaptic terminal",
+   "color": "#ff8fd0",
+   "description": "The axon terminal of the sending neuron: its membrane, the synaptic vesicles full of neurotransmitter, voltage-gated calcium channels and a mitochondrion."
+  },
+  {
+   "id": "cleft",
+   "name": "Synaptic cleft",
+   "color": "#b9e6ff",
+   "description": "The narrow gap between the two cells, where released neurotransmitter diffuses across and where reuptake transporters clear it away."
+  },
+  {
+   "id": "postsynaptic",
+   "name": "Postsynaptic cell",
+   "color": "#8f9bff",
+   "description": "A dendritic spine of the receiving neuron: its membrane, the dense protein layer beneath it and the ligand-gated receptor channels."
+  },
+  {
+   "id": "glia",
+   "name": "Astrocyte",
+   "color": "#3fe0a0",
+   "description": "A process of an astrocyte, a glial cell, lying next to the synapse."
+  }
+ ],
+ "parts": [
+  {
+   "id": "presynaptic-membrane",
+   "mesh": "Presynaptic terminal (membrane)",
+   "name": "Presynaptic terminal (membrane)",
+   "group": "presynaptic",
+   "parent": null,
+   "description": "The swollen end of the sending neuron's axon. Its membrane faces the synaptic cleft, and the terminal holds the vesicles and mitochondrion needed to release neurotransmitter.",
+   "facts": [
+    "Shown cut open",
+    "Neurotransmitter is released from here"
+   ],
+   "center": [
+    -0.41525,
+    1.99591,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.5316,
+    -0.3866
+   ],
+   "layer": 3
+  },
+  {
+   "id": "postsynaptic-membrane",
+   "mesh": "Postsynaptic membrane (dendritic spine)",
+   "name": "Postsynaptic membrane (dendritic spine)",
+   "group": "postsynaptic",
+   "parent": null,
+   "description": "The membrane of a dendritic spine on the receiving neuron. The part facing the cleft carries the receptors that respond to neurotransmitter.",
+   "facts": [
+    "Shown cut open",
+    "A spine is a small bump on a dendrite"
+   ],
+   "center": [
+    -0.41525,
+    0.62825,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    -0.5316,
+    -0.3866
+   ],
+   "layer": 3
+  },
+  {
+   "id": "synaptic-cleft",
+   "mesh": "Synaptic cleft",
+   "name": "Synaptic cleft",
+   "group": "cleft",
+   "parent": null,
+   "description": "The narrow space between the presynaptic membrane and the postsynaptic membrane. Neurotransmitter crosses it by diffusion.",
+   "facts": [
+    "About 20 nm wide",
+    "Filled with extracellular fluid"
+   ],
+   "center": [
+    -0.41525,
+    1.32416,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.29
+   ],
+   "layer": 0
+  },
+  {
+   "id": "mitochondrion",
+   "mesh": "Mitochondrion",
+   "name": "Mitochondrion",
+   "group": "presynaptic",
+   "parent": "presynaptic-membrane",
+   "description": "An organelle that makes ATP. The terminal needs a steady supply of energy to refill vesicles and restore ion gradients after signalling.",
+   "facts": [
+    "Has a folded inner membrane",
+    "Shown cut open"
+   ],
+   "center": [
+    -0.72438,
+    2.07739,
+    -0.174
+   ],
+   "explode": [
+    -0.7249,
+    0.9182,
+    0.1933
+   ],
+   "layer": 1
+  },
+  {
+   "id": "synaptic-vesicles",
+   "mesh": "Synaptic vesicles",
+   "name": "Synaptic vesicles",
+   "group": "presynaptic",
+   "parent": "presynaptic-membrane",
+   "description": "Small membrane-bound spheres in the terminal, each filled with neurotransmitter molecules. A reserve of vesicles waits in the cytoplasm until the terminal is stimulated.",
+   "facts": [
+    "Each vesicle holds many neurotransmitter molecules"
+   ],
+   "center": [
+    -0.40822,
+    1.94555,
+    0.02718
+   ],
+   "explode": [
+    -0.145,
+    1.0149,
+    0.7732
+   ],
+   "layer": 1
+  },
+  {
+   "id": "docked-vesicles",
+   "mesh": "Docked vesicles",
+   "name": "Docked vesicles",
+   "group": "presynaptic",
+   "parent": "presynaptic-membrane",
+   "description": "Vesicles held against the presynaptic membrane at the active zone, ready to release their contents when calcium enters the terminal.",
+   "facts": [
+    "The active zone is the release site on the membrane"
+   ],
+   "center": [
+    -0.42492,
+    1.44981,
+    -0.029
+   ],
+   "explode": [
+    0.5316,
+    0.5799,
+    0.7249
+   ],
+   "layer": 1
+  },
+  {
+   "id": "fusing-vesicle",
+   "mesh": "Fusing vesicle",
+   "name": "Fusing vesicle",
+   "group": "presynaptic",
+   "parent": "presynaptic-membrane",
+   "description": "A vesicle caught in the act of merging with the presynaptic membrane. Its membrane joins the terminal membrane and its neurotransmitter is released into the synaptic cleft.",
+   "facts": [
+    "This release is called exocytosis",
+    "Triggered by calcium entering the terminal"
+   ],
+   "center": [
+    -0.33793,
+    1.44589,
+    0.07732
+   ],
+   "explode": [
+    0.0967,
+    0.29,
+    0.8699
+   ],
+   "layer": 1
+  },
+  {
+   "id": "calcium-channels",
+   "mesh": "Voltage-gated calcium channels",
+   "name": "Voltage-gated calcium channels",
+   "group": "presynaptic",
+   "parent": "presynaptic-membrane",
+   "description": "Channel proteins in the presynaptic membrane that open when an action potential arrives. Calcium ions rush into the terminal and trigger vesicles to fuse with the membrane.",
+   "facts": [
+    "Open in response to a change in membrane voltage",
+    "Calcium entry triggers neurotransmitter release"
+   ],
+   "center": [
+    -0.41525,
+    1.40439,
+    -0.00967
+   ],
+   "explode": [
+    -0.4833,
+    0.4349,
+    0.7249
+   ],
+   "layer": 2
+  },
+  {
+   "id": "neurotransmitter",
+   "mesh": "Neurotransmitter molecules",
+   "name": "Neurotransmitter molecules",
+   "group": "cleft",
+   "parent": "synaptic-cleft",
+   "description": "Chemical messengers released from vesicles. They diffuse across the cleft and bind to receptors on the postsynaptic membrane.",
+   "facts": [
+    "Binding is specific to the receptor"
+   ],
+   "center": [
+    -0.50898,
+    1.37821,
+    0.06506
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.9182
+   ],
+   "layer": 0
+  },
+  {
+   "id": "postsynaptic-density",
+   "mesh": "Postsynaptic density",
+   "name": "Postsynaptic density",
+   "group": "postsynaptic",
+   "parent": "postsynaptic-membrane",
+   "description": "A thick, protein-rich layer just under the postsynaptic membrane. It anchors the receptors and the proteins that relay their signals into the cell.",
+   "facts": [
+    "Looks dense in electron micrographs"
+   ],
+   "center": [
+    -0.42947,
+    1.22331,
+    -0.00094
+   ],
+   "explode": [
+    0.1933,
+    -0.4833,
+    0.6766
+   ],
+   "layer": 1
+  },
+  {
+   "id": "receptor-channels",
+   "mesh": "Ligand-gated receptor channels",
+   "name": "Ligand-gated receptor channels",
+   "group": "postsynaptic",
+   "parent": "postsynaptic-membrane",
+   "description": "Channel proteins in the postsynaptic membrane. When neurotransmitter binds, the channel opens and ions flow through, which changes the voltage across the membrane.",
+   "facts": [
+    "Neurotransmitter is the ligand",
+    "Open when the ligand binds"
+   ],
+   "center": [
+    -0.42975,
+    1.24249,
+    0.0145
+   ],
+   "explode": [
+    -0.4833,
+    -0.5316,
+    0.7249
+   ],
+   "layer": 2
+  },
+  {
+   "id": "astrocyte-process",
+   "mesh": "Astrocyte process",
+   "name": "Astrocyte process",
+   "group": "glia",
+   "parent": null,
+   "description": "A fine extension of an astrocyte that lies beside the synapse. Astrocytes help regulate the surroundings of the synapse, for example by taking up neurotransmitter.",
+   "facts": [
+    "Astrocytes are glial cells",
+    "Can take up neurotransmitter such as glutamate"
+   ],
+   "center": [
+    0.66025,
+    1.32416,
+    -0.14602
+   ],
+   "explode": [
+    0.6766,
+    0.0,
+    -0.29
+   ],
+   "layer": 4
+  },
+  {
+   "id": "reuptake-transporters",
+   "mesh": "Reuptake transporters",
+   "name": "Reuptake transporters",
+   "group": "cleft",
+   "parent": "synaptic-cleft",
+   "description": "Transporter proteins in the presynaptic and astrocyte membranes that pump neurotransmitter back out of the cleft. Clearing it ends the signal and lets the terminal recycle the transmitter.",
+   "facts": [
+    "Reuptake clears neurotransmitter from the cleft"
+   ],
+   "center": [
+    -0.28345,
+    1.32416,
+    0.00015
+   ],
+   "explode": [
+    0.9182,
+    0.3383,
+    0.6766
+   ],
+   "layer": 2
+  }
+ ]
+}

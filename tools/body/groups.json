@@ -1,0 +1,13 @@
+{
+"skeletal":{"name":"Skeletal system","color":"#E8DFC8","description":"The bones, costal cartilages and intervertebral discs that support the body, protect organs and give muscles something to pull on."},
+"nervous":{"name":"Nervous system","color":"#E3B341","description":"The brain regions and optic pathways that receive information and coordinate the body's responses."},
+"cardiovascular":{"name":"Cardiovascular system","color":"#B7403F","description":"The heart and the major arteries and veins that carry blood around the body."},
+"respiratory":{"name":"Respiratory system","color":"#E7A0A6","description":"The larynx, trachea and bronchial tree that conduct air to and from the lungs."},
+"digestive":{"name":"Digestive system","color":"#C9A27A","description":"The gastrointestinal tract and its accessory organs, which break down food and absorb nutrients."},
+"urinary":{"name":"Urinary system","color":"#C98B4B","description":"The kidneys, ureters, bladder and urethra, which filter blood and remove urine."},
+"reproductive":{"name":"Reproductive system","color":"#B58AA5","description":"The male reproductive organs that produce sperm and deliver it from the body."},
+"endocrine":{"name":"Endocrine system","color":"#7FA68A","description":"Glands that release hormones into the bloodstream to regulate body functions."},
+"lymphatic":{"name":"Lymphatic system","color":"#8FB3C7","description":"Lymphoid organs such as the spleen and thymus that support immune defence."},
+"muscular":{"name":"Muscular system","color":"#A14E4A","description":"The skeletal muscles and tendons that move the body and maintain posture."},
+"integumentary":{"name":"Integumentary system","color":"#E6C3A6","description":"The skin and hair that cover and protect the body."}
+}

@@ -1,0 +1,383 @@
+{
+ "subject": "eye",
+ "parentLevel": "head",
+ "scale": "Eyeball, about 24 mm across; shown at 40 times life size",
+ "title": "Right eye",
+ "model": "/models/eye.glb",
+ "units": "meters",
+ "up": "y",
+ "attribution": "BodyParts3D, (c) The Database Center for Life Science, licensed under CC BY 4.0 (originally CC BY-SA 2.1 Japan)",
+ "groups": [
+  {
+   "id": "outer",
+   "name": "Outer tunic",
+   "color": "#F2EFE6",
+   "description": "The sclera and cornea, the tough protective outer layer of the eyeball."
+  },
+  {
+   "id": "vascular",
+   "name": "Vascular tunic",
+   "color": "#E8892B",
+   "description": "The choroid, iris and the zonule that holds the lens."
+  },
+  {
+   "id": "neural",
+   "name": "Neural tunic",
+   "color": "#FFD23F",
+   "description": "The retina, which contains the photoreceptors."
+  },
+  {
+   "id": "media",
+   "name": "Transparent media",
+   "color": "#6EC6FF",
+   "description": "The lens, the vitreous body and the aqueous humour in the anterior chamber."
+  },
+  {
+   "id": "muscle",
+   "name": "Extraocular muscles",
+   "color": "#E5533D",
+   "description": "The six muscles that move the eye in the orbit."
+  },
+  {
+   "id": "nerve",
+   "name": "Optic nerve",
+   "color": "#9BE564",
+   "description": "Carries visual signals from the retina to the brain."
+  }
+ ],
+ "parts": [
+  {
+   "id": "cornea",
+   "mesh": "cornea",
+   "name": "Cornea",
+   "group": "outer",
+   "parent": null,
+   "description": "The clear front window of the eye. It does most of the focusing of incoming light.",
+   "facts": [],
+   "center": [
+    -0.3363,
+    0.585,
+    1.1745
+   ],
+   "explode": [
+    0,
+    0,
+    1.2
+   ],
+   "layer": 3
+  },
+  {
+   "id": "sclera",
+   "mesh": "sclera",
+   "name": "Sclera",
+   "group": "outer",
+   "parent": null,
+   "description": "The tough white outer coat of the eyeball that gives it shape.",
+   "facts": [],
+   "center": [
+    -0.3103,
+    0.5974,
+    0.6762
+   ],
+   "explode": [
+    0,
+    0,
+    -0.9
+   ],
+   "layer": 3
+  },
+  {
+   "id": "choroid",
+   "mesh": "choroid",
+   "name": "Choroid",
+   "group": "vascular",
+   "parent": null,
+   "description": "A blood vessel-rich layer between the sclera and the retina that nourishes the outer retina.",
+   "facts": [],
+   "center": [
+    -0.3104,
+    0.5972,
+    0.6781
+   ],
+   "explode": [
+    0,
+    0,
+    -0.6
+   ],
+   "layer": 2
+  },
+  {
+   "id": "iris",
+   "mesh": "iris",
+   "name": "Iris",
+   "group": "vascular",
+   "parent": null,
+   "description": "The coloured ring of muscle that changes the size of the pupil.",
+   "facts": [],
+   "center": [
+    -0.335,
+    0.5836,
+    1.0767
+   ],
+   "explode": [
+    0,
+    0,
+    0.6
+   ],
+   "layer": 1
+  },
+  {
+   "id": "zonule",
+   "mesh": "zonule",
+   "name": "Suspensory ligament of lens (zonule)",
+   "group": "vascular",
+   "parent": null,
+   "description": "Fibres that hold the lens in place behind the iris.",
+   "facts": [],
+   "center": [
+    -0.3296,
+    0.5874,
+    1.0222
+   ],
+   "explode": [
+    0,
+    0,
+    0.2
+   ],
+   "layer": 1
+  },
+  {
+   "id": "lens",
+   "mesh": "lens",
+   "name": "Lens",
+   "group": "media",
+   "parent": null,
+   "description": "A clear, flexible structure that changes shape to fine-tune focus for near and far objects.",
+   "facts": [],
+   "center": [
+    -0.3299,
+    0.5896,
+    0.9988
+   ],
+   "explode": [
+    0,
+    0,
+    0.4
+   ],
+   "layer": 0
+  },
+  {
+   "id": "vitreous-body",
+   "mesh": "vitreous-body",
+   "name": "Vitreous body",
+   "group": "media",
+   "parent": null,
+   "description": "The clear gel that fills the large chamber behind the lens and helps hold the retina against the wall of the eye.",
+   "facts": [],
+   "center": [
+    -0.3105,
+    0.5966,
+    0.6564
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "anterior-chamber",
+   "mesh": "anterior-chamber",
+   "name": "Anterior chamber",
+   "group": "media",
+   "parent": null,
+   "description": "The space between the cornea and the iris, filled with aqueous humour.",
+   "facts": [],
+   "center": [
+    -0.3356,
+    0.5858,
+    1.1636
+   ],
+   "explode": [
+    0,
+    0,
+    0.85
+   ],
+   "layer": 0
+  },
+  {
+   "id": "retina",
+   "mesh": "retina",
+   "name": "Optic part of retina",
+   "group": "neural",
+   "parent": null,
+   "description": "The light-sensitive layer at the back of the eye, containing the rods and cones.",
+   "facts": [],
+   "center": [
+    -0.3105,
+    0.5974,
+    0.622
+   ],
+   "explode": [
+    0,
+    0,
+    -0.3
+   ],
+   "layer": 1,
+   "drill": "retina"
+  },
+  {
+   "id": "optic-nerve",
+   "mesh": "optic-nerve",
+   "name": "Optic nerve",
+   "group": "nerve",
+   "parent": null,
+   "description": "Carries visual signals from the retina to the brain.",
+   "facts": [],
+   "center": [
+    0.2161,
+    1.125,
+    -0.2912
+   ],
+   "explode": [
+    0,
+    0,
+    -1.0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "superior-rectus",
+   "mesh": "superior-rectus",
+   "name": "Superior rectus",
+   "group": "muscle",
+   "parent": null,
+   "description": "Raises the eye.",
+   "facts": [
+    "Supplied by the oculomotor nerve (cranial nerve III)."
+   ],
+   "center": [
+    -0.1062,
+    1.0426,
+    0.2838
+   ],
+   "explode": [
+    0.2247,
+    0.4906,
+    -0.95
+   ],
+   "layer": 4
+  },
+  {
+   "id": "inferior-rectus",
+   "mesh": "inferior-rectus",
+   "name": "Inferior rectus",
+   "group": "muscle",
+   "parent": null,
+   "description": "Lowers the eye.",
+   "facts": [
+    "Supplied by the oculomotor nerve (cranial nerve III)."
+   ],
+   "center": [
+    -0.072,
+    0.497,
+    0.2112
+   ],
+   "explode": [
+    0.2623,
+    -0.1096,
+    -0.95
+   ],
+   "layer": 4
+  },
+  {
+   "id": "medial-rectus",
+   "mesh": "medial-rectus",
+   "name": "Medial rectus",
+   "group": "muscle",
+   "parent": null,
+   "description": "Turns the eye toward the nose.",
+   "facts": [
+    "Supplied by the oculomotor nerve (cranial nerve III)."
+   ],
+   "center": [
+    0.2063,
+    0.7234,
+    0.2728
+   ],
+   "explode": [
+    0.5685,
+    0.1395,
+    -0.95
+   ],
+   "layer": 4
+  },
+  {
+   "id": "lateral-rectus",
+   "mesh": "lateral-rectus",
+   "name": "Lateral rectus",
+   "group": "muscle",
+   "parent": null,
+   "description": "Turns the eye away from the nose.",
+   "facts": [
+    "Supplied by the abducens nerve (cranial nerve VI)."
+   ],
+   "center": [
+    -0.3274,
+    0.7524,
+    0.1869
+   ],
+   "explode": [
+    -0.0186,
+    0.1714,
+    -0.95
+   ],
+   "layer": 4
+  },
+  {
+   "id": "superior-oblique",
+   "mesh": "superior-oblique",
+   "name": "Superior oblique",
+   "group": "muscle",
+   "parent": null,
+   "description": "Rotates the eye downward and outward.",
+   "facts": [
+    "Supplied by the trochlear nerve (cranial nerve IV)."
+   ],
+   "center": [
+    -0.1563,
+    1.0346,
+    0.382
+   ],
+   "explode": [
+    0.1695,
+    0.4818,
+    -0.95
+   ],
+   "layer": 4
+  },
+  {
+   "id": "inferior-oblique",
+   "mesh": "inferior-oblique",
+   "name": "Inferior oblique",
+   "group": "muscle",
+   "parent": null,
+   "description": "Rotates the eye upward and outward.",
+   "facts": [
+    "Supplied by the oculomotor nerve (cranial nerve III)."
+   ],
+   "center": [
+    -0.234,
+    0.3272,
+    0.7659
+   ],
+   "explode": [
+    0.0841,
+    -0.2963,
+    -0.95
+   ],
+   "layer": 4
+  }
+ ]
+}

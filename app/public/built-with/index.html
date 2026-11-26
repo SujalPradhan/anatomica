@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Built with Exploded Explorer</title>
+<meta name="description" content="Where the exploded-explorer skill was used, and what each model built with it." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root { --bg:#eef1f6; --panel:#ffffff; --ink:#172033; --body:#38425a; --muted:#6b7487; --line:#e3e7ef; --accent:#5b9bff; --accent-ink:#2457c5; --tint:#e8f0ff; --stage:#0d1328; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:16px; }
+html, body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.55 Inter, system-ui, sans-serif; }
+a { color:var(--accent-ink); }
+.layout { display:grid; grid-template-columns:240px minmax(0, 1fr); gap:24px; max-width:1180px; margin:0 auto; padding:24px 16px 64px; }
+
+.side { position:sticky; top:16px; align-self:start; background:var(--panel); border-radius:16px; padding:18px 14px; box-shadow:0 1px 2px #0001; }
+.side .brand { font-weight:700; font-size:15px; padding:0 8px 12px; border-bottom:1px solid var(--line); margin-bottom:12px; }
+.side .brand small { display:block; color:var(--muted); font-weight:500; font-size:12px; margin-top:2px; }
+.side h4 { font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:14px 8px 6px; }
+.side a { display:block; text-decoration:none; color:var(--ink); padding:6px 8px; border-radius:8px; font-size:14px; line-height:1.3; }
+.side a span { display:block; color:var(--muted); font-size:12px; }
+.side a em { display:none; }
+.side a:hover { background:#f3f5f9; }
+.side a.on { background:var(--tint); color:var(--accent-ink); }
+
+main h1 { font-size:28px; line-height:1.2; margin:4px 0 6px; letter-spacing:-.01em; }
+main .intro { color:var(--body); margin:0 0 8px; max-width:720px; }
+main h2 { font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:32px 2px 12px; }
+
+.card { background:var(--panel); border-radius:18px; padding:20px; box-shadow:0 1px 2px #0001; margin-bottom:16px; display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1.15fr); gap:20px; }
+.card h3 { margin:0; font-size:20px; }
+.where { display:flex; flex-wrap:wrap; gap:6px; margin:6px 0 12px; }
+.tag { font-size:12px; font-weight:600; border-radius:7px; padding:2px 8px; background:#f3f5f9; color:var(--body); }
+.tag.model { background:var(--tint); color:var(--accent-ink); }
+.label { font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600; margin:12px 0 4px; }
+.prompt { background:var(--stage); color:#dfe6ff; border-radius:10px; padding:9px 12px; font-size:14px; white-space:pre-line; }
+.chain { display:flex; flex-wrap:wrap; gap:5px; margin:0; padding:0; list-style:none; }
+.chain li { background:#f6f8fb; border:1px solid var(--line); border-radius:8px; padding:1px 8px; font-size:13px; }
+.chain li span { color:var(--muted); font-size:12px; margin-left:3px; }
+.actions { display:flex; gap:8px; flex-wrap:wrap; margin-top:16px; }
+.btn { display:inline-flex; align-items:center; border-radius:10px; padding:8px 13px; font-weight:600; font-size:14px; text-decoration:none; }
+.btn.primary { background:var(--accent); color:#fff; }
+.btn.ghost { background:#f3f5f9; color:var(--ink); }
+.shots { display:grid; grid-template-columns:1fr 1fr; gap:8px; align-content:start; }
+.shots.one { grid-template-columns:1fr; }
+.shots figure { margin:0; background:var(--stage); border-radius:12px; overflow:hidden; }
+.shots img { display:block; width:100%; aspect-ratio:422/444; object-fit:cover; }
+.shots.one img { aspect-ratio:459/342; }
+.shots figcaption { color:#aab4cf; font-size:11px; padding:6px 10px 8px; }
+
+.panel { background:var(--panel); border-radius:18px; padding:20px 22px; box-shadow:0 1px 2px #0001; }
+.panel ul { margin:0; padding-left:18px; color:var(--body); }
+.panel li { margin:5px 0; }
+code { background:#f3f5f9; border-radius:6px; padding:1px 6px; font-size:13px; }
+
+@media (max-width: 860px) {
+  .layout { grid-template-columns:1fr; gap:14px; }
+  .side { position:sticky; top:0; z-index:5; border-radius:0 0 14px 14px; margin:-24px -16px 0; padding:10px 12px; display:flex; gap:6px; overflow-x:auto; white-space:nowrap; }
+  .side .brand, .side h4 { display:none; }
+  .side a { flex:none; background:#f3f5f9; font-size:13px; }
+  .side a span { display:none; }
+  .side a em { display:inline; font-style:normal; color:var(--muted); margin-left:4px; }
+  html { scroll-padding-top:64px; }
+  .card { grid-template-columns:1fr; }
+}
+</style>
+</head>
+<body>
+<div class="layout">
+  <nav class="side" id="side">
+    <div class="brand">Built with Exploded Explorer<small>exploded-explorer skill</small></div>
+    <h4>In chat apps</h4>
+    <a href="#opus-jet">Jet engine<span>Claude Opus · Claude.ai</span><em>Opus</em></a>
+    <a href="#hydrogen-jet">Jet engine<span>Gemini Hydrogen · Gemini app</span><em>Hydrogen</em></a>
+    <a href="#neon-jet">Jet engine<span>Gemini Neon · Gemini app</span><em>Neon</em></a>
+    <a href="#hydrogen-phone">Smartphone<span>Gemini Hydrogen · Gemini app</span><em>Hydrogen</em></a>
+    <h4>Via API and Claude Code</h4>
+    <a href="#sonnet-car">Car<span>Claude Sonnet 5.5 · Claude Code</span><em>Sonnet</em></a>
+    <a href="#gpt5-car">Car<span>GPT-5 · API</span><em>GPT-5</em></a>
+    <a href="#pro-car">Car<span>Gemini 3.1 Pro · API</span><em>3.1 Pro</em></a>
+    <a href="#flash-car">Car<span>Gemini 3 Flash · API</span><em>3 Flash</em></a>
+    <h4>Skill</h4>
+    <a href="#get">Get the skill</a>
+  </nav>
+
+  <main>
+    <h1>Built with Exploded Explorer</h1>
+    <p class="intro">Where the exploded-explorer skill has been used, and what each model built with it. Every output is a single web page you can explode, peel and go inside, level by level.</p>
+
+    <h2>In chat apps</h2>
+
+    <article class="card" id="opus-jet">
+      <div>
+        <h3>Jet engine</h3>
+        <div class="where"><span class="tag model">Claude Opus</span><span class="tag">Claude.ai</span><span class="tag">4 levels</span></div>
+        <div class="label">Output</div>
+        <ul class="chain"><li>Turbofan<span>14</span></li><li>Combustor<span>12</span></li><li>Fuel injector<span>10</span></li><li>Nozzle tip<span>8</span></li></ul>
+        <div class="actions"><a class="btn primary" href="https://claude.ai/artifact/Jt8zVubPt4ZPu9ivRsx8Sv">Open in Claude</a><a class="btn ghost" href="/built-with/jet-claude-opus-web.html">Open app here</a></div>
+      </div>
+      <div class="shots">
+        <figure><img src="/built-with/shots/opus-jet-top.jpg" alt="Turbofan exploded, by Claude Opus" loading="lazy" /><figcaption>Turbofan</figcaption></figure>
+        <figure><img src="/built-with/shots/opus-jet-deep.jpg" alt="Nozzle tip spray, by Claude Opus" loading="lazy" /><figcaption>Nozzle tip</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="card" id="hydrogen-jet">
+      <div>
+        <h3>Jet engine</h3>
+        <div class="where"><span class="tag model">Gemini Hydrogen</span><span class="tag">Gemini app</span><span class="tag">4 levels</span></div>
+        <div class="label">Prompt</div>
+        <div class="prompt">Build an exploded 3D explorer for a jet engine down to its fuel injector</div>
+        <div class="label">Output</div>
+        <ul class="chain"><li>Turbofan</li><li>Annular combustor</li><li>Fuel injector nozzle</li><li>Air-blast atomizer tip</li></ul>
+        <div class="actions"><a class="btn primary" href="https://share.gemini.google/7h4Qfslnaf7j">Open chat</a></div>
+      </div>
+      <div class="shots">
+        <figure><img src="/built-with/shots/gemini-hydrogen-jet.jpg" alt="Turbofan exploded, by Gemini Hydrogen" loading="lazy" /><figcaption>Turbofan</figcaption></figure>
+        <figure><img src="/built-with/shots/gemini-hydrogen-jet-deep.jpg" alt="Air-blast atomizer tip, by Gemini Hydrogen" loading="lazy" /><figcaption>Air-blast atomizer tip</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="card" id="neon-jet">
+      <div>
+        <h3>Jet engine</h3>
+        <div class="where"><span class="tag model">Gemini Neon</span><span class="tag">Gemini app</span><span class="tag">4 levels</span></div>
+        <div class="label">Prompt</div>
+        <div class="prompt">Build an exploded 3D explorer for a jet engine down to its fuel injector</div>
+        <div class="label">Output</div>
+        <ul class="chain"><li>Turbofan</li><li>Annular combustor</li><li>Dual-orifice fuel injector</li><li>Airblast atomizer tip</li></ul>
+        <div class="actions"><a class="btn primary" href="https://share.gemini.google/NWd3fJlgpLvO">Open chat</a></div>
+      </div>
+      <div class="shots one">
+        <figure><img src="/built-with/shots/gemini-neon-jet.jpg" alt="Jet engine explorer, by Gemini Neon" loading="lazy" /><figcaption>Turbofan</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="card" id="hydrogen-phone">
+      <div>
+        <h3>Smartphone</h3>
+        <div class="where"><span class="tag model">Gemini Hydrogen</span><span class="tag">Gemini app</span><span class="tag">8 levels, 2 branches</span></div>
+        <div class="label">Prompt</div>
+        <div class="prompt">Build an exploded explorer of a smartphone, all the way down.
+Main chain: Smartphone > Logic board > Processor chip (SoC) > One transistor > Silicon crystal lattice.
+Second branch from the top level: Battery > Pouch cell > Electrode layers.</div>
+        <div class="label">Output</div>
+        <ul class="chain"><li>Smartphone<span>11</span></li><li>Logic board<span>10</span></li><li>SoC<span>9</span></li><li>Transistor<span>8</span></li><li>Silicon lattice<span>8</span></li></ul>
+        <ul class="chain" style="margin-top:6px"><li>Smartphone</li><li>Battery<span>7</span></li><li>Pouch cell<span>7</span></li><li>Electrode layers<span>7</span></li></ul>
+        <div class="actions"><a class="btn primary" href="https://share.gemini.google/TTaLyJ5LpNm0">Open chat</a></div>
+      </div>
+      <div class="shots one">
+        <figure><img src="/built-with/shots/gemini-phone-a.jpg" alt="Smartphone explorer, by Gemini Hydrogen" loading="lazy" /><figcaption>Smartphone, partly exploded</figcaption></figure>
+      </div>
+    </article>
+
+    <h2>Via API and Claude Code</h2>
+
+    <article class="card" id="sonnet-car">
+      <div>
+        <h3>Car</h3>
+        <div class="where"><span class="tag model">Claude Sonnet 5.5</span><span class="tag">Claude Code</span><span class="tag">6 levels</span></div>
+        <div class="label">Prompt</div>
+        <div class="prompt">A car, all the way down.</div>
+        <div class="label">Output</div>
+        <ul class="chain"><li>Car<span>20</span></li><li>Engine<span>14</span></li><li>Cylinder<span>11</span></li><li>Piston<span>7</span></li><li>Piston alloy<span>4</span></li><li>Aluminium crystal<span>15</span></li></ul>
+        <div class="actions"><a class="btn primary" href="/built-with/car-claude.html">Open app</a></div>
+      </div>
+      <div class="shots">
+        <figure><img src="/built-with/shots/claude-top.jpg" alt="Car exploded, by Claude Sonnet" loading="lazy" /><figcaption>Car</figcaption></figure>
+        <figure><img src="/built-with/shots/claude-deep.jpg" alt="Aluminium crystal, by Claude Sonnet" loading="lazy" /><figcaption>Aluminium crystal</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="card" id="gpt5-car">
+      <div>
+        <h3>Car</h3>
+        <div class="where"><span class="tag model">GPT-5</span><span class="tag">API</span><span class="tag">5 levels</span></div>
+        <div class="label">Prompt</div>
+        <div class="prompt">A car, all the way down.</div>
+        <div class="label">Output</div>
+        <ul class="chain"><li>Passenger car<span>12</span></li><li>Inline-four engine<span>13</span></li><li>Cylinder<span>11</span></li><li>Piston<span>7</span></li><li>Compression ring<span>4</span></li></ul>
+        <div class="actions"><a class="btn primary" href="/built-with/car-gpt5.html">Open app</a></div>
+      </div>
+      <div class="shots">
+        <figure><img src="/built-with/shots/gpt5-top.jpg" alt="Car exploded, by GPT-5" loading="lazy" /><figcaption>Car</figcaption></figure>
+        <figure><img src="/built-with/shots/gpt5-deep.jpg" alt="Compression ring, by GPT-5" loading="lazy" /><figcaption>Compression ring</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="card" id="pro-car">
+      <div>
+        <h3>Car</h3>
+        <div class="where"><span class="tag model">Gemini 3.1 Pro</span><span class="tag">API</span><span class="tag">4 levels</span></div>
+        <div class="label">Prompt</div>
+        <div class="prompt">A car, all the way down.</div>
+        <div class="label">Output</div>
+        <ul class="chain"><li>Car<span>5</span></li><li>Inline-4 engine<span>6</span></li><li>Cylinder assembly<span>6</span></li><li>Piston<span>5</span></li></ul>
+        <div class="actions"><a class="btn primary" href="/built-with/car-gemini-pro.html">Open app</a></div>
+      </div>
+      <div class="shots">
+        <figure><img src="/built-with/shots/gemini-pro-top.jpg" alt="Car exploded, by Gemini 3.1 Pro" loading="lazy" /><figcaption>Car</figcaption></figure>
+        <figure><img src="/built-with/shots/gemini-pro-deep.jpg" alt="Piston, by Gemini 3.1 Pro" loading="lazy" /><figcaption>Piston</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="card" id="flash-car">
+      <div>
+        <h3>Car</h3>
+        <div class="where"><span class="tag model">Gemini 3 Flash</span><span class="tag">API</span><span class="tag">4 levels</span></div>
+        <div class="label">Prompt</div>
+        <div class="prompt">A car, all the way down.</div>
+        <div class="label">Output</div>
+        <ul class="chain"><li>Car<span>4</span></li><li>Engine<span>5</span></li><li>Cylinder<span>3</span></li><li>Piston details<span>4</span></li></ul>
+        <div class="actions"><a class="btn primary" href="/built-with/car-gemini-flash.html">Open app</a></div>
+      </div>
+      <div class="shots">
+        <figure><img src="/built-with/shots/gemini-flash-top.jpg" alt="Car exploded, by Gemini 3 Flash" loading="lazy" /><figcaption>Car</figcaption></figure>
+        <figure><img src="/built-with/shots/gemini-flash-deep.jpg" alt="Piston, by Gemini 3 Flash" loading="lazy" /><figcaption>Piston</figcaption></figure>
+      </div>
+    </article>
+
+    <h2 id="get">Get the skill</h2>
+    <div class="panel">
+      <ul>
+        <li><b>Claude Code</b>: unzip into <code>~/.claude/skills/</code> and ask for any subject, "all the way down".</li>
+        <li><b>Claude.ai</b>: upload the zip as a custom skill, or paste PASTE.txt into the chat.</li>
+        <li><b>Gemini, AI Studio, ChatGPT</b>: paste PASTE.txt as the instructions, then name a subject and say "build it in 3D".</li>
+      </ul>
+      <div class="actions">
+        <a class="btn primary" href="/built-with/exploded-explorer.zip" download>Download skill (.zip)</a>
+        <a class="btn ghost" href="/built-with/PASTE.txt" download="exploded-explorer-PASTE.txt">Download PASTE.txt</a>
+        <a class="btn ghost" href="/">Open Anatomica</a>
+      </div>
+    </div>
+  </main>
+</div>
+<script>
+const links = [...document.querySelectorAll('#side a')]
+const targets = links.map((a) => document.querySelector(a.getAttribute('href')))
+const io = new IntersectionObserver((entries) => {
+  for (const e of entries) if (e.isIntersecting) {
+    links.forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id))
+    const on = links.find((a) => a.classList.contains('on'))
+    if (on && getComputedStyle(document.getElementById('side')).overflowX === 'auto') on.scrollIntoView({ block: 'nearest', inline: 'nearest' })
+  }
+}, { rootMargin: '-30% 0px -60% 0px' })
+targets.forEach((t) => t && io.observe(t))
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+.gcloudignore
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+.claude
+data/
+tools/
+**/node_modules/
+app/dist/

@@ -1,0 +1,843 @@
+{
+ "subject": "earth",
+ "title": "Earth's interior",
+ "model": "/models/earth.glb",
+ "units": "meters",
+ "up": "y",
+ "attribution": "Procedural model built for this app. Layer thicknesses approximate.",
+ "groups": [
+  {
+   "id": "surface",
+   "name": "Surface",
+   "color": "#3aa0f0",
+   "description": "The part of Earth we live on: oceans, continents, polar ice and the thin blanket of atmosphere. Continents are simplified outlines."
+  },
+  {
+   "id": "plates",
+   "name": "Tectonic plates",
+   "color": "#f2a33a",
+   "description": "The rigid pieces of the lithosphere that slowly move over the asthenosphere. Plate boundaries here are approximate, smaller plates such as Nazca, Cocos, Arabian and Caribbean are merged into their larger neighbours, and the ridge and trench are representative examples."
+  },
+  {
+   "id": "crust",
+   "name": "Crust",
+   "color": "#c98a52",
+   "description": "Earth's thin, rocky outer skin. The crust is drawn many times thicker than true scale so it can be seen."
+  },
+  {
+   "id": "mantle",
+   "name": "Mantle",
+   "color": "#e5503a",
+   "description": "The thick layer of hot, slowly flowing rock between the crust and the core, about 84% of Earth's volume. Shallow layers are exaggerated in thickness."
+  },
+  {
+   "id": "core",
+   "name": "Core",
+   "color": "#ffc233",
+   "description": "Earth's metal heart: a liquid iron-nickel outer core around a solid inner core. Core radii are drawn to true proportion."
+  },
+  {
+   "id": "features",
+   "name": "Cutaway features",
+   "color": "#ff5fa2",
+   "description": "Representative features shown in the cut faces: a rising mantle plume, a sinking slab and the volcanoes they feed. Their sizes and positions are schematic."
+  }
+ ],
+ "parts": [
+  {
+   "id": "inner-core",
+   "mesh": "inner-core",
+   "name": "Inner core",
+   "group": "core",
+   "parent": null,
+   "description": "A solid ball of iron and nickel about 1,220 km in radius. It stays solid despite the heat because the pressure at Earth's centre is immense.",
+   "facts": [
+    "It begins at about 5,150 km depth and reaches Earth's centre at about 6,371 km.",
+    "Its existence was discovered by Inge Lehmann in 1936.",
+    "It is about as hot as the surface of the Sun, roughly 5,000 to 6,000 C."
+   ],
+   "center": [
+    0.0,
+    1.055,
+    0.0
+   ],
+   "explode": [
+    3.023,
+    0.0,
+    -1.663
+   ],
+   "layer": 0
+  },
+  {
+   "id": "outer-core",
+   "mesh": "outer-core",
+   "name": "Outer core",
+   "group": "core",
+   "parent": null,
+   "description": "A layer of liquid iron and nickel about 2,260 km thick. Its swirling, convecting motion generates Earth's magnetic field.",
+   "facts": [
+    "It lies between roughly 2,890 and 5,150 km depth.",
+    "It is liquid because S-waves from earthquakes cannot pass through it.",
+    "Temperatures are roughly 4,000 to 5,000 C."
+   ],
+   "center": [
+    0.0,
+    1.055,
+    0.0
+   ],
+   "explode": [
+    1.008,
+    0.0,
+    -0.554
+   ],
+   "layer": 1
+  },
+  {
+   "id": "d-double-prime",
+   "mesh": "d-double-prime",
+   "name": "D″ layer",
+   "group": "mantle",
+   "parent": null,
+   "description": "The lowest few hundred kilometres of the mantle, just above the core. Seismic waves behave unusually here, so it is thought to be a hot, complex boundary region.",
+   "facts": [
+    "It is roughly the lowest 200 km of the mantle.",
+    "The core-mantle boundary at about 2,890 km depth is where solid rock meets liquid metal."
+   ],
+   "center": [
+    0.0,
+    1.055,
+    0.0
+   ],
+   "explode": [
+    -1.008,
+    0.0,
+    0.554
+   ],
+   "layer": 2
+  },
+  {
+   "id": "lower-mantle",
+   "mesh": "lower-mantle",
+   "name": "Lower mantle",
+   "group": "mantle",
+   "parent": null,
+   "description": "The largest layer of Earth by volume, running from about 660 km down to the core-mantle boundary. The rock is hot and under enormous pressure, yet it still flows very slowly.",
+   "facts": [
+    "It extends to about 2,890 km depth.",
+    "It makes up more than half of Earth's volume.",
+    "Bridgmanite, its main mineral, is the most abundant mineral on Earth."
+   ],
+   "center": [
+    0.0,
+    1.055,
+    0.0
+   ],
+   "explode": [
+    -3.023,
+    0.0,
+    1.663
+   ],
+   "layer": 3
+  },
+  {
+   "id": "mantle-plume",
+   "mesh": "mantle-plume",
+   "name": "Mantle plume",
+   "group": "features",
+   "parent": null,
+   "description": "A narrow column of unusually hot rock thought to rise from deep in the mantle, with a bulbous head near the top. It rises by very slow solid flow, not like liquid magma.",
+   "facts": [
+    "Plumes are thought to feed hotspot volcanoes such as Hawaii.",
+    "Their origin depth is still debated by scientists."
+   ],
+   "center": [
+    0.6477,
+    1.5053,
+    0.0
+   ],
+   "explode": [
+    -3.023,
+    0.0,
+    1.663
+   ],
+   "layer": 4
+  },
+  {
+   "id": "transition-zone",
+   "mesh": "transition-zone",
+   "name": "Transition zone",
+   "group": "mantle",
+   "parent": null,
+   "description": "The layer of the mantle between about 410 and 660 km depth. Its minerals change into denser forms as pressure rises, which creates sharp changes in seismic waves.",
+   "facts": [
+    "It lies between depths of roughly 410 km and 660 km.",
+    "Its minerals can hold small amounts of water."
+   ],
+   "center": [
+    0.0,
+    1.055,
+    0.0
+   ],
+   "explode": [
+    3.023,
+    2.3,
+    -1.663
+   ],
+   "layer": 4
+  },
+  {
+   "id": "upper-mantle",
+   "mesh": "upper-mantle",
+   "name": "Upper mantle",
+   "group": "mantle",
+   "parent": null,
+   "description": "The rest of the upper mantle between the asthenosphere and a depth of about 410 km. It is mostly peridotite, a rock rich in the mineral olivine.",
+   "facts": [
+    "Olivine is its main mineral.",
+    "At about 410 km depth olivine changes into a denser crystal structure under pressure."
+   ],
+   "center": [
+    0.0,
+    1.055,
+    0.0
+   ],
+   "explode": [
+    1.008,
+    2.3,
+    -0.554
+   ],
+   "layer": 5
+  },
+  {
+   "id": "subducting-slab",
+   "mesh": "subducting-slab",
+   "name": "Subducting slab",
+   "group": "features",
+   "parent": null,
+   "description": "A sheet of cold, dense oceanic lithosphere sinking back into the mantle at a subduction zone. Its size and angle are schematic here.",
+   "facts": [
+    "Earthquakes occur along sinking slabs down to about 700 km depth.",
+    "The pull of sinking slabs is one of the main forces driving plate motion."
+   ],
+   "center": [
+    0.08,
+    1.8327,
+    0.4668
+   ],
+   "explode": [
+    3.023,
+    2.3,
+    -1.663
+   ],
+   "layer": 6
+  },
+  {
+   "id": "asthenosphere",
+   "mesh": "asthenosphere",
+   "name": "Asthenosphere",
+   "group": "mantle",
+   "parent": null,
+   "description": "A hotter, weaker part of the upper mantle beneath the lithosphere. It is solid rock but can flow very slowly, which lets the plates above it move.",
+   "facts": [
+    "It begins at roughly 100 km depth.",
+    "Seismic waves slow down in this region."
+   ],
+   "center": [
+    0.0,
+    1.055,
+    0.0
+   ],
+   "explode": [
+    -1.008,
+    2.3,
+    0.554
+   ],
+   "layer": 6
+  },
+  {
+   "id": "lithospheric-mantle",
+   "mesh": "lithospheric-mantle",
+   "name": "Lithospheric mantle",
+   "group": "mantle",
+   "parent": null,
+   "description": "The cool, rigid top of the mantle that is attached to the crust. Crust plus this layer forms the lithosphere, which is what tectonic plates are made of.",
+   "facts": [
+    "The lithosphere averages roughly 100 km thick.",
+    "The boundary between crust and mantle is called the Moho."
+   ],
+   "center": [
+    0.0,
+    1.06,
+    0.0
+   ],
+   "explode": [
+    -3.023,
+    2.3,
+    1.663
+   ],
+   "layer": 7
+  },
+  {
+   "id": "oceanic-crust",
+   "mesh": "oceanic-crust",
+   "name": "Oceanic crust",
+   "group": "crust",
+   "parent": null,
+   "description": "The dark, dense basalt rock that forms the ocean floor. It is made at mid-ocean ridges and is much thinner than continental crust, though drawn thicker here.",
+   "facts": [
+    "Typically about 5 to 10 km thick.",
+    "No ocean floor is older than about 200 million years because it is recycled at subduction zones.",
+    "It is denser than continental crust, so it sinks beneath it."
+   ],
+   "center": [
+    0.0,
+    1.0688,
+    0.0
+   ],
+   "explode": [
+    3.023,
+    4.6,
+    -1.663
+   ],
+   "layer": 8
+  },
+  {
+   "id": "continental-crust",
+   "mesh": "continental-crust",
+   "name": "Continental crust",
+   "group": "crust",
+   "parent": null,
+   "description": "The thick, lighter granite-like crust that makes up the continents, with deeper roots under the continents. Shown as the footprint of the continents on the crust layer.",
+   "facts": [
+    "Typically about 30 to 50 km thick, and thicker under mountain ranges.",
+    "Its oldest rocks are around 4 billion years old.",
+    "It is less dense than oceanic crust, so it floats higher and is rarely recycled."
+   ],
+   "center": [
+    -0.0032,
+    1.0518,
+    -0.0695
+   ],
+   "explode": [
+    3.023,
+    4.6,
+    -1.663
+   ],
+   "layer": 8
+  },
+  {
+   "id": "pacific-plate",
+   "mesh": "pacific-plate",
+   "name": "Pacific Plate",
+   "group": "plates",
+   "parent": null,
+   "description": "The largest tectonic plate, made mostly of oceanic lithosphere. It is ringed by subduction zones, volcanoes and earthquakes known as the Ring of Fire. Its outline here is approximate.",
+   "facts": [
+    "About 103 million km2.",
+    "Hawaii sits in the middle of this plate, over a hotspot."
+   ],
+   "center": [
+    0.1827,
+    0.9651,
+    0.4021
+   ],
+   "explode": [
+    1.059,
+    4.6,
+    -0.361
+   ],
+   "layer": 9
+  },
+  {
+   "id": "north-american-plate",
+   "mesh": "north-american-plate",
+   "name": "North American Plate",
+   "group": "plates",
+   "parent": null,
+   "description": "The plate carrying North America, Greenland and part of the North Atlantic seafloor. Its outline here is approximate.",
+   "facts": [
+    "About 76 million km2.",
+    "Its eastern edge is the Mid-Atlantic Ridge, where it moves away from Eurasia.",
+    "The San Andreas Fault marks part of its boundary with the Pacific Plate."
+   ],
+   "center": [
+    0.3711,
+    1.6497,
+    -0.1241
+   ],
+   "explode": [
+    1.134,
+    4.753,
+    -0.532
+   ],
+   "layer": 9
+  },
+  {
+   "id": "eurasian-plate",
+   "mesh": "eurasian-plate",
+   "name": "Eurasian Plate",
+   "group": "plates",
+   "parent": null,
+   "description": "The plate carrying most of Europe and Asia. Its outline here is approximate.",
+   "facts": [
+    "About 68 million km2.",
+    "It collides with the Indo-Australian Plate along the Himalayas."
+   ],
+   "center": [
+    -0.3362,
+    1.5261,
+    -0.0436
+   ],
+   "explode": [
+    0.9,
+    4.764,
+    -0.593
+   ],
+   "layer": 9
+  },
+  {
+   "id": "african-plate",
+   "mesh": "african-plate",
+   "name": "African Plate",
+   "group": "plates",
+   "parent": null,
+   "description": "The plate carrying Africa and surrounding ocean floor. Its outline here is approximate.",
+   "facts": [
+    "About 61 million km2.",
+    "The East African Rift is slowly splitting it into smaller plates."
+   ],
+   "center": [
+    -0.1275,
+    0.911,
+    -0.6259
+   ],
+   "explode": [
+    0.939,
+    4.61,
+    -0.742
+   ],
+   "layer": 9
+  },
+  {
+   "id": "antarctic-plate",
+   "mesh": "antarctic-plate",
+   "name": "Antarctic Plate",
+   "group": "plates",
+   "parent": null,
+   "description": "The plate carrying Antarctica and the seafloor around it. It is almost entirely bordered by spreading ridges. Its outline here is approximate.",
+   "facts": [
+    "About 61 million km2."
+   ],
+   "center": [
+    0.0502,
+    0.1995,
+    -0.0408
+   ],
+   "explode": [
+    1.008,
+    4.4,
+    -0.554
+   ],
+   "layer": 9
+  },
+  {
+   "id": "indo-australian-plate",
+   "mesh": "indo-australian-plate",
+   "name": "Indo-Australian Plate",
+   "group": "plates",
+   "parent": null,
+   "description": "The plate carrying India, Australia and the seafloor between and around them. Some scientists treat India and Australia as two separate plates. Its outline here is approximate.",
+   "facts": [
+    "About 59 million km2.",
+    "It moves north at roughly 6 to 7 cm a year."
+   ],
+   "center": [
+    -0.5882,
+    0.8552,
+    0.1951
+   ],
+   "explode": [
+    0.826,
+    4.532,
+    -0.506
+   ],
+   "layer": 9
+  },
+  {
+   "id": "south-american-plate",
+   "mesh": "south-american-plate",
+   "name": "South American Plate",
+   "group": "plates",
+   "parent": null,
+   "description": "The plate carrying South America and part of the South Atlantic seafloor. Its outline here is approximate.",
+   "facts": [
+    "About 44 million km2.",
+    "The Nazca Plate (merged into the Pacific Plate here) sinks beneath its western edge, building the Andes."
+   ],
+   "center": [
+    0.6282,
+    0.8314,
+    -0.3683
+   ],
+   "explode": [
+    1.172,
+    4.538,
+    -0.649
+   ],
+   "layer": 9
+  },
+  {
+   "id": "mid-ocean-ridge",
+   "mesh": "mid-ocean-ridge",
+   "name": "Mid-ocean ridge",
+   "group": "plates",
+   "parent": null,
+   "description": "A chain of underwater mountains where plates move apart and magma wells up to make new oceanic crust. Shown schematically along the line of the East Pacific Rise.",
+   "facts": [
+    "The global ridge system is about 65,000 km long.",
+    "Plates spread apart at a few centimetres a year, about as fast as fingernails grow.",
+    "The youngest seafloor is at the ridge and gets older farther away."
+   ],
+   "center": [
+    0.6745,
+    0.6382,
+    0.3276
+   ],
+   "explode": [
+    1.176,
+    4.515,
+    -0.486
+   ],
+   "layer": 9
+  },
+  {
+   "id": "oceanic-trench",
+   "mesh": "oceanic-trench",
+   "name": "Oceanic trench",
+   "group": "plates",
+   "parent": null,
+   "description": "A long, narrow, very deep trough where one plate bends and sinks beneath another. Shown schematically along the line of the Peru-Chile Trench.",
+   "facts": [
+    "The Peru-Chile Trench is about 8 km deep.",
+    "The deepest trench, the Mariana Trench, is nearly 11 km deep.",
+    "Trenches mark subduction zones, which produce many of the largest earthquakes."
+   ],
+   "center": [
+    0.8245,
+    0.6518,
+    -0.2193
+   ],
+   "explode": [
+    1.188,
+    4.532,
+    -0.606
+   ],
+   "layer": 9
+  },
+  {
+   "id": "oceans",
+   "mesh": "oceans",
+   "name": "Oceans",
+   "group": "surface",
+   "parent": null,
+   "description": "A shell of salt water covering most of Earth's surface. It is drawn thicker than true scale so it reads as a layer.",
+   "facts": [
+    "Oceans cover about 71% of Earth's surface.",
+    "The average depth is about 3.7 km; the deepest point, Challenger Deep, is almost 11 km down.",
+    "Around 97% of Earth's water is in the oceans."
+   ],
+   "center": [
+    0.0,
+    1.055,
+    0.0
+   ],
+   "explode": [
+    -1.008,
+    4.6,
+    0.554
+   ],
+   "layer": 10
+  },
+  {
+   "id": "hotspot-volcano",
+   "mesh": "hotspot-volcano",
+   "name": "Hotspot volcano",
+   "group": "features",
+   "parent": null,
+   "description": "A volcano that forms over a mantle plume. As the plate drifts over the plume, new volcanoes form and old ones go extinct, leaving a chain of islands.",
+   "facts": [
+    "The Hawaiian-Emperor chain is about 6,000 km long.",
+    "Mauna Kea rises more than 10 km from the seafloor to its summit."
+   ],
+   "center": [
+    0.7407,
+    1.7181,
+    0.0
+   ],
+   "explode": [
+    -1.008,
+    4.6,
+    0.554
+   ],
+   "layer": 10
+  },
+  {
+   "id": "arc-volcano",
+   "mesh": "arc-volcano",
+   "name": "Subduction-zone volcano",
+   "group": "features",
+   "parent": null,
+   "description": "A volcano above a sinking slab. Water released from the slab lowers the melting point of the mantle above it, and the magma rises to the surface.",
+   "facts": [
+    "Examples include the Andes, the Cascades and Japan.",
+    "About 75% of the world's volcanoes lie in the Pacific Ring of Fire."
+   ],
+   "center": [
+    0.0,
+    1.9347,
+    0.4795
+   ],
+   "explode": [
+    -1.008,
+    4.6,
+    0.554
+   ],
+   "layer": 10
+  },
+  {
+   "id": "north-america",
+   "mesh": "north-america",
+   "name": "North America",
+   "group": "surface",
+   "parent": null,
+   "description": "The continent stretching from the Arctic to Central America. In this simplified model Greenland and the Canadian Arctic islands are drawn as part of it.",
+   "facts": [
+    "About 24.7 million km2, the third-largest continent.",
+    "Most of it sits on the North American Plate."
+   ],
+   "center": [
+    0.522,
+    1.6217,
+    -0.1878
+   ],
+   "explode": [
+    -0.944,
+    4.677,
+    0.565
+   ],
+   "layer": 11
+  },
+  {
+   "id": "south-america",
+   "mesh": "south-america",
+   "name": "South America",
+   "group": "surface",
+   "parent": null,
+   "description": "The continent between the Pacific and Atlantic oceans, running from the Caribbean coast to Cape Horn. Its outline here is simplified.",
+   "facts": [
+    "About 17.8 million km2, the fourth-largest continent.",
+    "The Andes are the longest continental mountain range, about 7,000 km.",
+    "The Amazon carries more water than any other river."
+   ],
+   "center": [
+    0.7759,
+    0.753,
+    -0.4909
+   ],
+   "explode": [
+    -0.924,
+    4.574,
+    0.506
+   ],
+   "layer": 11
+  },
+  {
+   "id": "europe",
+   "mesh": "europe",
+   "name": "Europe",
+   "group": "surface",
+   "parent": null,
+   "description": "A continent on the western end of the Eurasian landmass, including the British Isles and Iceland here. The Europe-Asia border is a convention, drawn roughly along the Urals and Caucasus.",
+   "facts": [
+    "About 10 million km2, the second-smallest continent.",
+    "Europe and Asia form one connected landmass called Eurasia."
+   ],
+   "center": [
+    -0.1869,
+    1.8279,
+    -0.478
+   ],
+   "explode": [
+    -1.024,
+    4.679,
+    0.495
+   ],
+   "layer": 11
+  },
+  {
+   "id": "africa",
+   "mesh": "africa",
+   "name": "Africa",
+   "group": "surface",
+   "parent": null,
+   "description": "The continent that straddles the equator, with Madagascar included here. It is the second-largest continent.",
+   "facts": [
+    "About 30 million km2.",
+    "The Sahara is the largest hot desert in the world.",
+    "The East African Rift is a zone where the African Plate is slowly pulling apart."
+   ],
+   "center": [
+    -0.2397,
+    1.0738,
+    -0.8111
+   ],
+   "explode": [
+    -1.042,
+    4.605,
+    0.46
+   ],
+   "layer": 11
+  },
+  {
+   "id": "asia",
+   "mesh": "asia",
+   "name": "Asia",
+   "group": "surface",
+   "parent": null,
+   "description": "The largest continent, covering the east of the Eurasian landmass plus Arabia and the large island groups of south-east Asia and Japan.",
+   "facts": [
+    "About 44.6 million km2, roughly 30% of Earth's land.",
+    "Mount Everest, at about 8,849 m, is the highest point above sea level.",
+    "The Himalayas rose where the Indian and Eurasian plates collided."
+   ],
+   "center": [
+    -0.5002,
+    1.4743,
+    -0.0548
+   ],
+   "explode": [
+    -1.078,
+    4.671,
+    0.554
+   ],
+   "layer": 11
+  },
+  {
+   "id": "australia",
+   "mesh": "australia",
+   "name": "Australia",
+   "group": "surface",
+   "parent": null,
+   "description": "The smallest continent, drawn here with Tasmania and New Guinea, which share its continental shelf.",
+   "facts": [
+    "About 7.7 million km2 for the mainland.",
+    "It is drifting north by several centimetres a year on the Indo-Australian Plate."
+   ],
+   "center": [
+    -0.6236,
+    0.6917,
+    0.6068
+   ],
+   "explode": [
+    -1.073,
+    4.558,
+    0.617
+   ],
+   "layer": 11
+  },
+  {
+   "id": "antarctica",
+   "mesh": "antarctica",
+   "name": "Antarctica",
+   "group": "surface",
+   "parent": null,
+   "description": "The continent around the South Pole. The rocky land is shown here under its ice sheet, with a simplified outline.",
+   "facts": [
+    "About 14 million km2, almost entirely covered by ice.",
+    "The coldest temperature ever recorded on Earth, -89.2 C, was measured here."
+   ],
+   "center": [
+    0.012,
+    0.093,
+    -0.0307
+   ],
+   "explode": [
+    -1.008,
+    4.5,
+    0.545
+   ],
+   "layer": 11
+  },
+  {
+   "id": "arctic-ice-cap",
+   "mesh": "arctic-ice-cap",
+   "name": "Arctic sea ice",
+   "group": "surface",
+   "parent": null,
+   "description": "A cap of floating sea ice on the Arctic Ocean. Unlike Antarctica there is no continent beneath it, and its extent changes with the seasons.",
+   "facts": [
+    "Arctic sea ice is frozen ocean water, usually only a few metres thick.",
+    "It grows in winter and shrinks in summer."
+   ],
+   "center": [
+    -0.0126,
+    2.0364,
+    0.0193
+   ],
+   "explode": [
+    -1.008,
+    4.7,
+    0.554
+   ],
+   "layer": 11
+  },
+  {
+   "id": "antarctic-ice-sheet",
+   "mesh": "antarctic-ice-sheet",
+   "name": "Antarctic ice sheet",
+   "group": "surface",
+   "parent": null,
+   "description": "A huge sheet of ice resting on the Antarctic continent, built up from snow over millions of years. Its thickness is exaggerated here.",
+   "facts": [
+    "It is more than 4 km thick in places.",
+    "It holds the majority of the world's fresh water.",
+    "If it all melted, global sea level would rise by about 58 m."
+   ],
+   "center": [
+    0.0136,
+    0.0727,
+    -0.0261
+   ],
+   "explode": [
+    -1.008,
+    4.48,
+    0.554
+   ],
+   "layer": 12
+  },
+  {
+   "id": "atmosphere",
+   "mesh": "atmosphere",
+   "name": "Atmosphere",
+   "group": "surface",
+   "parent": null,
+   "description": "The thin blanket of gases held around Earth by gravity. It is drawn as a shell much thicker than true scale.",
+   "facts": [
+    "Dry air is about 78% nitrogen and 21% oxygen.",
+    "Most weather happens in the lowest layer, the troposphere, which is roughly 8 to 15 km deep.",
+    "The Karman line at 100 km is a common boundary with space."
+   ],
+   "center": [
+    0.0,
+    1.055,
+    0.0
+   ],
+   "explode": [
+    -3.023,
+    4.6,
+    1.663
+   ],
+   "layer": 13
+  }
+ ]
+}

@@ -1,0 +1,1450 @@
+##### bone
+2772|Hyoid bone|1.7
+3152|Right hip bone|315.0
+3154|Tenth thoracic vertebra|36.3
+3155|Eleventh thoracic vertebra|37.4
+3156|Twelfth thoracic vertebra|38.5
+3157|First lumbar vertebra|41.2
+3158|First thoracic vertebra|15.1
+3159|Second lumbar vertebra|43.5
+3160|Second thoracic vertebra|17.5
+3161|Third cervical vertebra|9.1
+3162|Third lumbar vertebra|47.3
+3163|Third thoracic vertebra|18.6
+3164|Fourth cervical vertebra|8.5
+3165|Fourth lumbar vertebra|46.3
+3166|Fourth thoracic vertebra|19.0
+3167|Fifth cervical vertebra|9.9
+3168|Fifth lumbar vertebra|52.0
+3169|Fifth thoracic vertebra|21.3
+3170|Sixth cervical vertebra|10.0
+3171|Sixth thoracic vertebra|23.5
+3172|Seventh cervical vertebra|12.7
+3173|Seventh thoracic vertebra|27.7
+3174|Eighth thoracic vertebra|27.8
+3175|Ninth thoracic vertebra|32.0
+3176|Atlas|9.9
+3177|Axis|12.1
+3179|Distal phalanx of left second toe|0.3
+3180|Distal phalanx of left third toe|0.2
+3181|Distal phalanx of left fourth toe|0.2
+3182|Distal phalanx of left big toe|1.7
+3183|Distal phalanx of left index finger|0.4
+3184|Distal phalanx of left little finger|0.2
+3185|Distal phalanx of left little toe|0.1
+3186|Distal phalanx of left middle finger|0.4
+3187|Distal phalanx of left ring finger|0.2
+3188|Distal phalanx of left thumb|0.7
+3189|Distal phalanx of right second toe|0.3
+3190|Distal phalanx of right third toe|0.2
+3191|Distal phalanx of right fourth toe|0.2
+3192|Distal phalanx of right big toe|1.7
+3193|Distal phalanx of right index finger|0.4
+3194|Distal phalanx of right little finger|0.2
+3195|Distal phalanx of right little toe|0.1
+3196|Distal phalanx of right middle finger|0.3
+3197|Distal phalanx of right ring finger|0.2
+3198|Distal phalanx of right thumb|0.7
+3199|Ethmoid|16.5
+3200|Frontal bone|95.6
+3201|Hyoid bone|1.7
+3225|Left tenth rib|17.0
+3226|Left eleventh rib|11.3
+3227|Left twelfth rib|6.4
+3228|Left first rib|6.1
+3229|Left second rib|14.3
+3230|Left third rib|17.9
+3231|Left fourth rib|24.8
+3232|Left fifth rib|30.0
+3233|Left sixth rib|31.3
+3234|Left seventh rib|31.9
+3235|Left eighth rib|24.0
+3236|Left ninth rib|21.0
+3237|Left clavicle|26.8
+3240|Left first metacarpal bone|4.2
+3241|Left first metatarsal bone|13.3
+3243|Left second metacarpal bone|5.8
+3244|Left second metatarsal bone|5.4
+3246|Left third metacarpal bone|5.6
+3247|Left third metatarsal bone|5.4
+3249|Left fourth metacarpal bone|3.6
+3250|Left fourth metatarsal bone|5.2
+3252|Left fifth metacarpal bone|3.4
+3253|Left fifth metatarsal bone|7.6
+3256|Left calcaneus|52.8
+3257|Left capitate|2.3
+3258|Left cuboid bone|11.4
+3259|Left femur|496.9
+3260|Left fibula|55.0
+3261|Left hamate|1.8
+3262|Left humerus|154.5
+3263|Left inferior nasal concha|1.0
+3264|Left intermediate cuneiform bone|2.7
+3265|Left lacrimal bone|1.1
+3266|Sesamoid bone of left foot|0.1
+3267|Left lateral cuneiform bone|4.4
+3268|Left lunate|1.2
+3269|Left maxilla|24.8
+3270|Sesamoid bone of left foot|0.3
+3271|Left medial cuneiform bone|7.9
+3272|Left nasal bone|0.8
+3273|Left palatine bone|4.3
+3274|Left parietal bone|79.4
+3275|Left patella|11.2
+3276|Left pisiform|0.4
+3277|Left radius|49.0
+3278|Left scaphoid|1.6
+3279|Left scapula|73.2
+3280|Left talus|29.1
+3281|Left temporal bone|36.9
+3282|Left tibia|295.0
+3283|Left trapezium|1.5
+3284|Left trapezoid|0.8
+3285|Left triquetral|1.0
+3286|Left ulna|44.2
+3287|Left zygomatic bone|5.7
+3288|Left hip bone|309.9
+3289|Mandible|52.4
+3291|Middle phalanx of left ring finger|1.0
+3292|Middle phalanx of right ring finger|1.0
+3293|Middle phalanx of left second toe|0.5
+3294|Middle phalanx of left third toe|0.4
+3295|Middle phalanx of left fourth toe|0.3
+3296|Middle phalanx of left index finger|0.8
+3297|Middle phalanx of left little finger|0.5
+3298|Middle phalanx of left little toe|0.2
+3299|Middle phalanx of left middle finger|1.1
+3300|Middle phalanx of right second toe|0.5
+3301|Middle phalanx of right third toe|0.4
+3302|Middle phalanx of right fourth toe|0.3
+3303|Middle phalanx of right index finger|0.8
+3304|Middle phalanx of right little finger|0.6
+3305|Middle phalanx of right little toe|0.2
+3306|Middle phalanx of right middle finger|1.2
+3307|Navicular bone of left foot|7.5
+3308|Navicular bone of right foot|7.5
+3309|Occipital bone|84.9
+3310|Proximal phalanx of right big toe|4.2
+3311|Proximal phalanx of left third toe|1.0
+3312|Proximal phalanx of left fourth toe|0.9
+3313|Proximal phalanx of left index finger|2.1
+3314|Proximal phalanx of left little finger|1.5
+3315|Proximal phalanx of left little toe|1.0
+3316|Proximal phalanx of left middle finger|3.1
+3317|Proximal phalanx of left ring finger|2.3
+3318|Proximal phalanx of left thumb|1.8
+3319|Proximal phalanx of right second toe|1.2
+3320|Proximal phalanx of right third toe|1.0
+3321|Proximal phalanx of right fourth toe|0.9
+3322|Proximal phalanx of right index finger|2.4
+3323|Proximal phalanx of right little finger|1.5
+3324|Proximal phalanx of right little toe|1.0
+3325|Proximal phalanx of right middle finger|3.1
+3326|Proximal phalanx of right ring finger|2.3
+3327|Proximal phalanx of right thumb|1.8
+3328|Proximal phalanx of left second toe|1.2
+3329|Proximal phalanx of left big toe|4.2
+3330|Right tenth rib|17.0
+3331|Right eleventh rib|11.3
+3332|Right twelfth rib|6.4
+3334|Right first rib|6.1
+3336|Right second rib|14.3
+3338|Right third rib|17.9
+3340|Right fourth rib|24.8
+3342|Right fifth rib|30.0
+3344|Right sixth rib|31.3
+3346|Right seventh rib|31.9
+3347|Right eighth rib|24.0
+3348|Right ninth rib|21.0
+3349|Right radius|39.0
+3350|Right first metacarpal bone|4.1
+3351|Right first metatarsal bone|13.3
+3352|Right second metacarpal bone|5.8
+3353|Right second metatarsal bone|5.5
+3354|Right third metacarpal bone|5.5
+3355|Right third metatarsal bone|5.4
+3356|Right fourth metacarpal bone|3.6
+3357|Right fourth metatarsal bone|5.3
+3358|Right fifth metacarpal bone|3.3
+3359|Right fifth metatarsal bone|7.5
+3360|Right calcaneus|52.7
+3361|Right capitate|2.3
+3362|Right clavicle|26.8
+3364|Right cuboid bone|11.5
+3365|Right femur|496.8
+3366|Right fibula|54.9
+3367|Right hamate|1.9
+3368|Right humerus|154.5
+3369|Right inferior nasal concha|0.9
+3370|Right intermediate cuneiform bone|2.7
+3371|Right lacrimal bone|1.0
+3372|Sesamoid bone of right foot|0.1
+3373|Right lateral cuneiform bone|4.4
+3374|Right lunate|1.2
+3375|Right maxilla|23.3
+3376|Sesamoid bone of right foot|0.3
+3377|Right medial cuneiform bone|8.0
+3378|Right nasal bone|0.7
+3379|Right palatine bone|4.4
+3380|Right parietal bone|77.9
+3381|Right patella|11.2
+3382|Right pisiform|0.4
+3383|Right scaphoid|1.6
+3384|Right scapula|73.1
+3385|Right talus|29.1
+3386|Right temporal bone|37.3
+3387|Right tibia|296.3
+3388|Right trapezium|1.5
+3389|Right trapezoid|0.8
+3390|Right triquetral|0.9
+3391|Right ulna|36.7
+3392|Right zygomatic bone|5.6
+3393|Sacrum|179.2
+3394|Sphenoid bone|47.2
+3395|Vomer|2.4
+##### muscle
+1294|Left inferior oblique|0.3
+1295|Left inferior rectus|0.6
+1304|Left lateral rectus|0.5
+1306|Left levator palpebrae superioris|0.8
+1308|Left medial rectus|0.4
+1322|Left superior oblique|0.5
+1323|Left superior rectus|0.5
+1345|Right inferior oblique|0.3
+1346|Right inferior rectus|0.6
+1355|Right lateral rectus|0.5
+1357|Right levator palpebrae superioris|0.8
+1359|Right medial rectus|0.4
+1373|Right superior oblique|0.5
+1374|Right superior rectus|0.5
+1383|First lumbrical of right foot|1.0
+1383M|First lumbrical of left foot|0.9
+1384|First plantar interosseous of right foot|0.4
+1384M|First plantar interosseous of left foot|0.5
+1385|Second lumbrical of right foot|0.7
+1385M|Second lumbrical of left foot|0.6
+1386|Second plantar interosseous of right foot|0.4
+1386M|Second plantar interosseous of left foot|0.4
+1387|Third lumbrical of right foot|0.8
+1387M|Third lumbrical of left foot|0.7
+1388|Third plantar interosseous of right foot|0.3
+1388M|Third plantar interosseous of left foot|0.3
+1389|Fourth lumbrical of right foot|0.7
+1389M|Fourth lumbrical of left foot|0.6
+1390|Abductor digiti minimi of right foot|4.3
+1390M|Abductor digiti minimi of left foot|4.1
+1391|Flexor digiti minimi brevis of right foot|1.2
+1391M|Flexor digiti minimi brevis of left foot|1.2
+1399|Opponens digiti minimi of right foot|0.4
+1399M|Opponens digiti minimi of left foot|0.5
+1400|Right abductor hallucis|8.8
+1400M|Left abductor hallucis|8.9
+1401|Right adductor brevis|49.6
+1401M|Left adductor brevis|49.1
+1402|Right adductor longus|142.6
+1402M|Left adductor longus|141.9
+1403|Right adductor magnus|484.5
+1403M|Left adductor magnus|481.3
+1404|Right adductor minimus|15.2
+1404M|Left adductor minimus|15.0
+1406|Right extensor digitorum longus|39.3
+1406M|Left extensor digitorum longus|38.8
+1407|Right extensor hallucis brevis|3.8
+1407M|Left extensor hallucis brevis|3.8
+1408|Right extensor hallucis longus|7.3
+1408M|Left extensor hallucis longus|7.3
+1409|Right fibularis brevis|12.7
+1409M|Left fibularis brevis|12.3
+1410|Right fibularis longus|62.4
+1410M|Left fibularis longus|62.1
+1411|Right fibularis tertius|1.7
+1411M|Left fibularis tertius|1.5
+1412|Right flexor accessorius|4.3
+1412M|Left flexor accessorius|4.1
+1413|Right flexor digitorum brevis|14.6
+1413M|Left flexor digitorum brevis|14.4
+1414|Right flexor digitorum longus|44.1
+1414M|Left flexor digitorum longus|43.5
+1415|Right flexor hallucis longus|54.7
+1415M|Left flexor hallucis longus|53.8
+1416|Right gemellus inferior|4.2
+1416M|Left gemellus inferior|3.7
+1417|Right gemellus superior|4.6
+1417M|Left gemellus superior|3.3
+1418|Right gluteus maximus|363.9
+1418M|Left gluteus maximus|355.2
+1419|Right gluteus medius|211.2
+1419M|Left gluteus medius|210.2
+1420|Right gluteus minimus|116.7
+1420M|Left gluteus minimus|116.1
+1421|Right gracilis|110.1
+1421M|Left gracilis|109.4
+1422|Right iliacus|122.6
+1422M|Left iliacus|121.2
+1425|Right obturator externus|17.8
+1425M|Left obturator externus|18.3
+1426|Right obturator internus|17.2
+1426M|Left obturator internus|16.8
+1427|Right pectineus|55.3
+1427M|Left pectineus|54.6
+1428|Right piriformis|29.2
+1428M|Left piriformis|29.2
+1429|Right plantaris|32.8
+1429M|Left plantaris|32.5
+1430|Right popliteus|26.9
+1430M|Left popliteus|26.5
+1431|Right psoas major|173.7
+1431M|Left psoas major|172.9
+1432|Right quadratus femoris|12.9
+1432M|Left quadratus femoris|12.8
+1434|Right sartorius|70.2
+1434M|Left sartorius|69.0
+1435|Right semimembranosus|321.3
+1435M|Left semimembranosus|320.1
+1436|Right semitendinosus|132.8
+1436M|Left semitendinosus|131.5
+1437|Right soleus|320.5
+1437M|Left soleus|317.8
+1438|Right tensor fasciae latae|49.3
+1438M|Left tensor fasciae latae|48.3
+1439|Right tibialis anterior|112.3
+1439M|Left tibialis anterior|110.9
+1440|Right tibialis posterior|50.4
+1440M|Left tibialis posterior|49.9
+1449M|Left coccygeus|3.6
+1450M|External anal sphincter|0.4
+1451M|External intercostal muscle|80.7
+1452|Right external oblique|263.6
+1452M|Left external oblique|263.6
+1454M|Innermost intercostal muscle|64.0
+1455M|Internal intercostal muscle|64.6
+1456|Right pectoralis minor|37.2
+1456M|Left pectoralis minor|37.1
+1459|Right serratus anterior|142.2
+1459M|Left serratus anterior|142.0
+1460|Right subclavius|3.1
+1460M|Left subclavius|3.1
+1461|Right transversus thoracis|11.3
+1461M|Left transversus thoracis|12.2
+1466|Abductor digiti minimi of right hand|1.8
+1466M|Abductor digiti minimi of left hand|1.8
+1469|Left flexor pollicis brevis|0.8
+1469M|Right flexor pollicis brevis|1.1
+1470|Flexor digiti minimi brevis of right hand|0.6
+1470M|Flexor digiti minimi brevis of left hand|0.7
+1472|Right extensor carpi ulnaris|10.3
+1472M|Left extensor carpi ulnaris|10.7
+1475|Right flexor digitorum superficialis|47.7
+1475M|Left flexor digitorum superficialis|48.0
+1482|Opponens digiti minimi of right hand|1.0
+1482M|Opponens digiti minimi of left hand|1.1
+1483|Right abductor pollicis brevis|1.8
+1483M|Left abductor pollicis brevis|2.1
+1484|Right abductor pollicis longus|15.9
+1484M|Left abductor pollicis longus|16.3
+1485|Right anconeus|7.5
+1485M|Left anconeus|7.8
+1486|Right brachialis|76.7
+1486M|Left brachialis|76.4
+1487|Right brachioradialis|79.1
+1487M|Left brachioradialis|78.8
+1488|Right coracobrachialis|21.1
+1488M|Left coracobrachialis|20.3
+1489|Right extensor carpi radialis brevis|19.8
+1489M|Left extensor carpi radialis brevis|20.0
+1490|Right extensor carpi radialis longus|25.3
+1490M|Left extensor carpi radialis longus|24.6
+1491|Right extensor digiti minimi|6.7
+1491M|Left extensor digiti minimi|7.8
+1492|Right extensor digitorum|29.1
+1492M|Left extensor digitorum|29.8
+1493|Right extensor indicis|3.0
+1493M|Left extensor indicis|3.3
+1494|Right extensor pollicis brevis|3.7
+1494M|Left extensor pollicis brevis|2.7
+1495|Right extensor pollicis longus|5.0
+1495M|Left extensor pollicis longus|5.0
+1496|Right flexor carpi radialis|22.0
+1496M|Left flexor carpi radialis|21.0
+1497|Right flexor digitorum profundus|54.0
+1497M|Left flexor digitorum profundus|53.5
+1498|Right flexor pollicis longus|5.4
+1498M|Left flexor pollicis longus|5.8
+1499|Right flexor digitorum superficialis|16.8
+1499M|Left flexor digitorum superficialis|16.2
+1500|Right infraspinatus muscle|106.3
+1500M|Left infraspinatus muscle|104.4
+1501|Right opponens pollicis|2.0
+1501M|Left opponens pollicis|2.2
+1502|Right palmaris longus|15.7
+1502M|Left palmaris longus|16.9
+1503|Right pronator quadratus|6.6
+1503M|Left pronator quadratus|6.6
+1504|Right subscapularis|46.5
+1504M|Left subscapularis|45.9
+1505|Right supinator|11.3
+1505M|Left supinator|11.2
+1506|Right supraspinatus|33.6
+1506M|Left supraspinatus|33.3
+1507|Right teres major|37.4
+1507M|Left teres major|36.3
+1508|Right teres minor|32.8
+1508M|Left teres minor|32.2
+1517|Right extensor carpi ulnaris|6.3
+1517M|Left extensor carpi ulnaris|6.8
+1522|Right lumbar rotator|3.6
+1522M|Left lumbar rotator|5.3
+1524|Right cervical rotator|2.5
+1524M|Left cervical rotator|1.3
+1525M|Thoracic rotator|8.9
+1526|Right iliocostalis cervicis|6.6
+1526M|Left iliocostalis cervicis|6.7
+1527|Right iliocostalis lumborum|52.2
+1527M|Left iliocostalis lumborum|52.1
+1528|Right iliocostalis thoracis|25.5
+1528M|Left iliocostalis thoracis|25.3
+1532|Right levator scapulae|13.0
+1532M|Left levator scapulae|13.0
+1533|Right longissimus capitis|3.5
+1533M|Left longissimus capitis|3.4
+1534|Right longissimus cervicis|5.4
+1534M|Left longissimus cervicis|5.4
+1535|Right longissimus thoracis|112.5
+1535M|Left longissimus thoracis|112.1
+1536|Right rhomboid major|20.4
+1536M|Left rhomboid major|20.4
+1537|Right rhomboid minor|5.3
+1537M|Left rhomboid minor|5.4
+1538|Right semispinalis capitis|7.2
+1538M|Left semispinalis capitis|7.5
+1539|Right semispinalis cervicis|5.8
+1539M|Left semispinalis cervicis|5.7
+1540|Right semispinalis thoracis|14.5
+1540M|Left semispinalis thoracis|14.2
+1541|Right serratus posterior inferior|57.9
+1541M|Left serratus posterior inferior|57.5
+1542|Right serratus posterior superior|20.0
+1542M|Left serratus posterior superior|19.8
+1543M|Spinalis|1.2
+1544|Right spinalis thoracis|7.9
+1544M|Left spinalis thoracis|7.8
+1545|Right splenius capitis|26.0
+1545M|Left splenius capitis|25.9
+1546|Right splenius cervicis|11.6
+1546M|Left splenius cervicis|11.5
+1547M|Lateral lumbar intertransversarius|4.0
+1548M|Medial lumbar intertransversarius|2.3
+1551|Right interspinalis thoracis|0.3
+1551M|Left interspinalis thoracis|0.3
+1555|Left digastric|0.6
+1556|Right digastric|0.6
+1558|Left platysma|39.9
+1559|Left geniohyoid|0.6
+1560|Left digastric|0.0
+1561|Left longus capitis|4.8
+1562|Left mylohyoid|1.9
+1563|Left obliquus capitis inferior|2.6
+1564|Left obliquus capitis superior|1.3
+1565|Left omohyoid|4.9
+1566|Left rectus capitis anterior|0.7
+1567|Left rectus capitis posterior major|4.7
+1568|Left rectus capitis posterior minor|1.5
+1569|Left rectus capitis lateralis|0.6
+1570|Left scalenus anterior|2.8
+1571|Left scalenus medius|4.9
+1572|Left scalenus posterior|2.6
+1573|Left sternocleidomastoid|47.1
+1574|Left sternohyoid|5.0
+1575|Left sternothyroid|4.8
+1576|Left stylohyoid|0.8
+1577|Left thyrohyoid|0.8
+1578|Left digastric|2.5
+1579|Right digastric|2.5
+1580|Right geniohyoid|0.6
+1582|Right longus capitis|4.7
+1583|Right mylohyoid|1.9
+1584|Right obliquus capitis inferior|2.6
+1585|Right obliquus capitis superior|1.3
+1586|Right omohyoid|4.9
+1587|Right platysma|40.3
+1588|Right rectus capitis anterior|0.7
+1589|Right rectus capitis posterior major|4.7
+1590|Right rectus capitis posterior minor|1.6
+1591|Right rectus capitis lateralis|0.5
+1592|Right scalenus anterior|2.8
+1593|Right scalenus medius|4.9
+1594|Right scalenus posterior|2.6
+1595|Right sternocleidomastoid|47.1
+1596|Right sternohyoid|5.0
+1597|Right sternothyroid|4.8
+1598|Right stylohyoid|0.8
+1599|Right thyrohyoid|0.8
+2542|Left coccygeus|3.6
+2543|External anal sphincter|0.4
+2547|Right coccygeus|3.6
+2548|External anal sphincter|0.4
+2738|Left genioglossus|5.0
+2739|Left hyoglossus|0.5
+2740|Left inferior pharyngeal constrictor|3.2
+2741|Left levator veli palatini|0.5
+2742|Right middle pharyngeal constrictor|2.5
+2743|Left palatopharyngeus|2.8
+2745|Left salpingopharyngeus|0.2
+2746|Left stylopharyngeus|1.1
+2747|Left superior pharyngeal constrictor|4.3
+2748|Left tensor veli palatini|0.5
+2750|Right genioglossus|4.8
+2751|Right hyoglossus|0.6
+2752|Right inferior pharyngeal constrictor|3.2
+2753|Right levator veli palatini|0.6
+2754|Left middle pharyngeal constrictor|2.5
+2755|Right palatopharyngeus|2.8
+2757|Right salpingopharyngeus|0.2
+2758|Right stylopharyngeus|1.2
+2759|Right superior pharyngeal constrictor|4.3
+2760|Right tensor veli palatini|0.6
+2762|Uvular muscle|0.1
+2778|Left lateral crico-arytenoid|0.0
+2780|Left oblique arytenoid|0.0
+2782|Left posterior crico-arytenoid|0.2
+2784|Left thyro-arytenoid|0.2
+2785|Left thyro-arytenoid|0.2
+2788|Left vocalis|0.0
+2796|Right lateral crico-arytenoid|0.0
+2798|Right oblique arytenoid|0.0
+2800|Right posterior crico-arytenoid|0.2
+2802|Right thyro-arytenoid|0.1
+2803|Right thyro-arytenoid|0.2
+2806|Right vocalis|0.0
+2809|Transverse arytenoid|0.0
+3131|Diaphragm|320.5
+##### artery
+1654|Right anterior cerebral artery|0.1
+1654M|Left anterior cerebral artery|0.1
+1655|Anterior communicating artery|0.0
+1656M|Anterior inferior cerebellar artery|0.0
+1657|Right anterior spinal artery|0.1
+1657M|Left anterior spinal artery|0.0
+1658|Right anterior choroidal artery|0.0
+1658M|Left anterior choroidal artery|0.0
+1659|Right anterior temporal artery|0.2
+1659M|Left anterior temporal artery|0.2
+1661|Anterior temporal branch of right lateral occipital artery|0.1
+1661M|Anterior temporal branch of left lateral occipital artery|0.1
+1662|Anterolateral central branch of right middle cerebral artery|0.1
+1662M|Anterolateral central branch of left middle cerebral artery|0.2
+1663|Anterolateral central branch of right middle cerebral artery|0.0
+1663M|Anterolateral central branch of left middle cerebral artery|0.4
+1664M|Artery of central sulcus|0.2
+1665M|Artery of central sulcus|0.1
+1666|Artery of right postcentral sulcus|0.1
+1666M|Artery of left postcentral sulcus|0.1
+1667|Right anterior parietal artery|0.1
+1667M|Left anterior parietal artery|0.1
+1668|Artery of right precentral sulcus|0.1
+1668M|Artery of left precentral sulcus|0.1
+1669|Artery of right precentral sulcus|0.0
+1669M|Artery of left precentral sulcus|0.0
+1670|Artery of right precentral sulcus|0.0
+1670M|Artery of left precentral sulcus|0.0
+1671|Precuneal branch of right pericallosal artery|0.0
+1671M|Precuneal branch of left pericallosal artery|0.0
+1672|Basilar artery|0.2
+1673|Branch of right middle cerebral artery to right angular gyrus|0.0
+1673M|Branch of left middle cerebral artery to left angular gyrus|0.0
+1674|Branch of right anterior choroidal artery to posterior limb of right internal capsule|0.0
+1674M|Branch of left anterior choroidal artery to posterior limb of left internal capsule|0.0
+1675|Right thalamogeniculate artery|0.1
+1675M|Left thalamogeniculate artery|0.1
+1676|Right callosomarginal artery|0.2
+1676M|Left callosomarginal artery|0.2
+1677|Right splenial artery|0.0
+1677M|Left splenial artery|0.0
+1678|Right splenial artery|0.0
+1678M|Left splenial artery|0.0
+1679|Hypothalamic branch of right posterior communicating artery|0.0
+1679M|Hypothalamic branch of left posterior communicating artery|0.0
+1680|Middle temporal branch of right lateral occipital artery|0.0
+1680M|Middle temporal branch of left lateral occipital artery|0.0
+1681|Intermediomedial branch of right callosomarginal artery|0.0
+1681M|Intermediomedial branch of left callosomarginal artery|0.0
+1682|Right internal carotid artery|1.1
+1682M|Left internal carotid artery|1.1
+1683|Lateral branch of right superior cerebellar artery|0.1
+1683M|Lateral branch of left superior cerebellar artery|0.1
+1684|Lateral branch of right pontine artery|0.0
+1684M|Lateral branch of left pontine artery|0.2
+1685|Right lateral frontobasal artery|0.1
+1685M|Left lateral frontobasal artery|0.1
+1686|Right lateral frontobasal artery|0.0
+1686M|Left lateral frontobasal artery|0.0
+1687|Right lateral occipital artery|0.1
+1687M|Left lateral occipital artery|0.1
+1688|Medial branch of right superior cerebellar artery|0.1
+1688M|Medial branch of left superior cerebellar artery|0.2
+1689|Medial branch of right pontine artery|0.0
+1689M|Medial branch of left pontine artery|0.1
+1690|Right medial frontobasal artery|0.1
+1690M|Left medial frontobasal artery|0.1
+1691|Right medial occipital artery|0.1
+1691M|Left medial occipital artery|0.1
+1693|Middle temporal branch of right middle cerebral artery|0.1
+1693M|Middle temporal branch of left middle cerebral artery|0.1
+1695|Right ophthalmic artery|0.1
+1695M|Left ophthalmic artery|0.1
+1696|Paracentral branch of right callosomarginal artery|0.0
+1696M|Paracentral branch of left callosomarginal artery|0.0
+1697|Paracentral branch of right callosomarginal artery|0.0
+1697M|Paracentral branch of left callosomarginal artery|0.0
+1698|Paracentral branch of right callosomarginal artery|0.0
+1698M|Paracentral branch of left callosomarginal artery|0.0
+1699|Right pericallosal artery|0.1
+1699M|Left pericallosal artery|0.2
+1700|Right posterior inferior cerebellar artery|0.0
+1700M|Left posterior inferior cerebellar artery|0.1
+1701|Right posterior inferior cerebellar artery|0.0
+1701M|Left posterior inferior cerebellar artery|0.0
+1702|Right posterior inferior cerebellar artery|0.0
+1702M|Left posterior inferior cerebellar artery|0.2
+1703|Right posterior inferior cerebellar artery|0.0
+1703M|Left posterior inferior cerebellar artery|0.0
+1704|Right posterior inferior cerebellar artery|0.0
+1704M|Left posterior inferior cerebellar artery|0.1
+1705|Right posterior inferior cerebellar artery|0.0
+1705M|Left posterior inferior cerebellar artery|0.0
+1706|Right posterior inferior cerebellar artery|0.0
+1706M|Left posterior inferior cerebellar artery|0.1
+1707|Right posterior inferior cerebellar artery|0.0
+1707M|Left posterior inferior cerebellar artery|0.0
+1708|Right posterior inferior cerebellar artery|0.0
+1708M|Left posterior inferior cerebellar artery|0.0
+1709|Right posterior inferior cerebellar artery|0.0
+1709M|Left posterior inferior cerebellar artery|0.0
+1710|Right posterior inferior cerebellar artery|0.0
+1710M|Left posterior inferior cerebellar artery|0.0
+1711|Right posterior inferior cerebellar artery|0.0
+1711M|Left posterior inferior cerebellar artery|0.0
+1712|Right polar temporal artery|0.0
+1712M|Left polar temporal artery|0.2
+1713|Right posterior communicating artery|0.0
+1713M|Left posterior communicating artery|0.0
+1715|Right posterior inferior cerebellar artery|0.1
+1715M|Left posterior inferior cerebellar artery|0.0
+1716|Right posterior parietal artery|0.3
+1716M|Left posterior parietal artery|0.3
+1717|Posterior temporal branch of right middle cerebral artery|0.1
+1717M|Posterior temporal branch of left middle cerebral artery|0.1
+1720|Right thalamoperforating artery|0.0
+1720M|Left thalamoperforating artery|0.1
+1721|Posteromedial central branch of right posterior cerebral artery|0.0
+1721M|Posteromedial central branch of left posterior cerebral artery|0.0
+1722|Posteromedial branch of right callosomarginal artery|0.1
+1722M|Posteromedial branch of left callosomarginal artery|0.0
+1724|Right prefrontal artery|0.2
+1724M|Left prefrontal artery|0.2
+1725|Right vertebral artery|0.8
+1725M|Left vertebral artery|0.3
+1726|Right superior cerebellar artery|0.1
+1726M|Left superior cerebellar artery|0.2
+1727|Right posterior medial choroidal artery|0.0
+1727M|Left posterior medial choroidal artery|0.1
+1728|Superior vermian branch of medial branch of right superior cerebellar artery|0.0
+1728M|Superior vermian branch of medial branch of left superior cerebellar artery|0.1
+1729|Temporo-occipital branch of right middle cerebral artery|0.3
+1729M|Temporo-occipital branch of left middle cerebral artery|0.3
+1844|Basilar artery|0.2
+1846|Celiac artery|1.5
+1874|Left lobe branch of left hepatic artery|0.0
+1916|Caudate lobe branch of right hepatic artery|0.0
+1924|Right lobe branch of right hepatic artery|0.1
+1928|Superior mesenteric artery|3.1
+1933|Bronchial artery|0.1
+1934|Esophageal artery|0.0
+1935|Right superior intercostal artery|0.0
+1936|Right superior epigastric artery|0.6
+1937|Right internal thoracic artery|1.5
+1938|Right lateral thoracic artery|0.5
+1939|Right first posterior intercostal artery|0.4
+1950|Right second posterior intercostal artery|0.7
+1967|Right subcostal artery|0.3
+1969|Right musculophrenic artery|0.6
+1970|Left superior intercostal artery|0.0
+1971|Left superior epigastric artery|0.6
+1972|Left internal thoracic artery|1.5
+1973|Left first posterior intercostal artery|0.4
+1974|Left second posterior intercostal artery|0.7
+1976|Left lateral thoracic artery|0.5
+1977|Left subcostal artery|0.2
+1979|Left musculophrenic artery|0.6
+2011|Superior mesenteric artery|3.0
+2013|Celiac artery|1.5
+2025|Marginal colic artery|0.6
+2034|Ileal branch of inferior branch of ileocolic artery|0.2
+2038|Right renal artery|2.6
+2041|Right anterior segmental artery|0.4
+2042|Superior segmental branch of right renal artery|0.3
+2043|Inferior segmental branch of right renal artery|0.4
+2044|Right anterior segmental artery|0.4
+2045|Posterior segmental branch of right renal artery|0.6
+2046|Left renal artery|2.3
+2049|Inferior segmental branch of left renal artery|0.4
+2052|Superior segmental branch of left renal artery|0.3
+2053|Posterior segmental branch of left renal artery|0.2
+2054|Posterior segmental branch of left renal artery|0.6
+2057|Descending branch of right lateral circumflex femoral artery|3.9
+2063|Descending branch of left lateral circumflex femoral artery|3.9
+2065|Left anterior tibial artery|9.3
+2066|Left anterior tibial recurrent artery|1.0
+2067|Left arcuate artery|0.3
+2069|Left descending genicular artery|2.4
+2072|Dorsal digital artery of foot|0.6
+2074|Left femoral artery|33.1
+2076|Left inferior lateral genicular artery|0.5
+2077|Left inferior medial genicular artery|0.5
+2078|Left lateral circumflex femoral artery|0.1
+2079|Left lateral plantar artery|0.1
+2080|Left lateral superior genicular artery|0.6
+2081|Left lateral tarsal artery|0.4
+2082|Left medial plantar artery|0.1
+2083|Left medial superior genicular artery|0.3
+2084|Left middle genicular artery|0.5
+2086|Left popliteal artery|12.2
+2087|Left posterior tibial artery|5.0
+2096|Plantar metatarsal artery|0.3
+2130|Right anterior tibial artery|9.3
+2131|Right anterior tibial recurrent artery|1.0
+2133|Right arcuate artery|0.3
+2137|Right descending genicular artery|2.4
+2141|Dorsal digital artery of foot|0.6
+2143|Right femoral artery|32.9
+2150|Right inferior lateral genicular artery|0.5
+2152|Right inferior medial genicular artery|0.5
+2158|Right lateral circumflex femoral artery|0.1
+2159|Right lateral plantar artery|0.1
+2162|Right lateral superior genicular artery|0.6
+2163|Right lateral tarsal artery|0.4
+2164|Right medial plantar artery|0.1
+2166|Right medial superior genicular artery|0.3
+2167|Right middle genicular artery|0.5
+2170|Right popliteal artery|12.2
+2172|Right posterior tibial artery|5.1
+2206|Plantar metatarsal artery|0.3
+2209|Right inferior thyroid artery|0.0
+2210|Left inferior thyroid artery|0.0
+2211|Acromial branch of left thoraco-acromial artery|0.2
+2212|Left anterior circumflex humeral artery|0.8
+2214|Left anterior interosseous artery|0.3
+2215|Left inferior ulnar collateral artery|0.2
+2221|Left circumflex scapular artery|0.1
+2223|Left common interosseous artery|0.1
+2225|Left deep brachial artery|0.6
+2226|Left deep cervical artery|0.1
+2230|Deltoid branch of left thoraco-acromial artery|0.1
+2231|Dorsal carpal branch of left radial artery|0.0
+2232|Left dorsal scapular artery|0.5
+2236|Left dorsal carpal branch of ulnar artery|0.1
+2237|Left palmar metacarpal artery|0.2
+2239|Left posterior circumflex humeral artery|0.1
+2240|Left posterior circumflex humeral artery|0.1
+2241|Left posterior ulnar recurrent artery|0.0
+2242|Left radial artery|2.0
+2243|Left radial recurrent artery|0.6
+2245|Left recurrent interosseous artery|0.2
+2246|Left subscapular artery|0.2
+2251|Left suprascapular artery|0.2
+2253|Left thoracodorsal artery|0.5
+2256|Left superficial cervical artery|0.0
+2257|Left transverse cervical artery|0.1
+2258|Left ulnar artery|1.9
+2259|Left anterior ulnar recurrent artery|0.1
+2261|Radial collateral branch of left deep brachial artery|0.3
+2262|Radial collateral branch of right deep brachial artery|0.3
+2263|Acromial branch of right thoraco-acromial artery|0.2
+2264|Right anterior circumflex humeral artery|0.8
+2266|Right anterior interosseous artery|0.3
+2267|Right inferior ulnar collateral artery|0.2
+2273|Right circumflex scapular artery|0.1
+2275|Right common interosseous artery|0.1
+2277|Right deep brachial artery|0.6
+2278|Right deep cervical artery|0.1
+2282|Deltoid branch of right thoraco-acromial artery|0.1
+2283|Dorsal carpal branch of right radial artery|0.0
+2284|Right dorsal scapular artery|0.5
+2288|Right dorsal carpal branch of ulnar artery|0.1
+2289|Right palmar metacarpal artery|0.2
+2291|Right posterior circumflex humeral artery|0.1
+2292|Right posterior circumflex humeral artery|0.1
+2293|Right posterior ulnar recurrent artery|0.0
+2294|Right radial artery|2.0
+2295|Right radial recurrent artery|0.6
+2297|Right recurrent interosseous artery|0.2
+2298|Right subscapular artery|0.2
+2303|Right suprascapular artery|0.2
+2305|Right thoracodorsal artery|0.5
+2308|Right superficial cervical artery|0.1
+2309|Right transverse cervical artery|0.1
+2310|Right ulnar artery|1.9
+2311|Right anterior ulnar recurrent artery|0.1
+2314|Left arteria radialis indicis|0.1
+2315|Left first common palmar digital artery|0.1
+2316|Left second common palmar digital artery|0.0
+2317|Left third common palmar digital artery|0.0
+2330|Pectoral branch of left thoraco-acromial artery|0.8
+2331|Middle collateral branch of left deep brachial artery|0.4
+2332|Left arteria radialis indicis|0.1
+2333|Medial proper palmar digital artery of left index finger|0.1
+2334|Lateral proper palmar digital artery of left middle finger|0.1
+2335|Lateral proper palmar digital artery of left ring finger|0.1
+2336|Lateral proper palmar digital artery of left little finger|0.1
+2337|Left fourth common palmar digital artery|0.1
+2338|Left arteria princeps pollicis|0.1
+2339|Left arteria princeps pollicis|0.1
+2342|Right arteria radialis indicis|0.1
+2343|Right first common palmar digital artery|0.1
+2344|Right second common palmar digital artery|0.1
+2345|Right third common palmar digital artery|0.0
+2361|Pectoral branch of right thoraco-acromial artery|0.8
+2362|Middle collateral branch of right deep brachial artery|0.4
+2363|Right arteria radialis indicis|0.1
+2364|Medial proper palmar digital artery of right index finger|0.1
+2365|Lateral proper palmar digital artery of right middle finger|0.1
+2366|Lateral proper palmar digital artery of right ring finger|0.1
+2367|Medial proper palmar digital artery of right middle finger|0.1
+2368|Lateral proper palmar digital artery of right little finger|0.1
+2369|Medial proper palmar digital artery of right ring finger|0.1
+2370|Right fourth common palmar digital artery|0.1
+2371|Right arteria princeps pollicis|0.1
+2372|Right arteria princeps pollicis|0.1
+2373|Right superior ulnar collateral artery|0.2
+2374|Left superior ulnar collateral artery|0.2
+2386|Caudate lobe branch of right hepatic artery|0.0
+2394|Right lobe branch of right hepatic artery|0.1
+2562|Splenic artery|0.8
+2632|First right anterior branch of anterior interventricular branch of left coronary artery|0.0
+2633|Diagonal branch of anterior descending branch of left coronary artery|0.0
+2634|Diagonal branch of anterior descending branch of left coronary artery|0.0
+2635|Diagonal branch of anterior descending branch of left coronary artery|0.1
+2636|Diagonal branch of anterior descending branch of left coronary artery|0.0
+2637|Diagonal branch of anterior descending branch of left coronary artery|0.0
+2638|Diagonal branch of anterior descending branch of left coronary artery|0.0
+2639|Diagonal branch of anterior descending branch of left coronary artery|0.0
+2640|Diagonal branch of anterior descending branch of left coronary artery|0.0
+2641|Third right anterior branch of anterior interventricular branch of left coronary artery|0.0
+2642|Diagonal branch of anterior descending branch of left coronary artery|0.1
+2643|Conus branch of anterior interventricular branch of left coronary artery|0.1
+2644|Conus branch of anterior interventricular branch of left coronary artery|0.0
+2645|First right anterior branch of anterior interventricular branch of left coronary artery|0.1
+2646|Second right anterior branch of anterior interventricular branch of left coronary artery|0.1
+2647|Third right anterior branch of anterior interventricular branch of left coronary artery|0.0
+2648|Diagonal branch of anterior descending branch of left coronary artery|0.0
+2649|Circumflex branch of left coronary artery|0.2
+2650|Circumflex branch of left coronary artery|0.0
+2651|Circumflex branch of left coronary artery|0.0
+2652|Circumflex branch of left coronary artery|0.0
+2653|Circumflex branch of left coronary artery|0.0
+2654|Circumflex branch of left coronary artery|0.1
+2667|Marginal branch of right coronary artery|0.0
+2668|Marginal branch of right coronary artery|0.0
+2670|Right conus artery|0.0
+2671|First anterior ventricular branch of right coronary artery|0.0
+2672|Marginal branch of right coronary artery|0.1
+2673|First anterior ventricular branch of right coronary artery|0.0
+2674|Marginal branch of right coronary artery|0.0
+2675|Marginal branch of right coronary artery|0.0
+2676|Right conus artery|0.0
+2677|First anterior ventricular branch of right coronary artery|0.0
+2692|Posterior interventricular branch of right coronary artery|0.1
+2693|Posterior interventricular branch of right coronary artery|0.1
+2694|Posterior interventricular branch of right coronary artery|0.0
+2695|Posterior interventricular branch of right coronary artery|0.0
+2696|Posterior interventricular branch of right coronary artery|0.1
+2697|Posterior interventricular branch of right coronary artery|0.0
+2698|Posterior interventricular branch of right coronary artery|0.0
+2699|Posterior interventricular branch of right coronary artery|0.0
+2700|Posterior interventricular branch of right coronary artery|0.0
+2714|First posterior ventricular branch of right coronary artery|0.2
+2715|First posterior ventricular branch of right coronary artery|0.0
+2716|First posterior ventricular branch of right coronary artery|0.0
+2717|First posterior ventricular branch of right coronary artery|0.0
+2718|First posterior ventricular branch of right coronary artery|0.0
+2719|First posterior ventricular branch of right coronary artery|0.0
+2720|First posterior ventricular branch of right coronary artery|0.0
+2721|First posterior ventricular branch of right coronary artery|0.0
+2722|First posterior ventricular branch of right coronary artery|0.0
+2732|Septal branch of anterior interventricular artery|0.0
+2733|Septal branch of anterior interventricular artery|0.0
+2734|Septal branch of anterior interventricular artery|0.0
+2735|First septal branch of right posterior interventricular artery|0.0
+2736|Second septal branch of right posterior interventricular artery|0.0
+2881|Left posterior basal segmental artery|3.5
+2882|Left lateral basal segmental artery|0.1
+2883|Left anterior basal segmental artery|5.4
+2884|Left medial basal segmental artery|2.0
+2885|Left medial basal segmental artery|0.6
+2886|Left anterior basal segmental artery|0.2
+2887|Left anterior basal segmental artery|0.1
+2888|Left superior segmental artery|0.9
+2889|Left superior segmental artery|0.0
+2890|Left superior segmental artery|0.1
+2891|Left superior segmental artery|0.5
+2892|Left posterior basal segmental artery|0.1
+2893|Left superior segmental artery|0.1
+2894|Left superior segmental artery|0.4
+2895|Left superior segmental artery|0.2
+2896|Inferior lingular artery|4.0
+2897|Inferior lingular artery|0.6
+2898|Superior lingular artery|1.8
+2899|Superior lingular artery|0.0
+2900|Superior lingular artery|0.1
+2901|Superior lingular artery|0.0
+2902|Left anterior segmental artery|1.0
+2903|Left posterior basal segmental artery|0.7
+2904|Left anterior segmental artery|0.1
+2905|Left anterior segmental artery|0.0
+2906|Left anterior segmental artery|1.6
+2907|Left anterior segmental artery|0.1
+2908|Left anterior segmental artery|1.2
+2909|Left anterior segmental artery|0.1
+2910|Left anterior segmental artery|0.2
+2911|Left posterior segmental artery|1.1
+2912|Left posterior segmental artery|0.0
+2913|Left posterior segmental artery|0.1
+2914|Left posterior basal segmental artery|0.1
+2915|Left apical segmental artery|1.3
+2916|Left apical segmental artery|0.5
+2917|Left apical segmental artery|0.1
+2918|Left apical segmental artery|0.1
+2919|Left posterior basal segmental artery|0.7
+2920|Left posterior basal segmental artery|0.2
+2921|Left lateral basal segmental artery|3.3
+2922|Left lateral basal segmental artery|0.8
+2923|Left lateral basal segmental artery|0.2
+2924|Left pulmonary artery|33.6
+2967|Apical part of right apical segmental artery|1.3
+2968|Apical part of right posterior segmental artery|0.1
+2969|Apical part of right posterior segmental artery|0.0
+2970|Posterior part of right posterior segmental artery|0.8
+2971|Posterior part of right posterior segmental artery|0.1
+2972|Posterior part of right posterior segmental artery|0.0
+2973|Right upper lobar artery|8.7
+2974|Posterior branch of right anterior segmental artery|1.3
+2975|Anterior branch of right anterior segmental artery|0.6
+2976|Anterior branch of right anterior segmental artery|0.0
+2977|Anterior branch of right anterior segmental artery|0.1
+2978|Anterior part of right apical segmental artery|0.7
+2979|Anterior branch of right anterior segmental artery|0.1
+2980|Posterior branch of right anterior segmental artery|0.1
+2981|Posterior branch of right anterior segmental artery|0.1
+2982|Anterior branch of lateral segmental artery|1.3
+2983|Posterior branch of lateral segmental artery|0.6
+2984|Posterior branch of lateral segmental artery|0.1
+2985|Anterior branch of lateral segmental artery|0.0
+2986|Superior branch of medial segmental artery|0.8
+2987|Inferior branch of medial segmental artery|0.1
+2988|Inferior branch of medial segmental artery|0.6
+2989|Anterior part of right apical segmental artery|0.1
+2990|Superior branch of medial segmental artery|2.3
+2991|Lateral branch of right superior segmental artery|1.6
+2992|Lateral branch of right superior segmental artery|0.1
+2993|Lateral branch of right superior segmental artery|0.0
+2994|Medial branch of right superior segmental artery|0.2
+2995|Medial branch of right superior segmental artery|0.1
+2996|Medial branch of right superior segmental artery|0.0
+2997|Superior branch of right superior segmental artery|0.9
+2998|Superior branch of right superior segmental artery|0.0
+2999|Superior branch of right superior segmental artery|0.2
+3000|Anterior part of right apical segmental artery|0.0
+3001|Lateral branch of right anterior basal segmental artery|1.4
+3002|Basal branch of right anterior basal segmental artery|0.3
+3003|Basal branch of right anterior basal segmental artery|0.0
+3004|Lateral branch of right lateral basal segmental artery|0.0
+3005|Lateral branch of right lateral basal segmental artery|1.3
+3006|Lateral branch of right lateral basal segmental artery|0.3
+3007|Lateral branch of right lateral basal segmental artery|0.1
+3008|Mediobasal branch of right posterior basal segmental artery|4.2
+3009|Accessory subsuperior branch of right posterior basal segmental artery|0.2
+3010|Accessory subsuperior branch of right posterior basal segmental artery|0.2
+3011|Anterior part of right apical segmental artery|0.0
+3012|Mediobasal branch of right posterior basal segmental artery|0.0
+3013|Laterobasal branch of right posterior basal segmental artery|0.3
+3014|Laterobasal branch of right posterior basal segmental artery|0.1
+3015|Apical part of right apical segmental artery|0.1
+3016|Apical part of right apical segmental artery|0.2
+3017|Apical part of right apical segmental artery|0.0
+3018|Apical part of right posterior segmental artery|1.2
+3019|Right pulmonary artery|35.0
+3075|Anterior inferior segmental hepatic artery|0.0
+3076|Anterior superior segmental hepatic artery|0.4
+3077|Caudate lobe branch of left hepatic artery|0.1
+3078|Common hepatic artery|0.4
+3081|Hepatic artery proper|0.4
+3091|Lateral superior segmental hepatic artery|0.2
+3092|Lateral inferior segmental hepatic artery|0.1
+3093|Lateral superior segmental hepatic artery|0.1
+3106|Medial inferior segmental hepatic artery|0.2
+3107|Medial superior segmental hepatic artery|0.1
+3114|Posterior inferior segmental hepatic artery|0.2
+3115|Posterior superior segmental hepatic artery|0.2
+3116|Posterior superior segmental hepatic artery|0.1
+3401|Anterior inferior pancreaticoduodenal artery|0.2
+3406|Anterior cecal artery|0.0
+3409|Anterior superior pancreaticoduodenal artery|0.3
+3410|Appendicular artery|0.0
+3414|Ascending branch of inferior branch of ileocolic artery|0.7
+3417|Brachiocephalic artery|4.7
+3419|Caudal pancreatic artery|0.1
+3420|Splenic artery|0.0
+3430|Dorsal pancreatic artery|0.1
+3433|Great pancreatic artery|0.0
+3437|Ileal artery|0.2
+3439|Ileocolic artery|0.4
+3442|Inferior mesenteric artery|0.8
+3444|Inferior pancreatic artery|0.0
+3446|Inferior pancreaticoduodenal artery|0.1
+3458|Anterior division of left renal artery|0.3
+3459|Anterior division of left renal artery|0.0
+3460|Anterior division of left renal artery|0.0
+3461|Anterior division of left renal artery|0.1
+3462|Anterior division of left renal artery|0.3
+3463|Anterior division of left renal artery|0.5
+3464|Left common iliac artery|6.3
+3466|Left external iliac artery|9.2
+3467|Left inferior suprarenal artery|0.6
+3468|Left internal iliac artery|1.2
+3472|Left middle suprarenal artery|0.4
+3473|Posterior division of left renal artery|0.2
+3474|Posterior division of left renal artery|0.0
+3475|Posterior division of left renal artery|0.2
+3479|Left subclavian artery|4.7
+3481|Ureteric segment of left renal artery|0.1
+3483|Left common carotid artery|2.8
+3494|Left colic artery|0.2
+3496|Left dorsal artery of penis|0.3
+3497|Left dorsal artery of penis|0.1
+3499|Left gastric artery|0.7
+3501|Left gastro-epiploic artery|0.2
+3511|Left inferior epigastric artery|0.6
+3514|Left inferior phrenic artery|1.2
+3515|Left inferior phrenic artery|0.4
+3516|Left inferior phrenic artery|0.2
+3517|Left inferior phrenic artery|1.5
+3518|Left inferior phrenic artery|0.3
+3519|Left inferior phrenic artery|0.0
+3520|Left inferior phrenic artery|0.1
+3529|Left superficial epigastric artery|1.6
+3532|Left testicular artery|1.1
+3534|Marginal artery of colon|0.6
+3542|Middle colic artery|2.1
+3544|Splenic artery|0.1
+3546|Posterior inferior pancreaticoduodenal artery|0.0
+3553|Posterior cecal artery|0.2
+3557|Posterior superior pancreaticoduodenal artery|0.3
+3558|Anterior division of right renal artery|0.2
+3559|Anterior division of right renal artery|0.1
+3560|Anterior division of right renal artery|0.1
+3561|Anterior division of right renal artery|0.1
+3562|Anterior division of right renal artery|0.1
+3563|Anterior division of right renal artery|0.1
+3564|Right common carotid artery|2.1
+3565|Right common iliac artery|4.9
+3567|Right external iliac artery|8.4
+3569|Right internal iliac artery|1.0
+3573|Posterior division of right renal artery|0.0
+3574|Posterior division of right renal artery|0.0
+3575|Posterior division of right renal artery|0.4
+3579|Right subclavian artery|2.8
+3581|Ureteric segment of right renal artery|0.0
+3582|Ureteric segment of right renal artery|0.0
+3584|Right inferior suprarenal artery|0.1
+3586|Right middle suprarenal artery|0.3
+3590|Right colic artery|0.7
+3592|Right dorsal artery of penis|0.3
+3593|Right dorsal artery of penis|0.1
+3594|Right gastric artery|0.2
+3596|Right gastro-epiploic artery|0.4
+3604|Right inferior epigastric artery|0.6
+3614|Right superficial epigastric artery|1.9
+3617|Right testicular artery|1.1
+3619|Right inferior phrenic artery|2.1
+3620|Right inferior phrenic artery|0.6
+3621|Right inferior phrenic artery|0.9
+3622|Right inferior phrenic artery|0.1
+3623|Right inferior phrenic artery|0.5
+3624|Right inferior phrenic artery|0.2
+3625|Right inferior phrenic artery|0.0
+3626|Right inferior phrenic artery|0.0
+3632|Lumbar artery|0.7
+3636|Lumbar artery|0.8
+3638|Sigmoid artery|0.6
+3640|Splenic artery|1.3
+3656|Superior rectal artery|0.0
+##### vein
+1853|Hepatic portal vein|2.0
+1867|Tributary of middle hepatic vein|0.3
+1893|Left portal vein|0.1
+1913|Right portal vein|0.4
+1914|Caudate lobe branch of right portal vein|0.0
+1981|Accessory hemiazygos vein|1.6
+1986|Left superior intercostal vein|0.2
+1987|Left subcostal vein|0.2
+1988|Left musculophrenic vein|1.0
+1991|Right superior intercostal vein|0.3
+1993|Right internal thoracic vein|1.2
+1995|Right subcostal vein|0.2
+1996|Right musculophrenic vein|1.0
+2056|Deep dorsal vein of penis|0.3
+2059|Dorsal venous arch of left foot|0.3
+2060|Dorsal venous arch of left foot|0.1
+2061|Dorsal venous arch of right foot|0.3
+2062|Dorsal venous arch of right foot|0.1
+2097|Left anterior tibial vein|0.4
+2099|Left deep femoral vein|6.3
+2102|Left femoral vein|29.2
+2103|Left great saphenous vein|9.5
+2107|Left genicular vein|0.4
+2108|Left genicular vein|0.4
+2113|Tributary of plantar venous arch|0.1
+2115|Tributary of plantar venous arch|0.1
+2117|Left popliteal vein|9.4
+2118|Left posterior tibial vein|5.2
+2121|Left small saphenous vein|5.5
+2122|Left superficial epigastric vein|1.9
+2124|Left genicular vein|0.6
+2125|Left genicular vein|0.3
+2128|Plantar venous arch of left foot|0.2
+2129|Plantar venous arch of right foot|0.2
+2132|Right anterior tibial vein|0.4
+2135|Right deep femoral vein|6.3
+2144|Right femoral vein|29.3
+2145|Right great saphenous vein|9.5
+2151|Right genicular vein|0.4
+2153|Right genicular vein|0.4
+2160|Tributary of plantar venous arch|0.1
+2165|Tributary of plantar venous arch|0.1
+2171|Right popliteal vein|9.4
+2173|Right posterior tibial vein|5.2
+2176|Right small saphenous vein|5.5
+2178|Right superficial epigastric vein|1.9
+2181|Right genicular vein|0.6
+2182|Right genicular vein|0.3
+2183|Left anterior tibial vein|6.2
+2184|Left fibular vein|0.0
+2187|Left fibular vein|3.6
+2188|Left lateral circumflex femoral vein|1.8
+2189|Left medial circumflex femoral vein|0.1
+2190|Right fibular vein|0.7
+2191|Plantar metatarsal vein|0.4
+2193|Right anterior tibial vein|6.2
+2194|Right fibular vein|0.0
+2200|Right fibular vein|3.6
+2201|Right lateral circumflex femoral vein|1.8
+2202|Right medial circumflex femoral vein|0.1
+2207|Plantar metatarsal vein|0.4
+2208|Superficial dorsal vein of penis|0.2
+2213|Left anterior circumflex humeral vein|0.7
+2217|Left axillary vein|4.5
+2218|Left basilic vein|7.1
+2220|Left cephalic vein|8.0
+2222|Left circumflex scapular vein|0.1
+2233|Left lateral thoracic vein|0.6
+2234|Left median antebrachial vein|1.1
+2235|Left median cubital vein|0.7
+2238|Left palmar metacarpal vein|0.1
+2244|Left radial vein|1.2
+2247|Left subscapular vein|0.1
+2250|Left suprascapular vein|0.2
+2254|Left thoracodorsal vein|0.3
+2260|Left ulnar vein|1.6
+2265|Right anterior circumflex humeral vein|0.7
+2269|Right axillary vein|4.5
+2270|Right basilic vein|7.1
+2272|Right cephalic vein|8.0
+2274|Right circumflex scapular vein|0.1
+2285|Right lateral thoracic vein|0.6
+2286|Right median antebrachial vein|1.1
+2287|Right median cubital vein|0.7
+2290|Right palmar metacarpal vein|0.1
+2296|Right radial vein|1.2
+2299|Right subscapular vein|0.1
+2302|Right suprascapular vein|0.2
+2306|Right thoracodorsal vein|0.3
+2312|Right ulnar vein|1.6
+2313|Left medial brachial vein|5.0
+2320|Left palmar metacarpal vein|0.1
+2323|Left palmar metacarpal vein|0.1
+2341|Right medial brachial vein|5.0
+2350|Right palmar metacarpal vein|0.1
+2353|Right palmar metacarpal vein|0.1
+2404|Left portal vein|9.0
+2405|Right portal vein|3.6
+2414|Middle hepatic vein|3.6
+2415|Left hepatic vein|2.3
+2416|Right hepatic vein|4.1
+2656|Great cardiac vein|0.5
+2657|Anterior interventricular vein|0.0
+2658|Anterior interventricular vein|0.0
+2659|Anterior interventricular vein|0.0
+2660|Anterior interventricular vein|0.0
+2661|Anterior interventricular vein|0.0
+2662|Anterior interventricular vein|0.0
+2663|Anterior interventricular vein|0.0
+2664|Anterior interventricular vein|0.0
+2665|Anterior interventricular vein|0.2
+2678|Middle cardiac vein|0.3
+2679|Middle cardiac vein|0.0
+2680|Middle cardiac vein|0.0
+2681|Middle cardiac vein|0.0
+2682|Middle cardiac vein|0.0
+2683|Middle cardiac vein|0.0
+2684|Middle cardiac vein|0.1
+2685|Middle cardiac vein|0.0
+2686|Middle cardiac vein|0.0
+2687|Middle cardiac vein|0.0
+2688|Middle cardiac vein|0.0
+2689|Middle cardiac vein|0.0
+2690|Middle cardiac vein|0.1
+2691|Middle cardiac vein|0.0
+2701|Posterior vein of left ventricle|0.5
+2702|Posterior vein of left ventricle|0.0
+2703|Left marginal vein|0.1
+2704|Left marginal vein|0.0
+2705|Left marginal vein|0.0
+2706|Posterior vein of left ventricle|0.0
+2707|Posterior vein of left ventricle|0.0
+2708|Posterior vein of left ventricle|0.0
+2709|Posterior vein of left ventricle|0.0
+2710|Posterior vein of left ventricle|0.0
+2711|Posterior vein of left ventricle|0.0
+2712|Posterior vein of left ventricle|0.0
+2713|Posterior vein of left ventricle|0.0
+2724|Small cardiac vein|0.1
+2725|Anterior cardiac vein|0.0
+2727|Right marginal vein|0.1
+2728|Right marginal vein|0.0
+2729|Right marginal vein|0.0
+2730|Anterior cardiac vein|0.0
+2731|Small cardiac vein|0.2
+2926|Left posterior segmental vein|0.3
+2927|Left posterior segmental vein|0.6
+2928|Left posterior segmental vein|0.6
+2929|Left posterior segmental vein|0.0
+2930|Left anterior segmental vein|0.8
+2931|Left anterior segmental vein|0.3
+2932|Left anterior segmental vein|0.1
+2934|Inferior lingular vein|0.6
+2935|Inferior lingular vein|0.1
+2936|Left apical segmental vein|1.5
+2937|Superior lingular vein|1.2
+2938|Superior lingular vein|0.1
+2939|Left posterior segmental vein|1.1
+2940|Left posterior segmental vein|0.0
+2941|Left posterior segmental vein|0.1
+2942|Left posterior segmental vein|0.0
+2943|Left posterior segmental vein|0.1
+2945|Left posterior basal segmental vein|0.5
+2946|Left posterior basal segmental vein|0.1
+2947|Left apical segmental vein|0.1
+2948|Left posterior basal segmental vein|0.1
+2949|Left posterior basal segmental vein|0.1
+2951|Left lateral basal segmental vein|1.2
+2952|Left lateral basal segmental vein|0.1
+2953|Left lateral basal segmental vein|0.9
+2954|Left lateral basal segmental vein|0.1
+2956|Left anterior basal segmental vein|0.9
+2957|Left anterior basal segmental vein|0.9
+2958|Left apical segmental vein|0.2
+2959|Left anterior basal segmental vein|0.7
+2960|Left anterior basal segmental vein|0.4
+2961|Left apical segmental vein|0.2
+2962|Left apical segmental vein|0.1
+2963|Left apical segmental vein|0.0
+2964|Left apical segmental vein|0.0
+2965|Left posterior segmental vein|0.0
+3021|Inferior part of right anterior segmental vein|0.2
+3022|Right posterior segmental vein|0.3
+3023|Right posterior segmental vein|0.3
+3024|Right posterior segmental vein|0.0
+3025|Right posterior segmental vein|0.1
+3026|Right posterior segmental vein|0.1
+3027|Superior part of right anterior segmental vein|0.2
+3028|Right anterior segmental vein|0.2
+3029|Right anterior segmental vein|0.1
+3030|Superior part of medial segmental vein|1.6
+3032|Inferior part of medial segmental vein|1.5
+3033|Inferior part of medial segmental vein|0.2
+3034|Anterior part of lateral segmental vein|1.2
+3035|Anterior part of lateral segmental vein|0.4
+3036|Anterior part of lateral segmental vein|0.1
+3037|Posterior part of lateral segmental vein|1.1
+3038|Posterior part of lateral segmental vein|0.4
+3039|Posterior part of lateral segmental vein|0.1
+3041|Right posterior basal segmental vein|1.7
+3042|Anterior part of right apical segmental vein|0.2
+3043|Right posterior basal segmental vein|0.4
+3044|Right posterior basal segmental vein|0.1
+3045|Right posterior basal segmental vein|0.0
+3046|Right posterior basal segmental vein|0.1
+3047|Right posterior basal segmental vein|0.2
+3048|Right posterior basal segmental vein|0.1
+3049|Right anterior basal segmental vein|0.3
+3050|Right superior segmental vein|1.7
+3051|Right superior segmental vein|0.5
+3052|Right superior segmental vein|0.0
+3053|Anterior part of right apical segmental vein|0.1
+3054|Right medial basal segmental vein|0.1
+3055|Right medial basal segmental vein|0.1
+3056|Right anterior basal segmental vein|0.2
+3057|Right posterior basal segmental vein|0.1
+3058|Right posterior basal segmental vein|0.1
+3059|Right lateral basal segmental vein|0.9
+3060|Right lateral basal segmental vein|0.5
+3061|Right lateral basal segmental vein|0.1
+3062|Right lateral basal segmental vein|0.2
+3063|Right superior segmental vein|0.1
+3064|Apical part of right apical segmental vein|0.5
+3065|Right superior segmental vein|0.1
+3066|Right superior segmental vein|0.0
+3067|Apical part of right apical segmental vein|0.1
+3068|Apical part of right apical segmental vein|0.0
+3069|Right posterior segmental vein|1.0
+3070|Right posterior segmental vein|0.7
+3073|Anterior superior segmental branch of right portal vein|1.0
+3074|Anterior inferior segmental branch of right portal vein|0.3
+3082|Pre-hepatic portal vein|2.0
+3083|Anterior inferior segmental tributary of middle hepatic vein|3.0
+3084|Medial inferior segmental tributary of middle hepatic vein|1.2
+3085|Medial inferior segmental tributary of middle hepatic vein|0.1
+3086|Anterior inferior segmental tributary of middle hepatic vein|0.2
+3097|Lateral inferior segmental tributary of left hepatic vein|1.0
+3098|Lateral superior segmental tributary of left hepatic vein|0.1
+3099|Lateral inferior segmental tributary of left hepatic vein|0.0
+3100|Lateral inferior segmental tributary of left hepatic vein|0.0
+3101|Medial superior segmental tributary of left hepatic vein|0.2
+3111|Posterior inferior segmental branch of right portal vein|0.4
+3112|Posterior superior segmental branch of right portal vein|0.1
+3113|Posterior superior segmental branch of right portal vein|0.3
+3118|Posterior inferior segmental tributary of right hepatic vein|2.1
+3119|Posterior superior segmental tributary of right hepatic vein|0.6
+3120|Posterior inferior segmental tributary of right hepatic vein|0.3
+3121|Anterior superior segmental tributary of right hepatic vein|0.7
+3124|Caudate lobe branch of left portal vein|0.1
+3125|Lateral inferior segmental branch of left portal vein|0.5
+3126|Lateral superior segmental branch of left portal vein|0.5
+3127|Medial superior segmental branch of left portal vein|0.2
+3128|Medial inferior segmental branch of left portal vein|0.4
+3400|Left colic vein|0.2
+3415|Ileocolic vein|0.4
+3416|Azygos vein|6.9
+3426|Left superficial dorsal vein of penis|0.3
+3429|Left colic vein|0.2
+3434|Hemiazygos vein|0.7
+3438|Ileal vein|0.2
+3440|Ileocolic vein|0.3
+3443|Inferior mesenteric vein|1.1
+3447|Inferior phrenic vein|0.7
+3448|Inferior phrenic vein|0.3
+3449|Inferior phrenic vein|0.5
+3450|Inferior phrenic vein|0.2
+3451|Inferior phrenic vein|0.1
+3452|Inferior phrenic vein|0.0
+3465|Left common iliac vein|9.6
+3469|Left internal iliac vein|1.9
+3470|Left internal iliac vein|0.5
+3471|Left internal iliac vein|0.6
+3477|Left renal vein|2.9
+3478|Left renal vein|0.8
+3480|Left suprarenal vein|0.2
+3482|Left brachiocephalic vein|10.2
+3484|Left external iliac vein|12.6
+3485|Left internal jugular vein|2.5
+3486|Left subclavian vein|2.8
+3493|Left ascending lumbar vein|3.6
+3495|Left colic vein|0.0
+3500|Left gastric vein|0.3
+3502|Left gastroepiploic vein|0.4
+3510|Left iliolumbar vein|1.1
+3512|Left inferior epigastric vein|0.6
+3513|Left inferior gluteal vein|1.7
+3522|Left external iliac vein|1.2
+3523|Left external iliac vein|0.5
+3524|Left external iliac vein|0.7
+3525|Left internal pudendal vein|0.7
+3526|Left lateral sacral vein|0.3
+3527|Left obturator vein|0.5
+3530|Left superior epigastric vein|1.7
+3531|Left superior gluteal vein|1.0
+3533|Left testicular vein|1.2
+3541|Median sacral vein|0.3
+3543|Middle colic vein|1.2
+3545|Pancreaticoduodenal vein|0.1
+3566|Right common iliac vein|7.9
+3568|Right external iliac vein|14.3
+3570|Right internal iliac vein|2.2
+3571|Right internal iliac vein|0.8
+3572|Right internal iliac vein|0.7
+3577|Right renal vein|1.0
+3578|Right renal vein|0.5
+3580|Right suprarenal vein|0.2
+3583|Right brachiocephalic vein|7.1
+3585|Right internal jugular vein|1.7
+3587|Right subclavian vein|2.5
+3589|Right ascending lumbar vein|0.8
+3591|Right colic vein|0.9
+3595|Right gastric vein|0.2
+3597|Right gastroepiploic vein|1.1
+3603|Right iliolumbar vein|1.1
+3605|Right inferior epigastric vein|0.6
+3606|Right inferior gluteal vein|1.7
+3607|Right internal iliac vein|1.1
+3608|Right internal iliac vein|0.4
+3609|Right internal iliac vein|0.7
+3610|Right internal pudendal vein|0.7
+3611|Right lateral sacral vein|0.3
+3612|Right obturator vein|0.5
+3615|Right superior epigastric vein|2.0
+3616|Right superior gluteal vein|0.7
+3618|Right testicular vein|1.0
+3631|Lumbar vein|0.4
+3635|Lumbar vein|0.4
+3637|Right superficial dorsal vein of penis|0.2
+3639|Sigmoid vein|1.6
+3641|Splenic vein|0.9
+3646|Pancreaticoduodenal vein|0.1
+3647|Superior mesenteric vein|2.6
+3648|Superior phrenic vein|0.3
+3649|Superior phrenic vein|0.2
+3650|Superior phrenic vein|0.2
+3651|Superior phrenic vein|0.1
+3652|Superior phrenic vein|0.1
+3653|Superior phrenic vein|0.1
+3654|Superior phrenic vein|0.1
+3655|Pancreaticoduodenal vein|0.1
+3657|Superior rectal vein|0.6
+3658|Ascending lumbar vein|0.5
+##### nerve
+1283|Left anterior ethmoidal nerve|0.0
+1290|Left frontal nerve|0.0
+1293|Inferior branch of left oculomotor nerve|0.0
+1296|Left infratrochlear nerve|0.0
+1300|Left lacrimal nerve|0.0
+1310|Left nasociliary nerve|0.0
+1311|Communicating branch of left nasociliary nerve with left ciliary ganglion|0.0
+1312|Left ophthalmic nerve|0.1
+1315|Left posterior ethmoidal nerve|0.0
+1318|Left long ciliary nerve|0.0
+1321|Superior branch of left oculomotor nerve|0.0
+1325|Left supra-orbital nerve|0.1
+1326|Left supratrochlear nerve|0.1
+1333|Right anterior ethmoidal nerve|0.0
+1341|Right frontal nerve|0.0
+1344|Inferior branch of right oculomotor nerve|0.0
+1347|Right infratrochlear nerve|0.0
+1351|Right lacrimal nerve|0.0
+1361|Right nasociliary nerve|0.0
+1362|Communicating branch of right nasociliary nerve with right ciliary ganglion|0.0
+1363|Right ophthalmic nerve|0.1
+1366|Right posterior ethmoidal nerve|0.0
+1369|Right long ciliary nerve|0.0
+1372|Superior branch of right oculomotor nerve|0.0
+1376|Right supra-orbital nerve|0.1
+1377|Right supratrochlear nerve|0.1

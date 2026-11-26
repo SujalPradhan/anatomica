@@ -1,0 +1,3408 @@
+{
+ "subject": "plane",
+ "title": "Aeroplane",
+ "model": "/models/plane.glb",
+ "units": "meters",
+ "up": "y",
+ "attribution": "Procedural model built for this app",
+ "groups": [
+  {
+   "id": "structure",
+   "name": "Structure",
+   "color": "#9aa7ba",
+   "description": "The load-bearing airframe skeleton: fuselage barrels, frames, stringers, floor beams, wing box and keel beam."
+  },
+  {
+   "id": "skin",
+   "name": "Skin",
+   "color": "#e8edf3",
+   "description": "The outer aerodynamic shell: fuselage skin panels, radome, wing skins, fairings and the cabin windows set into them."
+  },
+  {
+   "id": "wings",
+   "name": "Wings",
+   "color": "#c9d6e6",
+   "description": "Movable surfaces and tip devices on the wing: slats, flaps, ailerons, spoilers and winglets."
+  },
+  {
+   "id": "empennage",
+   "name": "Empennage",
+   "color": "#b7cde6",
+   "description": "The tail assembly that gives stability and control in yaw and pitch: fin, rudder, horizontal stabilisers and elevators."
+  },
+  {
+   "id": "propulsion",
+   "name": "Propulsion",
+   "color": "#d3996b",
+   "description": "Two turbofan engines with their nacelles and pylons, plus the auxiliary power unit in the tail."
+  },
+  {
+   "id": "landing-gear",
+   "name": "Landing gear",
+   "color": "#7f8a99",
+   "description": "The nose and main undercarriage with wheels and doors, which carry the aircraft on the ground."
+  },
+  {
+   "id": "cabin",
+   "name": "Cabin",
+   "color": "#9cc0dd",
+   "description": "The passenger compartment: seats, overhead bins, galleys, lavatories and doors."
+  },
+  {
+   "id": "cockpit",
+   "name": "Cockpit",
+   "color": "#6f93bd",
+   "description": "The flight deck: windows, instrument panels, pilot seats and flight controls."
+  },
+  {
+   "id": "systems",
+   "name": "Systems",
+   "color": "#86b5a5",
+   "description": "Fuel, hydraulic, electrical, avionics and cargo systems that support the aircraft in flight."
+  }
+ ],
+ "parts": [
+  {
+   "id": "fuselage-barrel-nose",
+   "mesh": "fuselage-barrel-nose",
+   "name": "Nose fuselage barrel",
+   "group": "structure",
+   "parent": null,
+   "description": "A barrel is one cylindrical section of the fuselage structure, built from frames and stringers under the skin. This forward-most barrel houses the flight deck and, behind the radome, the weather radar.",
+   "facts": [
+    "Barrel sections are joined end to end to form the complete fuselage.",
+    "The fuselage is pressurised in flight so passengers can breathe comfortably at altitude."
+   ],
+   "center": [
+    16.0498,
+    3.389,
+    0.0
+   ],
+   "explode": [
+    5.5,
+    0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "fuselage-barrel-forward",
+   "mesh": "fuselage-barrel-forward",
+   "name": "Forward fuselage barrel",
+   "group": "structure",
+   "parent": null,
+   "description": "A barrel is one cylindrical section of the fuselage structure, built from frames and stringers under the skin. The forward barrel holds the front of the cabin and the forward cargo hold.",
+   "facts": [
+    "Barrel sections are joined end to end to form the complete fuselage.",
+    "The fuselage is pressurised in flight so passengers can breathe comfortably at altitude."
+   ],
+   "center": [
+    8.8001,
+    3.3983,
+    0.0
+   ],
+   "explode": [
+    2.8,
+    0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "fuselage-barrel-centre",
+   "mesh": "fuselage-barrel-centre",
+   "name": "Centre fuselage barrel",
+   "group": "structure",
+   "parent": null,
+   "description": "A barrel is one cylindrical section of the fuselage structure, built from frames and stringers under the skin. The centre barrel sits over the wing box and carries the wing and main landing gear loads.",
+   "facts": [
+    "Barrel sections are joined end to end to form the complete fuselage.",
+    "The fuselage is pressurised in flight so passengers can breathe comfortably at altitude."
+   ],
+   "center": [
+    -0.2,
+    3.4,
+    0.0
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "fuselage-barrel-aft",
+   "mesh": "fuselage-barrel-aft",
+   "name": "Aft fuselage barrel",
+   "group": "structure",
+   "parent": null,
+   "description": "A barrel is one cylindrical section of the fuselage structure, built from frames and stringers under the skin. The aft barrel holds the rear cabin and aft cargo hold.",
+   "facts": [
+    "Barrel sections are joined end to end to form the complete fuselage.",
+    "The fuselage is pressurised in flight so passengers can breathe comfortably at altitude."
+   ],
+   "center": [
+    -7.95,
+    3.4001,
+    0.0
+   ],
+   "explode": [
+    -3.3,
+    0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "fuselage-barrel-tail-cone",
+   "mesh": "fuselage-barrel-tail-cone",
+   "name": "Tail cone fuselage barrel",
+   "group": "structure",
+   "parent": null,
+   "description": "The tapering rear section of the fuselage. It supports the tail surfaces and houses the auxiliary power unit.",
+   "facts": [
+    "The tail cone is usually outside the pressurised cabin."
+   ],
+   "center": [
+    -14.9989,
+    3.5692,
+    0.0
+   ],
+   "explode": [
+    -4.6,
+    0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "fuselage-frame-1",
+   "mesh": "fuselage-frame-1",
+   "name": "Fuselage frame 1",
+   "group": "structure",
+   "parent": null,
+   "description": "Frames are ring-shaped ribs that hold the fuselage cross-section round and pass loads into the skin.",
+   "facts": [
+    "Frames run around the fuselage; stringers run along it."
+   ],
+   "center": [
+    10.8,
+    3.4,
+    0.0
+   ],
+   "explode": [
+    6.65,
+    0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "fuselage-frame-2",
+   "mesh": "fuselage-frame-2",
+   "name": "Fuselage frame 2",
+   "group": "structure",
+   "parent": null,
+   "description": "Frames are ring-shaped ribs that hold the fuselage cross-section round and pass loads into the skin.",
+   "facts": [
+    "Frames run around the fuselage; stringers run along it."
+   ],
+   "center": [
+    5.3,
+    3.4,
+    0.0
+   ],
+   "explode": [
+    0.4,
+    0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "fuselage-frame-3",
+   "mesh": "fuselage-frame-3",
+   "name": "Fuselage frame 3",
+   "group": "structure",
+   "parent": null,
+   "description": "Frames are ring-shaped ribs that hold the fuselage cross-section round and pass loads into the skin.",
+   "facts": [
+    "Frames run around the fuselage; stringers run along it."
+   ],
+   "center": [
+    -0.7,
+    3.4,
+    0.0
+   ],
+   "explode": [
+    -5.65,
+    0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "fuselage-frame-4",
+   "mesh": "fuselage-frame-4",
+   "name": "Fuselage frame 4",
+   "group": "structure",
+   "parent": null,
+   "description": "Frames are ring-shaped ribs that hold the fuselage cross-section round and pass loads into the skin.",
+   "facts": [
+    "Frames run around the fuselage; stringers run along it."
+   ],
+   "center": [
+    -6.2,
+    3.4,
+    0.0
+   ],
+   "explode": [
+    -8.95,
+    0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "stringers-upper",
+   "mesh": "stringers-upper",
+   "name": "Upper stringers",
+   "group": "structure",
+   "parent": null,
+   "description": "Stringers are long thin stiffeners that run along the fuselage under the skin. They stop the skin buckling and carry bending loads.",
+   "facts": [
+    "Stringers and frames together form a light, strong grid under the skin."
+   ],
+   "center": [
+    0.3,
+    5.0613,
+    0.0
+   ],
+   "explode": [
+    0,
+    1.2,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "stringers-lower",
+   "mesh": "stringers-lower",
+   "name": "Lower stringers",
+   "group": "structure",
+   "parent": null,
+   "description": "Stringers are long thin stiffeners that run along the fuselage under the skin. They stop the skin buckling and carry bending loads.",
+   "facts": [
+    "Stringers and frames together form a light, strong grid under the skin."
+   ],
+   "center": [
+    0.3,
+    1.9704,
+    0.0
+   ],
+   "explode": [
+    0,
+    -1.2,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "passenger-floor-beams",
+   "mesh": "passenger-floor-beams",
+   "name": "Passenger floor beams",
+   "group": "structure",
+   "parent": null,
+   "description": "Cross beams that support the cabin floor and tie the two sides of the fuselage together.",
+   "facts": [],
+   "center": [
+    1.05,
+    2.78,
+    0.0
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "cargo-floor-beams",
+   "mesh": "cargo-floor-beams",
+   "name": "Cargo floor beams",
+   "group": "structure",
+   "parent": null,
+   "description": "Beams that support the floor of the cargo holds below the passenger cabin.",
+   "facts": [],
+   "center": [
+    1.6,
+    1.85,
+    0.0
+   ],
+   "explode": [
+    0,
+    -1.0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "cabin-floor-panels",
+   "mesh": "cabin-floor-panels",
+   "name": "Cabin floor panels",
+   "group": "structure",
+   "parent": null,
+   "description": "Floor panels laid over the floor beams to carry passengers, seats and galleys.",
+   "facts": [],
+   "center": [
+    0.9,
+    2.865,
+    0.0
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "seat-tracks",
+   "mesh": "seat-tracks",
+   "name": "Seat tracks",
+   "group": "structure",
+   "parent": null,
+   "description": "Rails set into the cabin floor that the seats lock into, so the seat layout can be changed.",
+   "facts": [],
+   "center": [
+    0.6,
+    2.895,
+    0.0
+   ],
+   "explode": [
+    0,
+    2.4,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "keel-beam",
+   "mesh": "keel-beam",
+   "name": "Keel beam",
+   "group": "structure",
+   "parent": null,
+   "description": "A strong beam along the underside of the fuselage that carries bending loads past the large cut-outs for the wing box and landing gear.",
+   "facts": [],
+   "center": [
+    0.5,
+    1.625,
+    0.0
+   ],
+   "explode": [
+    0,
+    -0.6,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "forward-pressure-bulkhead",
+   "mesh": "forward-pressure-bulkhead",
+   "name": "Forward pressure bulkhead",
+   "group": "structure",
+   "parent": null,
+   "description": "A wall at the front of the pressurised cabin that seals the fuselage. The weather radar sits ahead of it.",
+   "facts": [],
+   "center": [
+    17.0465,
+    3.0979,
+    0.0
+   ],
+   "explode": [
+    7.4,
+    0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "aft-pressure-bulkhead",
+   "mesh": "aft-pressure-bulkhead",
+   "name": "Aft pressure bulkhead",
+   "group": "structure",
+   "parent": null,
+   "description": "A domed wall at the rear of the pressurised cabin that separates it from the unpressurised tail cone.",
+   "facts": [
+    "A dome shape carries pressure loads efficiently."
+   ],
+   "center": [
+    -12.6477,
+    3.6438,
+    0.0
+   ],
+   "explode": [
+    -5.4,
+    0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "radome",
+   "mesh": "radome",
+   "name": "Radome",
+   "group": "skin",
+   "parent": null,
+   "description": "The nose cone that protects the weather radar. It is made of material that radar signals can pass through.",
+   "facts": [
+    "Radomes are made from non-metallic composite materials."
+   ],
+   "center": [
+    17.647,
+    3.1373,
+    0.0
+   ],
+   "explode": [
+    8.0,
+    0,
+    0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "nose-fuselage-skin-upper",
+   "mesh": "nose-fuselage-skin-upper",
+   "name": "Nose fuselage skin, upper",
+   "group": "skin",
+   "parent": null,
+   "description": "Outer skin of the nose section around the flight deck, split into upper and lower panels.",
+   "facts": [],
+   "center": [
+    14.8998,
+    4.2911,
+    0.0
+   ],
+   "explode": [
+    5.5,
+    9.0,
+    0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "nose-fuselage-skin-lower",
+   "mesh": "nose-fuselage-skin-lower",
+   "name": "Nose fuselage skin, lower",
+   "group": "skin",
+   "parent": null,
+   "description": "Outer skin of the nose section around the flight deck, split into upper and lower panels.",
+   "facts": [],
+   "center": [
+    14.9,
+    2.3647,
+    0.0
+   ],
+   "explode": [
+    5.5,
+    -3.0,
+    0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "forward-fuselage-skin-upper",
+   "mesh": "forward-fuselage-skin-upper",
+   "name": "Forward fuselage skin, upper",
+   "group": "skin",
+   "parent": null,
+   "description": "Skin panels form the outer surface of the fuselage and carry pressure loads. They are fastened to the frames and stringers beneath.",
+   "facts": [
+    "The skin is the outermost layer of the aircraft body."
+   ],
+   "center": [
+    8.8,
+    4.4228,
+    0.0
+   ],
+   "explode": [
+    2.8,
+    9.0,
+    0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "forward-fuselage-skin-lower",
+   "mesh": "forward-fuselage-skin-lower",
+   "name": "Forward fuselage skin, lower",
+   "group": "skin",
+   "parent": null,
+   "description": "Skin panels form the outer surface of the fuselage and carry pressure loads. They are fastened to the frames and stringers beneath.",
+   "facts": [
+    "The skin is the outermost layer of the aircraft body."
+   ],
+   "center": [
+    8.8001,
+    2.3736,
+    0.0
+   ],
+   "explode": [
+    2.8,
+    -3.0,
+    0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "centre-fuselage-skin-upper",
+   "mesh": "centre-fuselage-skin-upper",
+   "name": "Centre fuselage skin, upper",
+   "group": "skin",
+   "parent": null,
+   "description": "Skin panels form the outer surface of the fuselage and carry pressure loads. They are fastened to the frames and stringers beneath.",
+   "facts": [
+    "The skin is the outermost layer of the aircraft body."
+   ],
+   "center": [
+    -0.2,
+    4.4248,
+    0.0
+   ],
+   "explode": [
+    0,
+    9.0,
+    0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "centre-fuselage-skin-lower",
+   "mesh": "centre-fuselage-skin-lower",
+   "name": "Centre fuselage skin, lower",
+   "group": "skin",
+   "parent": null,
+   "description": "Skin panels form the outer surface of the fuselage and carry pressure loads. They are fastened to the frames and stringers beneath.",
+   "facts": [
+    "The skin is the outermost layer of the aircraft body."
+   ],
+   "center": [
+    -0.2,
+    2.3752,
+    0.0
+   ],
+   "explode": [
+    0,
+    -3.0,
+    0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "aft-fuselage-skin-upper",
+   "mesh": "aft-fuselage-skin-upper",
+   "name": "Aft fuselage skin, upper",
+   "group": "skin",
+   "parent": null,
+   "description": "Skin panels form the outer surface of the fuselage and carry pressure loads. They are fastened to the frames and stringers beneath.",
+   "facts": [
+    "The skin is the outermost layer of the aircraft body."
+   ],
+   "center": [
+    -7.95,
+    4.4248,
+    0.0
+   ],
+   "explode": [
+    -3.3,
+    9.0,
+    0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "aft-fuselage-skin-lower",
+   "mesh": "aft-fuselage-skin-lower",
+   "name": "Aft fuselage skin, lower",
+   "group": "skin",
+   "parent": null,
+   "description": "Skin panels form the outer surface of the fuselage and carry pressure loads. They are fastened to the frames and stringers beneath.",
+   "facts": [
+    "The skin is the outermost layer of the aircraft body."
+   ],
+   "center": [
+    -7.95,
+    2.4598,
+    0.0
+   ],
+   "explode": [
+    -3.3,
+    -3.0,
+    0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "tail-cone-fuselage-skin-upper",
+   "mesh": "tail-cone-fuselage-skin-upper",
+   "name": "Tail cone fuselage skin, upper",
+   "group": "skin",
+   "parent": null,
+   "description": "Outer skin of the tapering tail cone, which closes the rear of the fuselage, split into upper and lower panels.",
+   "facts": [],
+   "center": [
+    -14.9994,
+    4.4892,
+    0.0
+   ],
+   "explode": [
+    -4.6,
+    7.0,
+    0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "tail-cone-fuselage-skin-lower",
+   "mesh": "tail-cone-fuselage-skin-lower",
+   "name": "Tail cone fuselage skin, lower",
+   "group": "skin",
+   "parent": null,
+   "description": "Outer skin of the tapering tail cone, which closes the rear of the fuselage, split into upper and lower panels.",
+   "facts": [],
+   "center": [
+    -14.9989,
+    3.1396,
+    0.0
+   ],
+   "explode": [
+    -4.6,
+    -3.0,
+    0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "wing-to-body-fairing",
+   "mesh": "wing-to-body-fairing",
+   "name": "Wing-to-body fairing",
+   "group": "skin",
+   "parent": null,
+   "description": "A smooth fairing that covers the join between wing and fuselage to reduce drag.",
+   "facts": [],
+   "center": [
+    -1.0,
+    2.2202,
+    0.0
+   ],
+   "explode": [
+    0,
+    -3.6,
+    0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "left-cabin-windows",
+   "mesh": "left-cabin-windows",
+   "name": "Left cabin windows",
+   "group": "skin",
+   "parent": null,
+   "description": "Passenger windows set into the fuselage skin.",
+   "facts": [
+    "Windows have rounded corners because sharp corners concentrate stress in a pressurised skin."
+   ],
+   "center": [
+    0.47,
+    4.3659,
+    -1.7662
+   ],
+   "explode": [
+    0,
+    9.5,
+    -3.5
+   ],
+   "layer": 3
+  },
+  {
+   "id": "right-cabin-windows",
+   "mesh": "right-cabin-windows",
+   "name": "Right cabin windows",
+   "group": "skin",
+   "parent": null,
+   "description": "Passenger windows set into the fuselage skin.",
+   "facts": [
+    "Windows have rounded corners because sharp corners concentrate stress in a pressurised skin."
+   ],
+   "center": [
+    0.47,
+    4.3659,
+    1.7662
+   ],
+   "explode": [
+    0,
+    9.5,
+    3.5
+   ],
+   "layer": 3
+  },
+  {
+   "id": "left-wing-box",
+   "mesh": "",
+   "name": "Left wing box",
+   "group": "structure",
+   "parent": null,
+   "description": "The wing box is the main load-carrying structure of the wing: the front and rear spars, the ribs between them and the skins above and below.",
+   "facts": [
+    "The space inside the wing box is used for fuel."
+   ],
+   "center": [
+    -2.1149,
+    2.5997,
+    -9.1848
+   ],
+   "explode": [
+    0,
+    0,
+    -5.0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "right-wing-box",
+   "mesh": "",
+   "name": "Right wing box",
+   "group": "structure",
+   "parent": null,
+   "description": "The wing box is the main load-carrying structure of the wing: the front and rear spars, the ribs between them and the skins above and below.",
+   "facts": [
+    "The space inside the wing box is used for fuel."
+   ],
+   "center": [
+    -2.1149,
+    2.5997,
+    9.1848
+   ],
+   "explode": [
+    0,
+    0,
+    5.0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "left-front-spar",
+   "mesh": "left-front-spar",
+   "name": "Left front spar",
+   "group": "structure",
+   "parent": "left-wing-box",
+   "description": "A spar is a main beam running along the wing. The front spar forms the forward wall of the wing box and carries bending and shear loads.",
+   "facts": [
+    "Spars carry most of the bending load of the wing."
+   ],
+   "center": [
+    -1.7995,
+    2.5947,
+    -9.1907
+   ],
+   "explode": [
+    1.4,
+    0,
+    -5.0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "right-front-spar",
+   "mesh": "right-front-spar",
+   "name": "Right front spar",
+   "group": "structure",
+   "parent": "right-wing-box",
+   "description": "A spar is a main beam running along the wing. The front spar forms the forward wall of the wing box and carries bending and shear loads.",
+   "facts": [
+    "Spars carry most of the bending load of the wing."
+   ],
+   "center": [
+    -1.7995,
+    2.5947,
+    9.1907
+   ],
+   "explode": [
+    1.4,
+    0,
+    5.0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "left-rear-spar",
+   "mesh": "left-rear-spar",
+   "name": "Left rear spar",
+   "group": "structure",
+   "parent": "left-wing-box",
+   "description": "The rear spar forms the back wall of the wing box and is where flaps and other trailing-edge surfaces attach.",
+   "facts": [
+    "Spars carry most of the bending load of the wing."
+   ],
+   "center": [
+    -3.229,
+    2.6298,
+    -9.1906
+   ],
+   "explode": [
+    -1.4,
+    0,
+    -5.0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "right-rear-spar",
+   "mesh": "right-rear-spar",
+   "name": "Right rear spar",
+   "group": "structure",
+   "parent": "right-wing-box",
+   "description": "The rear spar forms the back wall of the wing box and is where flaps and other trailing-edge surfaces attach.",
+   "facts": [
+    "Spars carry most of the bending load of the wing."
+   ],
+   "center": [
+    -3.229,
+    2.6298,
+    9.1906
+   ],
+   "explode": [
+    -1.4,
+    0,
+    5.0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "left-wing-ribs",
+   "mesh": "left-wing-ribs",
+   "name": "Left wing ribs",
+   "group": "structure",
+   "parent": "left-wing-box",
+   "description": "Ribs run front to back inside the wing. They hold the airfoil shape and pass loads from the skin into the spars.",
+   "facts": [
+    "Ribs also divide the wing into separate fuel compartments."
+   ],
+   "center": [
+    -2.0966,
+    2.5997,
+    -9.1393
+   ],
+   "explode": [
+    0,
+    0,
+    -5.0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "right-wing-ribs",
+   "mesh": "right-wing-ribs",
+   "name": "Right wing ribs",
+   "group": "structure",
+   "parent": "right-wing-box",
+   "description": "Ribs run front to back inside the wing. They hold the airfoil shape and pass loads from the skin into the spars.",
+   "facts": [
+    "Ribs also divide the wing into separate fuel compartments."
+   ],
+   "center": [
+    -2.0966,
+    2.5997,
+    9.1393
+   ],
+   "explode": [
+    0,
+    0,
+    5.0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "centre-wing-box",
+   "mesh": "centre-wing-box",
+   "name": "Centre wing box",
+   "group": "structure",
+   "parent": null,
+   "description": "The central box where the left and right wings join each other and the fuselage.",
+   "facts": [
+    "In many airliners it also holds a centre fuel tank."
+   ],
+   "center": [
+    1.2,
+    2.22,
+    0.0
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "left-wing-skin-upper",
+   "mesh": "left-wing-skin-upper",
+   "name": "Left wing skin, upper",
+   "group": "skin",
+   "parent": null,
+   "description": "The upper skin of the wing is the top surface of the airfoil and forms the upper wall of the wing box.",
+   "facts": [
+    "In flight the upper skin is mainly in compression and the lower skin in tension."
+   ],
+   "center": [
+    -1.917,
+    2.7268,
+    -9.1875
+   ],
+   "explode": [
+    0,
+    4.4,
+    -5.0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "right-wing-skin-upper",
+   "mesh": "right-wing-skin-upper",
+   "name": "Right wing skin, upper",
+   "group": "skin",
+   "parent": null,
+   "description": "The upper skin of the wing is the top surface of the airfoil and forms the upper wall of the wing box.",
+   "facts": [
+    "In flight the upper skin is mainly in compression and the lower skin in tension."
+   ],
+   "center": [
+    -1.917,
+    2.7268,
+    9.1875
+   ],
+   "explode": [
+    0,
+    4.4,
+    5.0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "left-wing-skin-lower",
+   "mesh": "left-wing-skin-lower",
+   "name": "Left wing skin, lower",
+   "group": "skin",
+   "parent": null,
+   "description": "The lower skin of the wing is the underside of the airfoil and forms the lower wall of the wing box.",
+   "facts": [
+    "In flight the upper skin is mainly in compression and the lower skin in tension."
+   ],
+   "center": [
+    -1.917,
+    2.5389,
+    -9.1985
+   ],
+   "explode": [
+    0,
+    -3.0,
+    -5.0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "right-wing-skin-lower",
+   "mesh": "right-wing-skin-lower",
+   "name": "Right wing skin, lower",
+   "group": "skin",
+   "parent": null,
+   "description": "The lower skin of the wing is the underside of the airfoil and forms the lower wall of the wing box.",
+   "facts": [
+    "In flight the upper skin is mainly in compression and the lower skin in tension."
+   ],
+   "center": [
+    -1.917,
+    2.5389,
+    9.1985
+   ],
+   "explode": [
+    0,
+    -3.0,
+    5.0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "left-slat-1",
+   "mesh": "left-slat-1",
+   "name": "Left leading-edge slat 1",
+   "group": "wings",
+   "parent": null,
+   "description": "Slats are movable surfaces on the leading edge of the wing. They extend forward and down at low speed to increase lift.",
+   "facts": [
+    "Slats are used for take-off and landing."
+   ],
+   "center": [
+    1.2754,
+    2.4176,
+    -3.7452
+   ],
+   "explode": [
+    4.0,
+    0.6,
+    -6.2
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-slat-1",
+   "mesh": "right-slat-1",
+   "name": "Right leading-edge slat 1",
+   "group": "wings",
+   "parent": null,
+   "description": "Slats are movable surfaces on the leading edge of the wing. They extend forward and down at low speed to increase lift.",
+   "facts": [
+    "Slats are used for take-off and landing."
+   ],
+   "center": [
+    1.2754,
+    2.4176,
+    3.7452
+   ],
+   "explode": [
+    4.0,
+    0.6,
+    6.2
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-slat-2",
+   "mesh": "left-slat-2",
+   "name": "Left leading-edge slat 2",
+   "group": "wings",
+   "parent": null,
+   "description": "Slats are movable surfaces on the leading edge of the wing. They extend forward and down at low speed to increase lift.",
+   "facts": [
+    "Slats are used for take-off and landing."
+   ],
+   "center": [
+    -2.4218,
+    2.7455,
+    -11.3941
+   ],
+   "explode": [
+    4.0,
+    0.6,
+    -6.6
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-slat-2",
+   "mesh": "right-slat-2",
+   "name": "Right leading-edge slat 2",
+   "group": "wings",
+   "parent": null,
+   "description": "Slats are movable surfaces on the leading edge of the wing. They extend forward and down at low speed to increase lift.",
+   "facts": [
+    "Slats are used for take-off and landing."
+   ],
+   "center": [
+    -2.4218,
+    2.7455,
+    11.3941
+   ],
+   "explode": [
+    4.0,
+    0.6,
+    6.6
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-inboard-flap",
+   "mesh": "left-inboard-flap",
+   "name": "Left inboard flap",
+   "group": "wings",
+   "parent": null,
+   "description": "Flaps extend backwards and down from the trailing edge to increase wing area and curvature, giving more lift at low speed.",
+   "facts": [
+    "Flaps are extended for take-off and landing and retracted for cruise."
+   ],
+   "center": [
+    -2.7485,
+    2.4511,
+    -4.1449
+   ],
+   "explode": [
+    -4.0,
+    -1.6,
+    -6.0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-inboard-flap",
+   "mesh": "right-inboard-flap",
+   "name": "Right inboard flap",
+   "group": "wings",
+   "parent": null,
+   "description": "Flaps extend backwards and down from the trailing edge to increase wing area and curvature, giving more lift at low speed.",
+   "facts": [
+    "Flaps are extended for take-off and landing and retracted for cruise."
+   ],
+   "center": [
+    -2.7485,
+    2.4511,
+    4.1449
+   ],
+   "explode": [
+    -4.0,
+    -1.6,
+    6.0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-outboard-flap",
+   "mesh": "left-outboard-flap",
+   "name": "Left outboard flap",
+   "group": "wings",
+   "parent": null,
+   "description": "Flaps extend backwards and down from the trailing edge to increase wing area and curvature, giving more lift at low speed.",
+   "facts": [
+    "Flaps are extended for take-off and landing and retracted for cruise."
+   ],
+   "center": [
+    -4.1,
+    2.6993,
+    -9.2461
+   ],
+   "explode": [
+    -4.0,
+    -1.6,
+    -6.6
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-outboard-flap",
+   "mesh": "right-outboard-flap",
+   "name": "Right outboard flap",
+   "group": "wings",
+   "parent": null,
+   "description": "Flaps extend backwards and down from the trailing edge to increase wing area and curvature, giving more lift at low speed.",
+   "facts": [
+    "Flaps are extended for take-off and landing and retracted for cruise."
+   ],
+   "center": [
+    -4.1,
+    2.6993,
+    9.2461
+   ],
+   "explode": [
+    -4.0,
+    -1.6,
+    6.6
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-aileron",
+   "mesh": "left-aileron",
+   "name": "Left aileron",
+   "group": "wings",
+   "parent": null,
+   "description": "Ailerons sit on the outer trailing edge of each wing and move in opposite directions to roll the aircraft.",
+   "facts": [
+    "When one aileron goes up the other goes down."
+   ],
+   "center": [
+    -5.6211,
+    2.9563,
+    -14.3477
+   ],
+   "explode": [
+    -4.0,
+    -0.8,
+    -7.5
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-aileron",
+   "mesh": "right-aileron",
+   "name": "Right aileron",
+   "group": "wings",
+   "parent": null,
+   "description": "Ailerons sit on the outer trailing edge of each wing and move in opposite directions to roll the aircraft.",
+   "facts": [
+    "When one aileron goes up the other goes down."
+   ],
+   "center": [
+    -5.6211,
+    2.9563,
+    14.3477
+   ],
+   "explode": [
+    -4.0,
+    -0.8,
+    7.5
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-spoiler-1",
+   "mesh": "left-spoiler-1",
+   "name": "Left spoiler 1",
+   "group": "wings",
+   "parent": null,
+   "description": "Spoilers hinge up from the upper surface of the wing to reduce lift and increase drag.",
+   "facts": [
+    "They act as airbrakes in flight and dump lift after landing.",
+    "Some spoilers also help with roll control."
+   ],
+   "center": [
+    -2.0736,
+    2.7079,
+    -5.1869
+   ],
+   "explode": [
+    -0.8,
+    7.0,
+    -5.8
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-spoiler-1",
+   "mesh": "right-spoiler-1",
+   "name": "Right spoiler 1",
+   "group": "wings",
+   "parent": null,
+   "description": "Spoilers hinge up from the upper surface of the wing to reduce lift and increase drag.",
+   "facts": [
+    "They act as airbrakes in flight and dump lift after landing.",
+    "Some spoilers also help with roll control."
+   ],
+   "center": [
+    -2.0736,
+    2.7079,
+    5.1869
+   ],
+   "explode": [
+    -0.8,
+    7.0,
+    5.8
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-spoiler-2",
+   "mesh": "left-spoiler-2",
+   "name": "Left spoiler 2",
+   "group": "wings",
+   "parent": null,
+   "description": "Spoilers hinge up from the upper surface of the wing to reduce lift and increase drag.",
+   "facts": [
+    "They act as airbrakes in flight and dump lift after landing.",
+    "Some spoilers also help with roll control."
+   ],
+   "center": [
+    -3.3633,
+    2.8378,
+    -9.0908
+   ],
+   "explode": [
+    -0.8,
+    7.0,
+    -6.4
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-spoiler-2",
+   "mesh": "right-spoiler-2",
+   "name": "Right spoiler 2",
+   "group": "wings",
+   "parent": null,
+   "description": "Spoilers hinge up from the upper surface of the wing to reduce lift and increase drag.",
+   "facts": [
+    "They act as airbrakes in flight and dump lift after landing.",
+    "Some spoilers also help with roll control."
+   ],
+   "center": [
+    -3.3633,
+    2.8378,
+    9.0908
+   ],
+   "explode": [
+    -0.8,
+    7.0,
+    6.4
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-spoiler-3",
+   "mesh": "left-spoiler-3",
+   "name": "Left spoiler 3",
+   "group": "wings",
+   "parent": null,
+   "description": "Spoilers hinge up from the upper surface of the wing to reduce lift and increase drag.",
+   "facts": [
+    "They act as airbrakes in flight and dump lift after landing.",
+    "Some spoilers also help with roll control."
+   ],
+   "center": [
+    -4.851,
+    2.9944,
+    -13.4444
+   ],
+   "explode": [
+    -0.8,
+    7.0,
+    -7.4
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-spoiler-3",
+   "mesh": "right-spoiler-3",
+   "name": "Right spoiler 3",
+   "group": "wings",
+   "parent": null,
+   "description": "Spoilers hinge up from the upper surface of the wing to reduce lift and increase drag.",
+   "facts": [
+    "They act as airbrakes in flight and dump lift after landing.",
+    "Some spoilers also help with roll control."
+   ],
+   "center": [
+    -4.851,
+    2.9944,
+    13.4444
+   ],
+   "explode": [
+    -0.8,
+    7.0,
+    7.4
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-winglet",
+   "mesh": "left-winglet",
+   "name": "Left winglet",
+   "group": "wings",
+   "parent": null,
+   "description": "The winglet at the wingtip reduces the strength of the wingtip vortex, which lowers induced drag.",
+   "facts": [
+    "Winglets can improve fuel efficiency."
+   ],
+   "center": [
+    -6.58,
+    4.2141,
+    -17.3576
+   ],
+   "explode": [
+    0,
+    1.6,
+    -7.2
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-winglet",
+   "mesh": "right-winglet",
+   "name": "Right winglet",
+   "group": "wings",
+   "parent": null,
+   "description": "The winglet at the wingtip reduces the strength of the wingtip vortex, which lowers induced drag.",
+   "facts": [
+    "Winglets can improve fuel efficiency."
+   ],
+   "center": [
+    -6.58,
+    4.2141,
+    17.3576
+   ],
+   "explode": [
+    0,
+    1.6,
+    7.2
+   ],
+   "layer": 2
+  },
+  {
+   "id": "vertical-stabiliser",
+   "mesh": "vertical-stabiliser",
+   "name": "Vertical stabiliser",
+   "group": "empennage",
+   "parent": null,
+   "description": "The vertical stabiliser, or fin, keeps the nose pointing into the airflow and gives stability in yaw.",
+   "facts": [],
+   "center": [
+    -13.225,
+    8.05,
+    0.0
+   ],
+   "explode": [
+    -9.0,
+    4.0,
+    0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "rudder",
+   "mesh": "rudder",
+   "name": "Rudder",
+   "group": "empennage",
+   "parent": null,
+   "description": "The rudder is the hinged rear part of the fin. It yaws the nose left or right.",
+   "facts": [
+    "It is used to counter the yaw if one engine fails and in crosswind landings."
+   ],
+   "center": [
+    -15.9286,
+    8.5,
+    0.0
+   ],
+   "explode": [
+    -12.0,
+    4.0,
+    0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-horizontal-stabiliser",
+   "mesh": "left-horizontal-stabiliser",
+   "name": "Left horizontal stabiliser",
+   "group": "empennage",
+   "parent": null,
+   "description": "The horizontal stabiliser provides stability in pitch and balances the aircraft.",
+   "facts": [
+    "On airliners its angle can be adjusted to trim the aircraft."
+   ],
+   "center": [
+    -15.1375,
+    4.0741,
+    -3.3476
+   ],
+   "explode": [
+    -9.5,
+    1.5,
+    -2.5
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-horizontal-stabiliser",
+   "mesh": "right-horizontal-stabiliser",
+   "name": "Right horizontal stabiliser",
+   "group": "empennage",
+   "parent": null,
+   "description": "The horizontal stabiliser provides stability in pitch and balances the aircraft.",
+   "facts": [
+    "On airliners its angle can be adjusted to trim the aircraft."
+   ],
+   "center": [
+    -15.1375,
+    4.0741,
+    3.3476
+   ],
+   "explode": [
+    -9.5,
+    1.5,
+    2.5
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-elevator",
+   "mesh": "left-elevator",
+   "name": "Left elevator",
+   "group": "empennage",
+   "parent": null,
+   "description": "Elevators are hinged to the back of the horizontal stabiliser and control pitch, the nose-up or nose-down angle.",
+   "facts": [],
+   "center": [
+    -16.7744,
+    4.1302,
+    -3.874
+   ],
+   "explode": [
+    -12.5,
+    1.5,
+    -3.0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-elevator",
+   "mesh": "right-elevator",
+   "name": "Right elevator",
+   "group": "empennage",
+   "parent": null,
+   "description": "Elevators are hinged to the back of the horizontal stabiliser and control pitch, the nose-up or nose-down angle.",
+   "facts": [],
+   "center": [
+    -16.7744,
+    4.1302,
+    3.874
+   ],
+   "explode": [
+    -12.5,
+    1.5,
+    3.0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-wing-fuel-tank",
+   "mesh": "left-wing-fuel-tank",
+   "name": "Left wing fuel tank",
+   "group": "systems",
+   "parent": null,
+   "description": "Fuel is stored in tanks inside the wing box.",
+   "facts": [
+    "Fuel in the wings also reduces the bending load on the wing in flight."
+   ],
+   "center": [
+    -1.492,
+    2.5558,
+    -7.3909
+   ],
+   "explode": [
+    0,
+    1.8,
+    -5.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-wing-fuel-tank",
+   "mesh": "right-wing-fuel-tank",
+   "name": "Right wing fuel tank",
+   "group": "systems",
+   "parent": null,
+   "description": "Fuel is stored in tanks inside the wing box.",
+   "facts": [
+    "Fuel in the wings also reduces the bending load on the wing in flight."
+   ],
+   "center": [
+    -1.492,
+    2.5558,
+    7.3909
+   ],
+   "explode": [
+    0,
+    1.8,
+    5.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "centre-fuel-tank",
+   "mesh": "centre-fuel-tank",
+   "name": "Centre fuel tank",
+   "group": "systems",
+   "parent": null,
+   "description": "A fuel tank in the centre section between the wings.",
+   "facts": [],
+   "center": [
+    1.2,
+    2.19,
+    0.0
+   ],
+   "explode": [
+    0,
+    2.2,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-engine",
+   "mesh": "",
+   "name": "Left engine",
+   "group": "propulsion",
+   "parent": null,
+   "description": "A high-bypass turbofan engine hung under the wing. Air is drawn in by the fan, part is compressed and burned in the core, and the rest bypasses the core.",
+   "facts": [
+    "The fan produces most of the thrust in a high-bypass turbofan."
+   ],
+   "center": [
+    2.25,
+    1.4,
+    -5.7
+   ],
+   "explode": [
+    0,
+    -4.5,
+    -7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-engine",
+   "mesh": "",
+   "name": "Right engine",
+   "group": "propulsion",
+   "parent": null,
+   "description": "A high-bypass turbofan engine hung under the wing. Air is drawn in by the fan, part is compressed and burned in the core, and the rest bypasses the core.",
+   "facts": [
+    "The fan produces most of the thrust in a high-bypass turbofan."
+   ],
+   "center": [
+    2.25,
+    1.4,
+    5.7
+   ],
+   "explode": [
+    0,
+    -4.5,
+    7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-engine-inlet",
+   "mesh": "left-engine-inlet",
+   "name": "Left engine inlet",
+   "group": "propulsion",
+   "parent": "left-engine",
+   "description": "The inlet guides smooth air into the fan. Its rounded lip lets it cope with air arriving at different angles.",
+   "facts": [
+    "Hot air can be fed to the lip to prevent ice build-up."
+   ],
+   "center": [
+    3.875,
+    1.4,
+    -5.7
+   ],
+   "explode": [
+    5.2,
+    -4.5,
+    -7.5
+   ],
+   "layer": 3
+  },
+  {
+   "id": "right-engine-inlet",
+   "mesh": "right-engine-inlet",
+   "name": "Right engine inlet",
+   "group": "propulsion",
+   "parent": "right-engine",
+   "description": "The inlet guides smooth air into the fan. Its rounded lip lets it cope with air arriving at different angles.",
+   "facts": [
+    "Hot air can be fed to the lip to prevent ice build-up."
+   ],
+   "center": [
+    3.875,
+    1.4,
+    5.7
+   ],
+   "explode": [
+    5.2,
+    -4.5,
+    7.5
+   ],
+   "layer": 3
+  },
+  {
+   "id": "left-fan-cowl",
+   "mesh": "left-fan-cowl",
+   "name": "Left fan cowl",
+   "group": "propulsion",
+   "parent": "left-engine",
+   "description": "Panels around the fan casing that form the smooth outer surface of the nacelle. They open for maintenance.",
+   "facts": [],
+   "center": [
+    3.25,
+    1.4,
+    -5.7
+   ],
+   "explode": [
+    1.0,
+    -4.5,
+    -10.7
+   ],
+   "layer": 3
+  },
+  {
+   "id": "right-fan-cowl",
+   "mesh": "right-fan-cowl",
+   "name": "Right fan cowl",
+   "group": "propulsion",
+   "parent": "right-engine",
+   "description": "Panels around the fan casing that form the smooth outer surface of the nacelle. They open for maintenance.",
+   "facts": [],
+   "center": [
+    3.25,
+    1.4,
+    5.7
+   ],
+   "explode": [
+    1.0,
+    -4.5,
+    10.7
+   ],
+   "layer": 3
+  },
+  {
+   "id": "left-thrust-reverser-cowl",
+   "mesh": "left-thrust-reverser-cowl",
+   "name": "Left thrust reverser cowl",
+   "group": "propulsion",
+   "parent": "left-engine",
+   "description": "The rear part of the nacelle. After landing it can redirect fan air forwards to help slow the aircraft.",
+   "facts": [
+    "Thrust reversers work alongside the wheel brakes."
+   ],
+   "center": [
+    1.95,
+    1.4,
+    -5.7
+   ],
+   "explode": [
+    -2.0,
+    -4.5,
+    -10.7
+   ],
+   "layer": 3
+  },
+  {
+   "id": "right-thrust-reverser-cowl",
+   "mesh": "right-thrust-reverser-cowl",
+   "name": "Right thrust reverser cowl",
+   "group": "propulsion",
+   "parent": "right-engine",
+   "description": "The rear part of the nacelle. After landing it can redirect fan air forwards to help slow the aircraft.",
+   "facts": [
+    "Thrust reversers work alongside the wheel brakes."
+   ],
+   "center": [
+    1.95,
+    1.4,
+    5.7
+   ],
+   "explode": [
+    -2.0,
+    -4.5,
+    10.7
+   ],
+   "layer": 3
+  },
+  {
+   "id": "left-core-cowl",
+   "mesh": "left-core-cowl",
+   "name": "Left core cowl",
+   "group": "propulsion",
+   "parent": "left-engine",
+   "description": "The inner fairing around the engine core. Bypass air flows between it and the nacelle.",
+   "facts": [],
+   "center": [
+    2.05,
+    1.4,
+    -5.7
+   ],
+   "explode": [
+    -0.8,
+    -6.9,
+    -7.5
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-core-cowl",
+   "mesh": "right-core-cowl",
+   "name": "Right core cowl",
+   "group": "propulsion",
+   "parent": "right-engine",
+   "description": "The inner fairing around the engine core. Bypass air flows between it and the nacelle.",
+   "facts": [],
+   "center": [
+    2.05,
+    1.4,
+    5.7
+   ],
+   "explode": [
+    -0.8,
+    -6.9,
+    7.5
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-fan-spinner",
+   "mesh": "left-fan-spinner",
+   "name": "Left fan spinner",
+   "group": "propulsion",
+   "parent": "left-engine",
+   "description": "The cone at the centre of the fan that guides air smoothly into the blades.",
+   "facts": [],
+   "center": [
+    3.95,
+    1.4,
+    -5.7
+   ],
+   "explode": [
+    3.565,
+    -4.5,
+    -7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-fan-spinner",
+   "mesh": "right-fan-spinner",
+   "name": "Right fan spinner",
+   "group": "propulsion",
+   "parent": "right-engine",
+   "description": "The cone at the centre of the fan that guides air smoothly into the blades.",
+   "facts": [],
+   "center": [
+    3.95,
+    1.4,
+    5.7
+   ],
+   "explode": [
+    3.565,
+    -4.5,
+    7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-fan",
+   "mesh": "left-fan",
+   "name": "Left fan",
+   "group": "propulsion",
+   "parent": "left-engine",
+   "description": "The fan is the large rotor at the front of the engine. It accelerates a large volume of air, most of which bypasses the core.",
+   "facts": [
+    "The fan is driven by the low-pressure turbine through a shaft.",
+    "Modern fan blades are made of titanium or carbon-fibre composite."
+   ],
+   "center": [
+    3.4864,
+    1.4,
+    -5.7
+   ],
+   "explode": [
+    2.53,
+    -4.5,
+    -7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-fan",
+   "mesh": "right-fan",
+   "name": "Right fan",
+   "group": "propulsion",
+   "parent": "right-engine",
+   "description": "The fan is the large rotor at the front of the engine. It accelerates a large volume of air, most of which bypasses the core.",
+   "facts": [
+    "The fan is driven by the low-pressure turbine through a shaft.",
+    "Modern fan blades are made of titanium or carbon-fibre composite."
+   ],
+   "center": [
+    3.4864,
+    1.4,
+    5.7
+   ],
+   "explode": [
+    2.53,
+    -4.5,
+    7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-low-pressure-compressor",
+   "mesh": "left-low-pressure-compressor",
+   "name": "Left low-pressure compressor",
+   "group": "propulsion",
+   "parent": "left-engine",
+   "description": "Also called the booster. It raises the pressure of the air that enters the core before it reaches the high-pressure compressor.",
+   "facts": [
+    "It turns on the same shaft as the fan."
+   ],
+   "center": [
+    3.1352,
+    1.4,
+    -5.7
+   ],
+   "explode": [
+    1.702,
+    -4.5,
+    -7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-low-pressure-compressor",
+   "mesh": "right-low-pressure-compressor",
+   "name": "Right low-pressure compressor",
+   "group": "propulsion",
+   "parent": "right-engine",
+   "description": "Also called the booster. It raises the pressure of the air that enters the core before it reaches the high-pressure compressor.",
+   "facts": [
+    "It turns on the same shaft as the fan."
+   ],
+   "center": [
+    3.1352,
+    1.4,
+    5.7
+   ],
+   "explode": [
+    1.702,
+    -4.5,
+    7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-high-pressure-compressor",
+   "mesh": "left-high-pressure-compressor",
+   "name": "Left high-pressure compressor",
+   "group": "propulsion",
+   "parent": "left-engine",
+   "description": "Alternating rows of rotating and fixed blades squeeze the air to many times atmospheric pressure before combustion.",
+   "facts": [
+    "It is driven by the high-pressure turbine."
+   ],
+   "center": [
+    2.6,
+    1.4,
+    -5.7
+   ],
+   "explode": [
+    0.46,
+    -4.5,
+    -7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-high-pressure-compressor",
+   "mesh": "right-high-pressure-compressor",
+   "name": "Right high-pressure compressor",
+   "group": "propulsion",
+   "parent": "right-engine",
+   "description": "Alternating rows of rotating and fixed blades squeeze the air to many times atmospheric pressure before combustion.",
+   "facts": [
+    "It is driven by the high-pressure turbine."
+   ],
+   "center": [
+    2.6,
+    1.4,
+    5.7
+   ],
+   "explode": [
+    0.46,
+    -4.5,
+    7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-combustor",
+   "mesh": "left-combustor",
+   "name": "Left combustor",
+   "group": "propulsion",
+   "parent": "left-engine",
+   "description": "Compressed air mixes with fuel and burns continuously here, producing the hot gas that drives the turbines.",
+   "facts": [],
+   "center": [
+    2.15,
+    1.4,
+    -5.7
+   ],
+   "explode": [
+    -0.69,
+    -4.5,
+    -7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-combustor",
+   "mesh": "right-combustor",
+   "name": "Right combustor",
+   "group": "propulsion",
+   "parent": "right-engine",
+   "description": "Compressed air mixes with fuel and burns continuously here, producing the hot gas that drives the turbines.",
+   "facts": [],
+   "center": [
+    2.15,
+    1.4,
+    5.7
+   ],
+   "explode": [
+    -0.69,
+    -4.5,
+    7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-high-pressure-turbine",
+   "mesh": "left-high-pressure-turbine",
+   "name": "Left high-pressure turbine",
+   "group": "propulsion",
+   "parent": "left-engine",
+   "description": "Hot gas from the combustor spins this turbine, which drives the high-pressure compressor.",
+   "facts": [],
+   "center": [
+    1.79,
+    1.4,
+    -5.7
+   ],
+   "explode": [
+    -1.38,
+    -4.5,
+    -7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-high-pressure-turbine",
+   "mesh": "right-high-pressure-turbine",
+   "name": "Right high-pressure turbine",
+   "group": "propulsion",
+   "parent": "right-engine",
+   "description": "Hot gas from the combustor spins this turbine, which drives the high-pressure compressor.",
+   "facts": [],
+   "center": [
+    1.79,
+    1.4,
+    5.7
+   ],
+   "explode": [
+    -1.38,
+    -4.5,
+    7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-low-pressure-turbine",
+   "mesh": "left-low-pressure-turbine",
+   "name": "Left low-pressure turbine",
+   "group": "propulsion",
+   "parent": "left-engine",
+   "description": "Gas leaving the high-pressure turbine spins this larger turbine, which drives the fan and low-pressure compressor.",
+   "facts": [
+    "It is connected to the fan by the low-pressure shaft."
+   ],
+   "center": [
+    1.38,
+    1.4,
+    -5.7
+   ],
+   "explode": [
+    -2.3,
+    -4.5,
+    -7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-low-pressure-turbine",
+   "mesh": "right-low-pressure-turbine",
+   "name": "Right low-pressure turbine",
+   "group": "propulsion",
+   "parent": "right-engine",
+   "description": "Gas leaving the high-pressure turbine spins this larger turbine, which drives the fan and low-pressure compressor.",
+   "facts": [
+    "It is connected to the fan by the low-pressure shaft."
+   ],
+   "center": [
+    1.38,
+    1.4,
+    5.7
+   ],
+   "explode": [
+    -2.3,
+    -4.5,
+    7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-engine-shaft",
+   "mesh": "left-engine-shaft",
+   "name": "Left low-pressure shaft",
+   "group": "propulsion",
+   "parent": "left-engine",
+   "description": "The low-pressure shaft links the low-pressure turbine at the rear to the fan at the front. It runs through the centre of the engine.",
+   "facts": [
+    "A turbofan has concentric shafts that turn at different speeds."
+   ],
+   "center": [
+    2.4,
+    1.4,
+    -5.7
+   ],
+   "explode": [
+    0.0,
+    -4.5,
+    -7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-engine-shaft",
+   "mesh": "right-engine-shaft",
+   "name": "Right low-pressure shaft",
+   "group": "propulsion",
+   "parent": "right-engine",
+   "description": "The low-pressure shaft links the low-pressure turbine at the rear to the fan at the front. It runs through the centre of the engine.",
+   "facts": [
+    "A turbofan has concentric shafts that turn at different speeds."
+   ],
+   "center": [
+    2.4,
+    1.4,
+    5.7
+   ],
+   "explode": [
+    0.0,
+    -4.5,
+    7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-exhaust-nozzle",
+   "mesh": "left-exhaust-nozzle",
+   "name": "Left exhaust nozzle",
+   "group": "propulsion",
+   "parent": "left-engine",
+   "description": "The core nozzle directs the hot exhaust gas rearwards.",
+   "facts": [],
+   "center": [
+    0.925,
+    1.4,
+    -5.7
+   ],
+   "explode": [
+    -3.381,
+    -4.5,
+    -7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-exhaust-nozzle",
+   "mesh": "right-exhaust-nozzle",
+   "name": "Right exhaust nozzle",
+   "group": "propulsion",
+   "parent": "right-engine",
+   "description": "The core nozzle directs the hot exhaust gas rearwards.",
+   "facts": [],
+   "center": [
+    0.925,
+    1.4,
+    5.7
+   ],
+   "explode": [
+    -3.381,
+    -4.5,
+    7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-exhaust-plug",
+   "mesh": "left-exhaust-plug",
+   "name": "Left exhaust plug",
+   "group": "propulsion",
+   "parent": "left-engine",
+   "description": "The cone in the middle of the exhaust shapes the flow of hot gas leaving the core.",
+   "facts": [],
+   "center": [
+    0.6,
+    1.4,
+    -5.7
+   ],
+   "explode": [
+    -4.14,
+    -4.5,
+    -7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-exhaust-plug",
+   "mesh": "right-exhaust-plug",
+   "name": "Right exhaust plug",
+   "group": "propulsion",
+   "parent": "right-engine",
+   "description": "The cone in the middle of the exhaust shapes the flow of hot gas leaving the core.",
+   "facts": [],
+   "center": [
+    0.6,
+    1.4,
+    5.7
+   ],
+   "explode": [
+    -4.14,
+    -4.5,
+    7.5
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-pylon",
+   "mesh": "left-pylon",
+   "name": "Left pylon",
+   "group": "propulsion",
+   "parent": "left-engine",
+   "description": "The pylon is the strut that attaches the engine to the wing. It carries thrust into the airframe along with fuel lines and electrical, hydraulic and air ducts.",
+   "facts": [],
+   "center": [
+    1.7,
+    2.15,
+    -5.7
+   ],
+   "explode": [
+    0,
+    -3.4,
+    -6.5
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-pylon",
+   "mesh": "right-pylon",
+   "name": "Right pylon",
+   "group": "propulsion",
+   "parent": "right-engine",
+   "description": "The pylon is the strut that attaches the engine to the wing. It carries thrust into the airframe along with fuel lines and electrical, hydraulic and air ducts.",
+   "facts": [],
+   "center": [
+    1.7,
+    2.15,
+    5.7
+   ],
+   "explode": [
+    0,
+    -3.4,
+    6.5
+   ],
+   "layer": 2
+  },
+  {
+   "id": "apu",
+   "mesh": "apu",
+   "name": "Auxiliary power unit",
+   "group": "propulsion",
+   "parent": null,
+   "description": "The auxiliary power unit is a small gas turbine in the tail. It supplies electrical power and compressed air on the ground and can act as a backup in flight.",
+   "facts": [
+    "It is commonly used to start the main engines."
+   ],
+   "center": [
+    -16.137,
+    4.0001,
+    0.0
+   ],
+   "explode": [
+    -4.0,
+    2.8,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "main-landing-gear",
+   "mesh": "",
+   "name": "Main landing gear",
+   "group": "landing-gear",
+   "parent": null,
+   "description": "The main gear carries most of the aircraft weight on the ground.",
+   "facts": [],
+   "center": [
+    -1.7,
+    1.06,
+    0.0
+   ],
+   "explode": [
+    0,
+    -7.5,
+    0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "nose-landing-gear",
+   "mesh": "",
+   "name": "Nose landing gear",
+   "group": "landing-gear",
+   "parent": null,
+   "description": "The nose gear carries a smaller share of the weight and steers the aircraft on the ground.",
+   "facts": [],
+   "center": [
+    12.4,
+    0.95,
+    0.0
+   ],
+   "explode": [
+    0,
+    -7.5,
+    0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-main-gear-strut",
+   "mesh": "left-main-gear-strut",
+   "name": "Left main gear strut",
+   "group": "landing-gear",
+   "parent": "main-landing-gear",
+   "description": "An oleo-pneumatic shock strut that absorbs the energy of landing, using oil and compressed gas.",
+   "facts": [
+    "Main gear carries most of the aircraft weight."
+   ],
+   "center": [
+    -1.5081,
+    1.325,
+    -2.9
+   ],
+   "explode": [
+    0,
+    -7.5,
+    0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-main-gear-strut",
+   "mesh": "right-main-gear-strut",
+   "name": "Right main gear strut",
+   "group": "landing-gear",
+   "parent": "main-landing-gear",
+   "description": "An oleo-pneumatic shock strut that absorbs the energy of landing, using oil and compressed gas.",
+   "facts": [
+    "Main gear carries most of the aircraft weight."
+   ],
+   "center": [
+    -1.5081,
+    1.325,
+    2.9
+   ],
+   "explode": [
+    0,
+    -7.5,
+    0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-main-wheel-inboard",
+   "mesh": "left-main-wheel-inboard",
+   "name": "Left main wheel, inboard",
+   "group": "landing-gear",
+   "parent": "main-landing-gear",
+   "description": "Main wheel with a tyre and brake. The brakes are on the main wheels.",
+   "facts": [],
+   "center": [
+    -1.4,
+    0.58,
+    -2.62
+   ],
+   "explode": [
+    0,
+    -9.0,
+    1.6
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-main-wheel-inboard",
+   "mesh": "right-main-wheel-inboard",
+   "name": "Right main wheel, inboard",
+   "group": "landing-gear",
+   "parent": "main-landing-gear",
+   "description": "Main wheel with a tyre and brake. The brakes are on the main wheels.",
+   "facts": [],
+   "center": [
+    -1.4,
+    0.58,
+    2.62
+   ],
+   "explode": [
+    0,
+    -9.0,
+    -1.6
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-main-wheel-outboard",
+   "mesh": "left-main-wheel-outboard",
+   "name": "Left main wheel, outboard",
+   "group": "landing-gear",
+   "parent": "main-landing-gear",
+   "description": "Main wheel with a tyre and brake. The brakes are on the main wheels.",
+   "facts": [],
+   "center": [
+    -1.4,
+    0.58,
+    -3.18
+   ],
+   "explode": [
+    0,
+    -9.0,
+    -1.6
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-main-wheel-outboard",
+   "mesh": "right-main-wheel-outboard",
+   "name": "Right main wheel, outboard",
+   "group": "landing-gear",
+   "parent": "main-landing-gear",
+   "description": "Main wheel with a tyre and brake. The brakes are on the main wheels.",
+   "facts": [],
+   "center": [
+    -1.4,
+    0.58,
+    3.18
+   ],
+   "explode": [
+    0,
+    -9.0,
+    1.6
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-main-gear-door",
+   "mesh": "left-main-gear-door",
+   "name": "Left main gear door",
+   "group": "landing-gear",
+   "parent": "main-landing-gear",
+   "description": "A door that closes over the wheel bay once the gear is retracted, keeping the airflow smooth.",
+   "facts": [],
+   "center": [
+    -1.7,
+    1.2641,
+    -0.9014
+   ],
+   "explode": [
+    0,
+    -4.8,
+    -2.4
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-main-gear-door",
+   "mesh": "right-main-gear-door",
+   "name": "Right main gear door",
+   "group": "landing-gear",
+   "parent": "main-landing-gear",
+   "description": "A door that closes over the wheel bay once the gear is retracted, keeping the airflow smooth.",
+   "facts": [],
+   "center": [
+    -1.7,
+    1.2641,
+    0.9014
+   ],
+   "explode": [
+    0,
+    -4.8,
+    2.4
+   ],
+   "layer": 2
+  },
+  {
+   "id": "nose-gear-strut",
+   "mesh": "nose-gear-strut",
+   "name": "Nose gear strut",
+   "group": "landing-gear",
+   "parent": "nose-landing-gear",
+   "description": "Shock strut and wheel axle of the nose gear. It is turned by the pilots to steer the aircraft while taxiing.",
+   "facts": [],
+   "center": [
+    12.3,
+    1.131,
+    0.0
+   ],
+   "explode": [
+    0,
+    -7.5,
+    0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-nose-wheel",
+   "mesh": "left-nose-wheel",
+   "name": "Left nose wheel",
+   "group": "landing-gear",
+   "parent": "nose-landing-gear",
+   "description": "Nose wheel with a tyre. It is used for steering on the ground.",
+   "facts": [],
+   "center": [
+    12.4,
+    0.4,
+    -0.2
+   ],
+   "explode": [
+    0,
+    -8.8,
+    -1.6
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-nose-wheel",
+   "mesh": "right-nose-wheel",
+   "name": "Right nose wheel",
+   "group": "landing-gear",
+   "parent": "nose-landing-gear",
+   "description": "Nose wheel with a tyre. It is used for steering on the ground.",
+   "facts": [],
+   "center": [
+    12.4,
+    0.4,
+    0.2
+   ],
+   "explode": [
+    0,
+    -8.8,
+    1.6
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-nose-gear-door",
+   "mesh": "left-nose-gear-door",
+   "name": "Left nose gear door",
+   "group": "landing-gear",
+   "parent": "nose-landing-gear",
+   "description": "A door that closes over the nose wheel bay after the gear retracts.",
+   "facts": [],
+   "center": [
+    12.4,
+    1.3934,
+    -0.4362
+   ],
+   "explode": [
+    0,
+    -4.6,
+    -2.6
+   ],
+   "layer": 2
+  },
+  {
+   "id": "right-nose-gear-door",
+   "mesh": "right-nose-gear-door",
+   "name": "Right nose gear door",
+   "group": "landing-gear",
+   "parent": "nose-landing-gear",
+   "description": "A door that closes over the nose wheel bay after the gear retracts.",
+   "facts": [],
+   "center": [
+    12.4,
+    1.3934,
+    0.4362
+   ],
+   "explode": [
+    0,
+    -4.6,
+    2.6
+   ],
+   "layer": 2
+  },
+  {
+   "id": "left-passenger-seats-forward",
+   "mesh": "left-passenger-seats-forward",
+   "name": "Left passenger seats, forward section",
+   "group": "cabin",
+   "parent": null,
+   "description": "Rows of passenger seats in the forward cabin, locked into the floor seat tracks.",
+   "facts": [
+    "Aircraft seats must meet strict strength certification standards."
+   ],
+   "center": [
+    5.759,
+    3.455,
+    -1.01
+   ],
+   "explode": [
+    0,
+    4.8,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-passenger-seats-forward",
+   "mesh": "right-passenger-seats-forward",
+   "name": "Right passenger seats, forward section",
+   "group": "cabin",
+   "parent": null,
+   "description": "Rows of passenger seats in the forward cabin, locked into the floor seat tracks.",
+   "facts": [
+    "Aircraft seats must meet strict strength certification standards."
+   ],
+   "center": [
+    5.759,
+    3.455,
+    1.01
+   ],
+   "explode": [
+    0,
+    4.8,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-passenger-seats-aft",
+   "mesh": "left-passenger-seats-aft",
+   "name": "Left passenger seats, aft section",
+   "group": "cabin",
+   "parent": null,
+   "description": "Rows of passenger seats in the rear cabin, locked into the floor seat tracks.",
+   "facts": [
+    "Aircraft seats must meet strict strength certification standards."
+   ],
+   "center": [
+    -3.766,
+    3.455,
+    -1.01
+   ],
+   "explode": [
+    0,
+    4.8,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-passenger-seats-aft",
+   "mesh": "right-passenger-seats-aft",
+   "name": "Right passenger seats, aft section",
+   "group": "cabin",
+   "parent": null,
+   "description": "Rows of passenger seats in the rear cabin, locked into the floor seat tracks.",
+   "facts": [
+    "Aircraft seats must meet strict strength certification standards."
+   ],
+   "center": [
+    -3.766,
+    3.455,
+    1.01
+   ],
+   "explode": [
+    0,
+    4.8,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-overhead-bins",
+   "mesh": "left-overhead-bins",
+   "name": "Left overhead bins",
+   "group": "cabin",
+   "parent": null,
+   "description": "Storage compartments above the seats for carry-on baggage.",
+   "facts": [],
+   "center": [
+    0.6,
+    4.665,
+    -1.1154
+   ],
+   "explode": [
+    0,
+    6.2,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-overhead-bins",
+   "mesh": "right-overhead-bins",
+   "name": "Right overhead bins",
+   "group": "cabin",
+   "parent": null,
+   "description": "Storage compartments above the seats for carry-on baggage.",
+   "facts": [],
+   "center": [
+    0.6,
+    4.665,
+    1.1154
+   ],
+   "explode": [
+    0,
+    6.2,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "forward-galley",
+   "mesh": "forward-galley",
+   "name": "Forward galley",
+   "group": "cabin",
+   "parent": null,
+   "description": "The galley is the kitchen area where meals and drinks are stored and prepared for service.",
+   "facts": [],
+   "center": [
+    11.5,
+    3.755,
+    1.04
+   ],
+   "explode": [
+    0,
+    4.8,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "aft-galley",
+   "mesh": "aft-galley",
+   "name": "Aft galley",
+   "group": "cabin",
+   "parent": null,
+   "description": "The galley is the kitchen area where meals and drinks are stored and prepared for service.",
+   "facts": [],
+   "center": [
+    -10.45,
+    3.73,
+    0.0
+   ],
+   "explode": [
+    0,
+    4.8,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "forward-lavatory",
+   "mesh": "forward-lavatory",
+   "name": "Forward lavatory",
+   "group": "cabin",
+   "parent": null,
+   "description": "A lavatory in the forward cabin.",
+   "facts": [
+    "Water comes from an onboard tank and waste is held in a tank until landing."
+   ],
+   "center": [
+    11.5,
+    3.755,
+    -1.025
+   ],
+   "explode": [
+    0,
+    4.8,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-aft-lavatory",
+   "mesh": "left-aft-lavatory",
+   "name": "Left aft lavatory",
+   "group": "cabin",
+   "parent": null,
+   "description": "A lavatory in the rear cabin.",
+   "facts": [
+    "Water comes from an onboard tank and waste is held in a tank until landing."
+   ],
+   "center": [
+    -10.45,
+    3.73,
+    -1.025
+   ],
+   "explode": [
+    0,
+    4.8,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-aft-lavatory",
+   "mesh": "right-aft-lavatory",
+   "name": "Right aft lavatory",
+   "group": "cabin",
+   "parent": null,
+   "description": "A lavatory in the rear cabin.",
+   "facts": [
+    "Water comes from an onboard tank and waste is held in a tank until landing."
+   ],
+   "center": [
+    -10.45,
+    3.73,
+    1.025
+   ],
+   "explode": [
+    0,
+    4.8,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-forward-passenger-door",
+   "mesh": "left-forward-passenger-door",
+   "name": "Left forward passenger door",
+   "group": "cabin",
+   "parent": null,
+   "description": "A passenger door at the front of the cabin, used for boarding and as an emergency exit.",
+   "facts": [
+    "Passenger doors typically hold an emergency escape slide.",
+    "Plug-type doors cannot be opened while the cabin is pressurised."
+   ],
+   "center": [
+    12.1,
+    3.5263,
+    -1.8605
+   ],
+   "explode": [
+    0,
+    3.0,
+    -5.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-forward-passenger-door",
+   "mesh": "right-forward-passenger-door",
+   "name": "Right forward passenger door",
+   "group": "cabin",
+   "parent": null,
+   "description": "A passenger door at the front of the cabin, used for boarding and as an emergency exit.",
+   "facts": [
+    "Passenger doors typically hold an emergency escape slide.",
+    "Plug-type doors cannot be opened while the cabin is pressurised."
+   ],
+   "center": [
+    12.1,
+    3.5263,
+    1.8605
+   ],
+   "explode": [
+    0,
+    3.0,
+    5.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-aft-passenger-door",
+   "mesh": "left-aft-passenger-door",
+   "name": "Left aft passenger door",
+   "group": "cabin",
+   "parent": null,
+   "description": "A passenger door at the rear of the cabin, used for boarding and as an emergency exit.",
+   "facts": [
+    "Passenger doors typically hold an emergency escape slide."
+   ],
+   "center": [
+    -8.5,
+    3.5472,
+    -1.8407
+   ],
+   "explode": [
+    0,
+    3.0,
+    -5.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-aft-passenger-door",
+   "mesh": "right-aft-passenger-door",
+   "name": "Right aft passenger door",
+   "group": "cabin",
+   "parent": null,
+   "description": "A passenger door at the rear of the cabin, used for boarding and as an emergency exit.",
+   "facts": [
+    "Passenger doors typically hold an emergency escape slide."
+   ],
+   "center": [
+    -8.5,
+    3.5472,
+    1.8407
+   ],
+   "explode": [
+    0,
+    3.0,
+    5.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-overwing-exit",
+   "mesh": "left-overwing-exit",
+   "name": "Left overwing emergency exit",
+   "group": "cabin",
+   "parent": null,
+   "description": "An emergency exit over the wing that passengers can use if the aircraft must be evacuated.",
+   "facts": [],
+   "center": [
+    -0.2,
+    4.1675,
+    -1.8399
+   ],
+   "explode": [
+    0,
+    5.0,
+    -5.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-overwing-exit",
+   "mesh": "right-overwing-exit",
+   "name": "Right overwing emergency exit",
+   "group": "cabin",
+   "parent": null,
+   "description": "An emergency exit over the wing that passengers can use if the aircraft must be evacuated.",
+   "facts": [],
+   "center": [
+    -0.2,
+    4.1675,
+    1.8399
+   ],
+   "explode": [
+    0,
+    5.0,
+    5.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-cockpit-windshield",
+   "mesh": "left-cockpit-windshield",
+   "name": "Left windshield panel",
+   "group": "cockpit",
+   "parent": null,
+   "description": "Windshield panels give the pilots their forward view. They are built from several layers of glass.",
+   "facts": [
+    "Cockpit windows are heated to prevent fogging and icing."
+   ],
+   "center": [
+    15.8,
+    4.9372,
+    -0.5702
+   ],
+   "explode": [
+    5.5,
+    11.0,
+    -3.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-cockpit-windshield",
+   "mesh": "right-cockpit-windshield",
+   "name": "Right windshield panel",
+   "group": "cockpit",
+   "parent": null,
+   "description": "Windshield panels give the pilots their forward view. They are built from several layers of glass.",
+   "facts": [
+    "Cockpit windows are heated to prevent fogging and icing."
+   ],
+   "center": [
+    15.8,
+    4.9372,
+    0.5702
+   ],
+   "explode": [
+    5.5,
+    11.0,
+    3.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-cockpit-side-window",
+   "mesh": "left-cockpit-side-window",
+   "name": "Left side window",
+   "group": "cockpit",
+   "parent": null,
+   "description": "A side window beside the pilot, giving a view out to the side.",
+   "facts": [],
+   "center": [
+    14.65,
+    4.7103,
+    -1.4688
+   ],
+   "explode": [
+    5.5,
+    4.0,
+    -4.6
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-cockpit-side-window",
+   "mesh": "right-cockpit-side-window",
+   "name": "Right side window",
+   "group": "cockpit",
+   "parent": null,
+   "description": "A side window beside the pilot, giving a view out to the side.",
+   "facts": [],
+   "center": [
+    14.65,
+    4.7103,
+    1.4688
+   ],
+   "explode": [
+    5.5,
+    4.0,
+    4.6
+   ],
+   "layer": 1
+  },
+  {
+   "id": "instrument-panel",
+   "mesh": "instrument-panel",
+   "name": "Instrument panel",
+   "group": "cockpit",
+   "parent": null,
+   "description": "The main panel in front of the pilots, with the flight and engine displays. It includes the glareshield above it.",
+   "facts": [
+    "Most modern airliners use screen-based displays."
+   ],
+   "center": [
+    16.1,
+    3.665,
+    0.0
+   ],
+   "explode": [
+    7.0,
+    4.8,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "overhead-panel",
+   "mesh": "overhead-panel",
+   "name": "Overhead panel",
+   "group": "cockpit",
+   "parent": null,
+   "description": "The panel above the pilots with the switches for systems such as electrics, fuel, hydraulics and air.",
+   "facts": [],
+   "center": [
+    15.25,
+    4.77,
+    0.0
+   ],
+   "explode": [
+    5.5,
+    7.0,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "centre-pedestal",
+   "mesh": "centre-pedestal",
+   "name": "Centre pedestal",
+   "group": "cockpit",
+   "parent": null,
+   "description": "The console between the pilots. It carries the thrust levers and other controls.",
+   "facts": [],
+   "center": [
+    15.45,
+    3.14,
+    0.0
+   ],
+   "explode": [
+    5.5,
+    4.8,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "captain-seat",
+   "mesh": "captain-seat",
+   "name": "Captain seat",
+   "group": "cockpit",
+   "parent": null,
+   "description": "The captain sits on the left side of the flight deck.",
+   "facts": [
+    "Pilot seats can be adjusted in several directions."
+   ],
+   "center": [
+    15.05,
+    3.511,
+    -0.62
+   ],
+   "explode": [
+    5.5,
+    4.8,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "first-officer-seat",
+   "mesh": "first-officer-seat",
+   "name": "First officer seat",
+   "group": "cockpit",
+   "parent": null,
+   "description": "The first officer sits on the right side of the flight deck.",
+   "facts": [
+    "Pilot seats can be adjusted in several directions."
+   ],
+   "center": [
+    15.05,
+    3.511,
+    0.62
+   ],
+   "explode": [
+    5.5,
+    4.8,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-control-yoke",
+   "mesh": "left-control-yoke",
+   "name": "Left control yoke",
+   "group": "cockpit",
+   "parent": null,
+   "description": "The control yoke is the pilot's main flight control. Pushing and pulling it controls pitch, and turning it controls roll.",
+   "facts": [],
+   "center": [
+    15.7532,
+    3.3526,
+    -0.62
+   ],
+   "explode": [
+    5.5,
+    4.8,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-control-yoke",
+   "mesh": "right-control-yoke",
+   "name": "Right control yoke",
+   "group": "cockpit",
+   "parent": null,
+   "description": "The control yoke is the pilot's main flight control. Pushing and pulling it controls pitch, and turning it controls roll.",
+   "facts": [],
+   "center": [
+    15.7532,
+    3.3526,
+    0.62
+   ],
+   "explode": [
+    5.5,
+    4.8,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "avionics-bay",
+   "mesh": "avionics-bay",
+   "name": "Avionics bay",
+   "group": "systems",
+   "parent": null,
+   "description": "The electronics bay below the flight deck. It houses flight computers and communication and navigation equipment.",
+   "facts": [],
+   "center": [
+    14.45,
+    2.175,
+    0.0
+   ],
+   "explode": [
+    5.5,
+    -5.2,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "forward-cargo-hold",
+   "mesh": "forward-cargo-hold",
+   "name": "Forward cargo hold",
+   "group": "systems",
+   "parent": null,
+   "description": "A compartment below the cabin floor for baggage and freight.",
+   "facts": [],
+   "center": [
+    7.9,
+    2.23,
+    0.0
+   ],
+   "explode": [
+    2.8,
+    -5.2,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "aft-cargo-hold",
+   "mesh": "aft-cargo-hold",
+   "name": "Aft cargo hold",
+   "group": "systems",
+   "parent": null,
+   "description": "A compartment below the cabin floor for baggage and freight.",
+   "facts": [],
+   "center": [
+    -6.0,
+    2.23,
+    0.0
+   ],
+   "explode": [
+    -3.3,
+    -5.2,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "forward-cargo-door",
+   "mesh": "forward-cargo-door",
+   "name": "Forward cargo door",
+   "group": "systems",
+   "parent": null,
+   "description": "A hatch in the side of the fuselage for loading baggage and freight into the forward hold.",
+   "facts": [],
+   "center": [
+    8.0,
+    1.817,
+    1.3069
+   ],
+   "explode": [
+    2.8,
+    -4.5,
+    4.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "aft-cargo-door",
+   "mesh": "aft-cargo-door",
+   "name": "Aft cargo door",
+   "group": "systems",
+   "parent": null,
+   "description": "A hatch in the side of the fuselage for loading baggage and freight into the aft hold.",
+   "facts": [],
+   "center": [
+    -6.2,
+    1.817,
+    1.3069
+   ],
+   "explode": [
+    -3.3,
+    -4.5,
+    4.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-fuselage-hydraulic-lines",
+   "mesh": "left-fuselage-hydraulic-lines",
+   "name": "Left fuselage hydraulic lines",
+   "group": "systems",
+   "parent": null,
+   "description": "Pressurised fluid lines that carry hydraulic power to flight controls, landing gear and brakes.",
+   "facts": [
+    "Airliners usually have several independent hydraulic systems for redundancy."
+   ],
+   "center": [
+    1.8,
+    2.45,
+    -1.57
+   ],
+   "explode": [
+    0,
+    -0.5,
+    -3.8
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-fuselage-hydraulic-lines",
+   "mesh": "right-fuselage-hydraulic-lines",
+   "name": "Right fuselage hydraulic lines",
+   "group": "systems",
+   "parent": null,
+   "description": "Pressurised fluid lines that carry hydraulic power to flight controls, landing gear and brakes.",
+   "facts": [
+    "Airliners usually have several independent hydraulic systems for redundancy."
+   ],
+   "center": [
+    1.8,
+    2.45,
+    1.57
+   ],
+   "explode": [
+    0,
+    -0.5,
+    3.8
+   ],
+   "layer": 1
+  },
+  {
+   "id": "left-fuselage-wiring-loom",
+   "mesh": "left-fuselage-wiring-loom",
+   "name": "Left fuselage wiring loom",
+   "group": "systems",
+   "parent": null,
+   "description": "Bundles of cables that carry electrical power and data along the fuselage.",
+   "facts": [],
+   "center": [
+    2.2998,
+    5.0475,
+    -1.0
+   ],
+   "explode": [
+    0,
+    2.0,
+    -3.2
+   ],
+   "layer": 1
+  },
+  {
+   "id": "right-fuselage-wiring-loom",
+   "mesh": "right-fuselage-wiring-loom",
+   "name": "Right fuselage wiring loom",
+   "group": "systems",
+   "parent": null,
+   "description": "Bundles of cables that carry electrical power and data along the fuselage.",
+   "facts": [],
+   "center": [
+    2.2998,
+    5.0475,
+    1.0
+   ],
+   "explode": [
+    0,
+    2.0,
+    3.2
+   ],
+   "layer": 1
+  }
+ ]
+}

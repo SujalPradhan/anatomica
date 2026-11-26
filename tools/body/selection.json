@@ -1,0 +1,15220 @@
+[
+{
+"fma": "FMA7088",
+"name": "Heart",
+"group": "cardiovascular",
+"mesh": "FJ2428",
+"members": [
+"FJ2428",
+"FJ2438",
+"FJ2439"
+],
+"vol": 228.6535,
+"nf": 62770,
+"b": [
+-36.3037,
+-176.605,
+1174.1899,
+79.1396,
+-70.1704,
+1279.5
+]
+},
+{
+"fma": "FMA7197",
+"name": "Liver",
+"group": "digestive",
+"mesh": "FJ2824",
+"members": [
+"FJ2824",
+"FJ2823",
+"FJ1858",
+"FJ2409",
+"FJ2820",
+"FJ2822",
+"FJ2821",
+"FJ2818",
+"FJ2819",
+"FJ2816",
+"FJ3094"
+],
+"vol": 1950.3639,
+"nf": 137766,
+"b": [
+-115.1595,
+-202.413,
+1027.9264,
+94.3668,
+-43.3287,
+1183.14
+]
+},
+{
+"fma": "FMA7163",
+"name": "Skin",
+"group": "integumentary",
+"mesh": "FJ2810",
+"members": [
+"FJ2810"
+],
+"vol": 3443.3081,
+"nf": 203382,
+"b": [
+-334.119,
+-246.783,
+-78.1112,
+332.825,
+45.2476,
+1641.36
+]
+},
+{
+"fma": "FMA7148",
+"name": "Stomach",
+"group": "digestive",
+"mesh": "FJ2564",
+"members": [
+"FJ2564"
+],
+"vol": 562.7905,
+"nf": 1810,
+"b": [
+-28.9516,
+-194.37,
+1039.88,
+105.524,
+-81.4799,
+1156.89
+]
+},
+{
+"fma": "FMA38930",
+"name": "Right vastus lateralis",
+"group": "muscular",
+"mesh": "FJ1442",
+"members": [
+"FJ1442"
+],
+"vol": 502.8514,
+"nf": 6688,
+"b": [
+-159.7767,
+-137.0514,
+317.932,
+-84.0565,
+-57.3671,
+788.1671
+]
+},
+{
+"fma": "FMA38931",
+"name": "Left vastus lateralis",
+"group": "muscular",
+"mesh": "FJ1442M",
+"members": [
+"FJ1442M"
+],
+"vol": 500.3182,
+"nf": 6688,
+"b": [
+84.0565,
+-137.051,
+317.932,
+159.633,
+-57.5032,
+788.167
+]
+},
+{
+"fma": "FMA24475",
+"name": "Left femur",
+"group": "skeletal",
+"mesh": "FJ3259",
+"members": [
+"FJ3259"
+],
+"vol": 496.9339,
+"nf": 3204,
+"b": [
+31.9662,
+-112.276,
+368.056,
+150.237,
+-49.4822,
+834.239
+]
+},
+{
+"fma": "FMA24474",
+"name": "Right femur",
+"group": "skeletal",
+"mesh": "FJ3365",
+"members": [
+"FJ3365"
+],
+"vol": 496.7512,
+"nf": 3102,
+"b": [
+-150.134,
+-112.192,
+368.15,
+-31.8943,
+-49.5302,
+834.252
+]
+},
+{
+"fma": "FMA22459",
+"name": "Right adductor magnus",
+"group": "muscular",
+"mesh": "FJ1403",
+"members": [
+"FJ1403"
+],
+"vol": 484.5297,
+"nf": 5972,
+"b": [
+-112.2364,
+-113.1994,
+379.9645,
+-13.3939,
+-54.2239,
+777.3289
+]
+},
+{
+"fma": "FMA22460",
+"name": "Left adductor magnus",
+"group": "muscular",
+"mesh": "FJ1403M",
+"members": [
+"FJ1403M"
+],
+"vol": 481.2644,
+"nf": 5972,
+"b": [
+13.6994,
+-113.02,
+379.965,
+112.213,
+-54.441,
+777.329
+]
+},
+{
+"fma": "FMA45888",
+"name": "Long head of right biceps femoris",
+"group": "muscular",
+"mesh": "FJ1395",
+"members": [
+"FJ1395"
+],
+"vol": 475.5401,
+"nf": 5110,
+"b": [
+-126.7175,
+-72.1878,
+327.9048,
+-48.6306,
+-18.2259,
+764.7527
+]
+},
+{
+"fma": "FMA45889",
+"name": "Long head of left biceps femoris",
+"group": "muscular",
+"mesh": "FJ1395M",
+"members": [
+"FJ1395M"
+],
+"vol": 473.7541,
+"nf": 5110,
+"b": [
+48.6927,
+-72.1878,
+327.905,
+126.642,
+-18.3095,
+764.753
+]
+},
+{
+"fma": "FMA14547",
+"name": "Descending colon",
+"group": "digestive",
+"mesh": "FJ2567",
+"members": [
+"FJ2567"
+],
+"vol": 456.1152,
+"nf": 5588,
+"b": [
+-17.9165,
+-141.825,
+822.321,
+117.482,
+-50.2812,
+1061.3101
+]
+},
+{
+"fma": "FMA79979",
+"name": "Sternocostal part of right pectoralis major",
+"group": "muscular",
+"mesh": "FJ1464",
+"members": [
+"FJ1464"
+],
+"vol": 397.108,
+"nf": 7114,
+"b": [
+-187.8484,
+-219.582,
+1140.6141,
+-4.8156,
+-81.0,
+1313.9423
+]
+},
+{
+"fma": "FMA54241",
+"name": "Hair of head",
+"group": "integumentary",
+"mesh": "FJ2813",
+"members": [
+"FJ2813"
+],
+"vol": 394.9611,
+"nf": 18006,
+"b": [
+-83.1882,
+-171.372,
+1446.1801,
+81.3955,
+30.3713,
+1651.63
+]
+},
+{
+"fma": "FMA79980",
+"name": "Sternocostal part of left pectoralis major",
+"group": "muscular",
+"mesh": "FJ1464M",
+"members": [
+"FJ1464M"
+],
+"vol": 394.9253,
+"nf": 7114,
+"b": [
+4.8156,
+-219.353,
+1140.61,
+187.848,
+-81.0,
+1313.8001
+]
+},
+{
+"fma": "FMA22328",
+"name": "Right gluteus maximus",
+"group": "muscular",
+"mesh": "FJ1418",
+"members": [
+"FJ1418"
+],
+"vol": 363.8788,
+"nf": 2376,
+"b": [
+-145.4008,
+-78.0115,
+667.7446,
+1.7242,
+20.1995,
+932.5571
+]
+},
+{
+"fma": "FMA22329",
+"name": "Left gluteus maximus",
+"group": "muscular",
+"mesh": "FJ1418M",
+"members": [
+"FJ1418M"
+],
+"vol": 355.1531,
+"nf": 2376,
+"b": [
+-1.5209,
+-78.0115,
+667.745,
+145.401,
+19.8663,
+932.557
+]
+},
+{
+"fma": "FMA38928",
+"name": "Right rectus femoris",
+"group": "muscular",
+"mesh": "FJ1433",
+"members": [
+"FJ1433"
+],
+"vol": 347.6284,
+"nf": 5688,
+"b": [
+-154.4494,
+-152.6659,
+314.6398,
+-62.8828,
+-83.8998,
+871.104
+]
+},
+{
+"fma": "FMA38929",
+"name": "Left rectus femoris",
+"group": "muscular",
+"mesh": "FJ1433M",
+"members": [
+"FJ1433M"
+],
+"vol": 345.603,
+"nf": 5688,
+"b": [
+62.9145,
+-152.466,
+314.708,
+154.449,
+-83.8998,
+871.104
+]
+},
+{
+"fma": "FMA22448",
+"name": "Right semimembranosus",
+"group": "muscular",
+"mesh": "FJ1435",
+"members": [
+"FJ1435"
+],
+"vol": 321.3382,
+"nf": 4612,
+"b": [
+-71.1368,
+-103.5967,
+315.866,
+-13.024,
+-37.1625,
+754.4864
+]
+},
+{
+"fma": "FMA13295",
+"name": "Diaphragm",
+"group": "muscular",
+"mesh": "FJ3131",
+"members": [
+"FJ3131"
+],
+"vol": 320.5483,
+"nf": 68522,
+"b": [
+-122.329,
+-205.323,
+985.852,
+120.863,
+-25.9158,
+1192.58
+]
+},
+{
+"fma": "FMA22558",
+"name": "Right soleus",
+"group": "muscular",
+"mesh": "FJ1437",
+"members": [
+"FJ1437"
+],
+"vol": 320.4711,
+"nf": 4418,
+"b": [
+-115.7854,
+-91.2801,
+32.4308,
+-35.543,
+-32.0264,
+358.6165
+]
+},
+{
+"fma": "FMA22449",
+"name": "Left semimembranosus",
+"group": "muscular",
+"mesh": "FJ1435M",
+"members": [
+"FJ1435M"
+],
+"vol": 320.128,
+"nf": 4612,
+"b": [
+13.1749,
+-103.495,
+315.926,
+70.9991,
+-37.3296,
+754.438
+]
+},
+{
+"fma": "FMA22559",
+"name": "Left soleus",
+"group": "muscular",
+"mesh": "FJ1437M",
+"members": [
+"FJ1437M"
+],
+"vol": 317.828,
+"nf": 4418,
+"b": [
+35.6001,
+-91.1189,
+32.464,
+115.785,
+-32.1986,
+358.617
+]
+},
+{
+"fma": "FMA16586",
+"name": "Right hip bone",
+"group": "skeletal",
+"mesh": "FJ3152",
+"members": [
+"FJ3152"
+],
+"vol": 315.0245,
+"nf": 2374,
+"b": [
+-144.872,
+-139.019,
+752.153,
+-2.7903,
+-1.1188,
+957.869
+]
+},
+{
+"fma": "FMA16587",
+"name": "Left hip bone",
+"group": "skeletal",
+"mesh": "FJ3288",
+"members": [
+"FJ3288"
+],
+"vol": 309.8803,
+"nf": 2332,
+"b": [
+2.7503,
+-139.095,
+751.951,
+144.754,
+-1.3149,
+958.09
+]
+},
+{
+"fma": "FMA45957",
+"name": "Medial head of right gastrocnemius",
+"group": "muscular",
+"mesh": "FJ1397",
+"members": [
+"FJ1397"
+],
+"vol": 308.777,
+"nf": 3842,
+"b": [
+-74.2964,
+-92.6934,
+122.8331,
+-21.508,
+-13.5901,
+432.1017
+]
+},
+{
+"fma": "FMA45958",
+"name": "Medial head of left gastrocnemius",
+"group": "muscular",
+"mesh": "FJ1397M",
+"members": [
+"FJ1397M"
+],
+"vol": 306.7891,
+"nf": 3842,
+"b": [
+21.7597,
+-92.6934,
+122.833,
+74.2358,
+-13.6614,
+432.102
+]
+},
+{
+"fma": "FMA24477",
+"name": "Right tibia",
+"group": "skeletal",
+"mesh": "FJ3387",
+"members": [
+"FJ3387"
+],
+"vol": 296.3228,
+"nf": 1664,
+"b": [
+-109.353,
+-114.835,
+-6.0372,
+-35.216,
+-52.0729,
+373.92
+]
+},
+{
+"fma": "FMA24478",
+"name": "Left tibia",
+"group": "skeletal",
+"mesh": "FJ3282",
+"members": [
+"FJ3282"
+],
+"vol": 295.0452,
+"nf": 1692,
+"b": [
+35.0342,
+-114.515,
+-6.0953,
+109.455,
+-51.9821,
+373.862
+]
+},
+{
+"fma": "FMA38932",
+"name": "Right vastus medialis",
+"group": "muscular",
+"mesh": "FJ1443",
+"members": [
+"FJ1443"
+],
+"vol": 279.0808,
+"nf": 4552,
+"b": [
+-105.6012,
+-146.9768,
+340.5477,
+-34.827,
+-89.132,
+738.1791
+]
+},
+{
+"fma": "FMA38933",
+"name": "Left vastus medialis",
+"group": "muscular",
+"mesh": "FJ1443M",
+"members": [
+"FJ1443M"
+],
+"vol": 277.2668,
+"nf": 4552,
+"b": [
+34.9393,
+-146.901,
+340.548,
+105.601,
+-89.132,
+738.179
+]
+},
+{
+"fma": "FMA13337",
+"name": "Left external oblique",
+"group": "muscular",
+"mesh": "FJ1452M",
+"members": [
+"FJ1452M"
+],
+"vol": 263.6293,
+"nf": 111826,
+"b": [
+3.4486,
+-218.766,
+793.625,
+140.823,
+-37.0208,
+1211.58
+]
+},
+{
+"fma": "FMA13336",
+"name": "Right external oblique",
+"group": "muscular",
+"mesh": "FJ1452",
+"members": [
+"FJ1452"
+],
+"vol": 263.5714,
+"nf": 111826,
+"b": [
+-140.8516,
+-218.8,
+793.5842,
+-3.4234,
+-36.9672,
+1211.5841
+]
+},
+{
+"fma": "FMA38934",
+"name": "Right vastus intermedius",
+"group": "muscular",
+"mesh": "FJ1441",
+"members": [
+"FJ1441"
+],
+"vol": 252.2192,
+"nf": 4260,
+"b": [
+-133.2139,
+-135.232,
+342.4849,
+-76.2071,
+-76.2608,
+769.7438
+]
+},
+{
+"fma": "FMA14545",
+"name": "Ascending colon",
+"group": "digestive",
+"mesh": "FJ2566",
+"members": [
+"FJ2566"
+],
+"vol": 252.0879,
+"nf": 3310,
+"b": [
+-126.783,
+-145.57,
+868.352,
+-63.8983,
+-90.7304,
+1054.01
+]
+},
+{
+"fma": "FMA38935",
+"name": "Left vastus intermedius",
+"group": "muscular",
+"mesh": "FJ1441M",
+"members": [
+"FJ1441M"
+],
+"vol": 251.3311,
+"nf": 4260,
+"b": [
+76.2071,
+-135.139,
+342.485,
+133.096,
+-76.2608,
+769.744
+]
+},
+{
+"fma": "FMA14546",
+"name": "Transverse colon",
+"group": "digestive",
+"mesh": "FJ2572",
+"members": [
+"FJ2572"
+],
+"vol": 237.1532,
+"nf": 3472,
+"b": [
+-88.7506,
+-196.931,
+993.442,
+96.6096,
+-106.834,
+1064.73
+]
+},
+{
+"fma": "FMA45960",
+"name": "Lateral head of right gastrocnemius",
+"group": "muscular",
+"mesh": "FJ1394",
+"members": [
+"FJ1394"
+],
+"vol": 215.7599,
+"nf": 3052,
+"b": [
+-117.1885,
+-80.6506,
+132.8006,
+-61.1287,
+-5.7653,
+423.3556
+]
+},
+{
+"fma": "FMA45961",
+"name": "Lateral head of left gastrocnemius",
+"group": "muscular",
+"mesh": "FJ1394M",
+"members": [
+"FJ1394M"
+],
+"vol": 214.3112,
+"nf": 3052,
+"b": [
+61.167,
+-80.6506,
+132.801,
+116.992,
+-5.8091,
+423.261
+]
+},
+{
+"fma": "FMA22330",
+"name": "Right gluteus medius",
+"group": "muscular",
+"mesh": "FJ1419",
+"members": [
+"FJ1419"
+],
+"vol": 211.2301,
+"nf": 3356,
+"b": [
+-149.9244,
+-102.2781,
+788.7433,
+-59.5963,
+-16.7289,
+950.903
+]
+},
+{
+"fma": "FMA22331",
+"name": "Left gluteus medius",
+"group": "muscular",
+"mesh": "FJ1419M",
+"members": [
+"FJ1419M"
+],
+"vol": 210.182,
+"nf": 3356,
+"b": [
+59.5963,
+-101.998,
+788.743,
+149.735,
+-16.9342,
+950.903
+]
+},
+{
+"fma": "FMA16202",
+"name": "Sacrum",
+"group": "skeletal",
+"mesh": "FJ3393",
+"members": [
+"FJ3393"
+],
+"vol": 179.221,
+"nf": 9922,
+"b": [
+-59.5912,
+-81.3964,
+782.837,
+58.2029,
+7.2538,
+927.2
+]
+},
+{
+"fma": "FMA22342",
+"name": "Right psoas major",
+"group": "muscular",
+"mesh": "FJ1431",
+"members": [
+"FJ1431"
+],
+"vol": 173.6828,
+"nf": 4900,
+"b": [
+-113.8045,
+-119.9172,
+735.1077,
+-7.4752,
+-53.1349,
+1098.7407
+]
+},
+{
+"fma": "FMA34685",
+"name": "Spinal part of left deltoid",
+"group": "muscular",
+"mesh": "FJ1513M",
+"members": [
+"FJ1513M"
+],
+"vol": 173.236,
+"nf": 1900,
+"b": [
+82.8341,
+-79.253,
+1187.75,
+219.171,
+-2.7251,
+1339.84
+]
+},
+{
+"fma": "FMA22343",
+"name": "Left psoas major",
+"group": "muscular",
+"mesh": "FJ1431M",
+"members": [
+"FJ1431M"
+],
+"vol": 172.9275,
+"nf": 4900,
+"b": [
+7.4752,
+-119.566,
+735.215,
+113.757,
+-53.1349,
+1098.74
+]
+},
+{
+"fma": "FMA34684",
+"name": "Spinal part of right deltoid",
+"group": "muscular",
+"mesh": "FJ1513",
+"members": [
+"FJ1513"
+],
+"vol": 170.2694,
+"nf": 1900,
+"b": [
+-219.4958,
+-79.253,
+1187.7498,
+-82.8341,
+-2.7251,
+1339.8445
+]
+},
+{
+"fma": "FMA23130",
+"name": "Right humerus",
+"group": "skeletal",
+"mesh": "FJ3368",
+"members": [
+"FJ3368"
+],
+"vol": 154.5462,
+"nf": 3784,
+"b": [
+-240.841,
+-100.219,
+1029.2,
+-140.09,
+-51.0391,
+1336.54
+]
+},
+{
+"fma": "FMA23131",
+"name": "Left humerus",
+"group": "skeletal",
+"mesh": "FJ3262",
+"members": [
+"FJ3262"
+],
+"vol": 154.5014,
+"nf": 3844,
+"b": [
+140.073,
+-100.229,
+1029.21,
+240.76,
+-51.0559,
+1336.52
+]
+},
+{
+"fma": "FMA14544",
+"name": "Rectum",
+"group": "digestive",
+"mesh": "FJ2571",
+"members": [
+"FJ2571"
+],
+"vol": 153.4488,
+"nf": 2118,
+"b": [
+-26.2148,
+-73.5788,
+757.327,
+35.4317,
+-11.2808,
+873.917
+]
+},
+{
+"fma": "FMA22456",
+"name": "Right adductor longus",
+"group": "muscular",
+"mesh": "FJ1402",
+"members": [
+"FJ1402"
+],
+"vol": 142.602,
+"nf": 2616,
+"b": [
+-94.499,
+-137.0085,
+510.2039,
+-16.9058,
+-89.3758,
+799.6647
+]
+},
+{
+"fma": "FMA13398",
+"name": "Right serratus anterior",
+"group": "muscular",
+"mesh": "FJ1459",
+"members": [
+"FJ1459"
+],
+"vol": 142.2327,
+"nf": 49212,
+"b": [
+-144.4859,
+-157.5921,
+1078.1566,
+-57.7141,
+5.2641,
+1348.4019
+]
+},
+{
+"fma": "FMA13399",
+"name": "Left serratus anterior",
+"group": "muscular",
+"mesh": "FJ1459M",
+"members": [
+"FJ1459M"
+],
+"vol": 141.9725,
+"nf": 49212,
+"b": [
+57.7298,
+-157.592,
+1078.16,
+144.392,
+5.2641,
+1348.38
+]
+},
+{
+"fma": "FMA22457",
+"name": "Left adductor longus",
+"group": "muscular",
+"mesh": "FJ1402M",
+"members": [
+"FJ1402M"
+],
+"vol": 141.8864,
+"nf": 2616,
+"b": [
+17.0402,
+-136.971,
+510.204,
+94.1022,
+-89.3758,
+799.665
+]
+},
+{
+"fma": "FMA33581",
+"name": "Ascending part of right trapezius",
+"group": "muscular",
+"mesh": "FJ1520",
+"members": [
+"FJ1520"
+],
+"vol": 139.7458,
+"nf": 10530,
+"b": [
+-148.5859,
+-46.9637,
+1054.006,
+3.321,
+24.6253,
+1343.0248
+]
+},
+{
+"fma": "FMA33583",
+"name": "Ascending part of left trapezius",
+"group": "muscular",
+"mesh": "FJ1520M",
+"members": [
+"FJ1520M"
+],
+"vol": 139.452,
+"nf": 10530,
+"b": [
+-3.2544,
+-46.9637,
+1054.01,
+148.586,
+24.5466,
+1342.97
+]
+},
+{
+"fma": "FMA37699",
+"name": "Long head of right triceps brachii",
+"group": "muscular",
+"mesh": "FJ1479",
+"members": [
+"FJ1479"
+],
+"vol": 133.2468,
+"nf": 1588,
+"b": [
+-216.4615,
+-64.1021,
+1035.2449,
+-134.1845,
+-18.5477,
+1300.7478
+]
+},
+{
+"fma": "FMA22358",
+"name": "Right semitendinosus",
+"group": "muscular",
+"mesh": "FJ1436",
+"members": [
+"FJ1436"
+],
+"vol": 132.7601,
+"nf": 2712,
+"b": [
+-68.2937,
+-98.5865,
+283.1248,
+-26.7838,
+-24.7199,
+763.7029
+]
+},
+{
+"fma": "FMA37700",
+"name": "Long head of left triceps brachii",
+"group": "muscular",
+"mesh": "FJ1479M",
+"members": [
+"FJ1479M"
+],
+"vol": 132.2875,
+"nf": 1588,
+"b": [
+134.691,
+-64.1021,
+1035.24,
+216.462,
+-18.7596,
+1300.75
+]
+},
+{
+"fma": "FMA22359",
+"name": "Left semitendinosus",
+"group": "muscular",
+"mesh": "FJ1436M",
+"members": [
+"FJ1436M"
+],
+"vol": 131.4823,
+"nf": 2712,
+"b": [
+26.9357,
+-98.5865,
+283.125,
+68.2937,
+-24.7803,
+763.703
+]
+},
+{
+"fma": "FMA37698",
+"name": "Lateral head of left triceps brachii",
+"group": "muscular",
+"mesh": "FJ1477M",
+"members": [
+"FJ1477M"
+],
+"vol": 129.9692,
+"nf": 2606,
+"b": [
+174.456,
+-68.7968,
+1035.97,
+228.005,
+-20.0842,
+1292.13
+]
+},
+{
+"fma": "FMA37697",
+"name": "Lateral head of right triceps brachii",
+"group": "muscular",
+"mesh": "FJ1477",
+"members": [
+"FJ1477"
+],
+"vol": 129.8926,
+"nf": 2606,
+"b": [
+-228.3113,
+-69.01,
+1035.9373,
+-174.4556,
+-20.0473,
+1292.2262
+]
+},
+{
+"fma": "FMA22322",
+"name": "Right iliacus",
+"group": "muscular",
+"mesh": "FJ1422",
+"members": [
+"FJ1422"
+],
+"vol": 122.5882,
+"nf": 2862,
+"b": [
+-127.2538,
+-129.4488,
+733.8221,
+-72.6444,
+-46.2388,
+957.9915
+]
+},
+{
+"fma": "FMA22323",
+"name": "Left iliacus",
+"group": "muscular",
+"mesh": "FJ1422M",
+"members": [
+"FJ1422M"
+],
+"vol": 121.2488,
+"nf": 2862,
+"b": [
+72.7491,
+-129.449,
+733.822,
+127.254,
+-46.3534,
+957.991
+]
+},
+{
+"fma": "FMA22332",
+"name": "Right gluteus minimus",
+"group": "muscular",
+"mesh": "FJ1420",
+"members": [
+"FJ1420"
+],
+"vol": 116.6964,
+"nf": 4208,
+"b": [
+-145.197,
+-102.2768,
+783.2797,
+-67.7084,
+-46.3236,
+923.2551
+]
+},
+{
+"fma": "FMA22333",
+"name": "Left gluteus minimus",
+"group": "muscular",
+"mesh": "FJ1420M",
+"members": [
+"FJ1420M"
+],
+"vol": 116.0898,
+"nf": 4208,
+"b": [
+67.7084,
+-102.277,
+783.28,
+145.137,
+-46.3719,
+923.255
+]
+},
+{
+"fma": "FMA22751",
+"name": "Right longissimus thoracis",
+"group": "muscular",
+"mesh": "FJ1535",
+"members": [
+"FJ1535"
+],
+"vol": 112.474,
+"nf": 15068,
+"b": [
+-68.7416,
+-70.6564,
+849.0388,
+0.6631,
+3.4703,
+1370.4088
+]
+},
+{
+"fma": "FMA22544",
+"name": "Right tibialis anterior",
+"group": "muscular",
+"mesh": "FJ1439",
+"members": [
+"FJ1439"
+],
+"vol": 112.2998,
+"nf": 2510,
+"b": [
+-116.9737,
+-149.5999,
+-38.8064,
+-66.967,
+-72.6236,
+355.2686
+]
+},
+{
+"fma": "FMA22753",
+"name": "Left longissimus thoracis",
+"group": "muscular",
+"mesh": "FJ1535M",
+"members": [
+"FJ1535M"
+],
+"vol": 112.0838,
+"nf": 15068,
+"b": [
+-0.663,
+-70.6564,
+849.039,
+68.7416,
+3.4552,
+1370.41
+]
+},
+{
+"fma": "FMA7196",
+"name": "Spleen",
+"group": "lymphatic",
+"mesh": "FJ2561",
+"members": [
+"FJ2561"
+],
+"vol": 111.9776,
+"nf": 1330,
+"b": [
+55.6341,
+-141.262,
+1051.61,
+113.868,
+-46.1961,
+1121.84
+]
+},
+{
+"fma": "FMA22545",
+"name": "Left tibialis anterior",
+"group": "muscular",
+"mesh": "FJ1439M",
+"members": [
+"FJ1439M"
+],
+"vol": 110.9111,
+"nf": 2510,
+"b": [
+66.967,
+-149.6,
+-38.8064,
+116.779,
+-72.8246,
+355.269
+]
+},
+{
+"fma": "FMA43883",
+"name": "Right gracilis",
+"group": "muscular",
+"mesh": "FJ1421",
+"members": [
+"FJ1421"
+],
+"vol": 110.1381,
+"nf": 3172,
+"b": [
+-70.4152,
+-132.6301,
+283.0139,
+-11.9232,
+-65.1993,
+797.6155
+]
+},
+{
+"fma": "FMA43884",
+"name": "Left gracilis",
+"group": "muscular",
+"mesh": "FJ1421M",
+"members": [
+"FJ1421M"
+],
+"vol": 109.4255,
+"nf": 3172,
+"b": [
+12.0663,
+-132.533,
+283.014,
+70.4152,
+-65.3504,
+797.563
+]
+},
+{
+"fma": "FMA32547",
+"name": "Right infraspinatus muscle",
+"group": "muscular",
+"mesh": "FJ1500",
+"members": [
+"FJ1500"
+],
+"vol": 106.2797,
+"nf": 866,
+"b": [
+-189.1577,
+-77.087,
+1206.532,
+-60.2584,
+4.0817,
+1331.084
+]
+},
+{
+"fma": "FMA7204",
+"name": "Right kidney",
+"group": "urinary",
+"mesh": "FJ3147",
+"members": [
+"FJ3147"
+],
+"vol": 106.1237,
+"nf": 2310,
+"b": [
+-87.5754,
+-111.855,
+966.812,
+-30.4276,
+-64.7001,
+1071.24
+]
+},
+{
+"fma": "FMA32548",
+"name": "Left infraspinatus muscle",
+"group": "muscular",
+"mesh": "FJ1500M",
+"members": [
+"FJ1500M"
+],
+"vol": 104.3995,
+"nf": 866,
+"b": [
+60.2584,
+-77.087,
+1206.53,
+189.05,
+3.6661,
+1330.98
+]
+},
+{
+"fma": "FMA7205",
+"name": "Left kidney",
+"group": "urinary",
+"mesh": "FJ3145",
+"members": [
+"FJ3145"
+],
+"vol": 103.2102,
+"nf": 2982,
+"b": [
+32.8399,
+-100.185,
+984.494,
+90.383,
+-59.5914,
+1090.4399
+]
+},
+{
+"fma": "FMA52734",
+"name": "Frontal bone",
+"group": "skeletal",
+"mesh": "FJ3200",
+"members": [
+"FJ3200"
+],
+"vol": 95.5732,
+"nf": 14510,
+"b": [
+-63.3025,
+-177.385,
+1520.89,
+61.9921,
+-106.639,
+1629.9399
+]
+},
+{
+"fma": "FMA37686",
+"name": "Long head of right biceps brachii",
+"group": "muscular",
+"mesh": "FJ1478",
+"members": [
+"FJ1478"
+],
+"vol": 95.4551,
+"nf": 1426,
+"b": [
+-229.86,
+-109.5556,
+994.0718,
+-135.2676,
+-67.8089,
+1339.5753
+]
+},
+{
+"fma": "FMA37687",
+"name": "Long head of left biceps brachii",
+"group": "muscular",
+"mesh": "FJ1478M",
+"members": [
+"FJ1478M"
+],
+"vol": 94.0446,
+"nf": 1426,
+"b": [
+135.268,
+-109.293,
+994.072,
+229.86,
+-67.8089,
+1339.42
+]
+},
+{
+"fma": "FMA34682",
+"name": "Acromial part of right deltoid",
+"group": "muscular",
+"mesh": "FJ1467",
+"members": [
+"FJ1467"
+],
+"vol": 93.1687,
+"nf": 1300,
+"b": [
+-227.4322,
+-103.8038,
+1205.0864,
+-146.5569,
+-40.6889,
+1349.6547
+]
+},
+{
+"fma": "FMA34683",
+"name": "Acromial part of left deltoid",
+"group": "muscular",
+"mesh": "FJ1467M",
+"members": [
+"FJ1467M"
+],
+"vol": 91.0311,
+"nf": 1300,
+"b": [
+146.586,
+-103.337,
+1205.09,
+227.228,
+-40.8371,
+1349.22
+]
+},
+{
+"fma": "FMA3784",
+"name": "Descending aorta",
+"group": "cardiovascular",
+"mesh": "FJ3427",
+"members": [
+"FJ3427"
+],
+"vol": 88.0676,
+"nf": 4562,
+"b": [
+-2.4112,
+-131.236,
+946.779,
+34.6964,
+-45.0858,
+1281.91
+]
+},
+{
+"fma": "FMA52735",
+"name": "Occipital bone",
+"group": "skeletal",
+"mesh": "FJ3309",
+"members": [
+"FJ3309"
+],
+"vol": 84.8706,
+"nf": 12450,
+"b": [
+-61.9612,
+-100.959,
+1477.77,
+60.7053,
+18.001,
+1584.51
+]
+},
+{
+"fma": "FMA9756",
+"name": "External intercostal muscle",
+"group": "muscular",
+"mesh": "FJ1451",
+"members": [
+"FJ1451",
+"FJ1451M"
+],
+"vol": 161.5577,
+"nf": 197856,
+"b": [
+-136.2656,
+-191.6411,
+1011.51,
+136.166,
+-3.2286,
+1365.37
+]
+},
+{
+"fma": "FMA52789",
+"name": "Left parietal bone",
+"group": "skeletal",
+"mesh": "FJ3274",
+"members": [
+"FJ3274"
+],
+"vol": 79.438,
+"nf": 13210,
+"b": [
+-7.8677,
+-131.686,
+1517.8001,
+74.8565,
+14.9522,
+1636.27
+]
+},
+{
+"fma": "FMA38486",
+"name": "Right brachioradialis",
+"group": "muscular",
+"mesh": "FJ1487",
+"members": [
+"FJ1487"
+],
+"vol": 79.095,
+"nf": 4874,
+"b": [
+-280.5859,
+-122.8784,
+809.7123,
+-208.1588,
+-55.8057,
+1147.609
+]
+},
+{
+"fma": "FMA38487",
+"name": "Left brachioradialis",
+"group": "muscular",
+"mesh": "FJ1487M",
+"members": [
+"FJ1487M"
+],
+"vol": 78.8338,
+"nf": 4874,
+"b": [
+208.159,
+-122.878,
+809.712,
+280.586,
+-55.8244,
+1147.61
+]
+},
+{
+"fma": "FMA33586",
+"name": "Descending part of right trapezius",
+"group": "muscular",
+"mesh": "FJ1521",
+"members": [
+"FJ1521"
+],
+"vol": 78.025,
+"nf": 7108,
+"b": [
+-130.8405,
+-100.6604,
+1340.5887,
+3.5107,
+-7.6041,
+1506.2427
+]
+},
+{
+"fma": "FMA52788",
+"name": "Right parietal bone",
+"group": "skeletal",
+"mesh": "FJ3380",
+"members": [
+"FJ3380"
+],
+"vol": 77.9083,
+"nf": 13002,
+"b": [
+-76.1885,
+-127.886,
+1517.88,
+5.0024,
+14.8314,
+1636.27
+]
+},
+{
+"fma": "FMA33587",
+"name": "Descending part of left trapezius",
+"group": "muscular",
+"mesh": "FJ1521M",
+"members": [
+"FJ1521M"
+],
+"vol": 76.9056,
+"nf": 7108,
+"b": [
+-3.4884,
+-100.66,
+1340.59,
+130.84,
+-7.6135,
+1506.24
+]
+},
+{
+"fma": "FMA37668",
+"name": "Right brachialis",
+"group": "muscular",
+"mesh": "FJ1486",
+"members": [
+"FJ1486"
+],
+"vol": 76.7123,
+"nf": 1746,
+"b": [
+-235.1631,
+-86.4916,
+995.3615,
+-176.3848,
+-60.2695,
+1220.1991
+]
+},
+{
+"fma": "FMA37669",
+"name": "Left brachialis",
+"group": "muscular",
+"mesh": "FJ1486M",
+"members": [
+"FJ1486M"
+],
+"vol": 76.3906,
+"nf": 1746,
+"b": [
+176.385,
+-86.3959,
+995.361,
+235.121,
+-60.5697,
+1220.2
+]
+},
+{
+"fma": "FMA58776",
+"name": "Right iliotibial tract",
+"group": "muscular",
+"mesh": "FJ1423",
+"members": [
+"FJ1423"
+],
+"vol": 76.1673,
+"nf": 17172,
+"b": [
+-162.5623,
+-113.3876,
+314.2615,
+-91.7785,
+-32.621,
+945.1812
+]
+},
+{
+"fma": "FMA58777",
+"name": "Left iliotibial tract",
+"group": "muscular",
+"mesh": "FJ1423M",
+"members": [
+"FJ1423M"
+],
+"vol": 75.7962,
+"nf": 17172,
+"b": [
+91.8023,
+-113.37,
+314.287,
+162.519,
+-32.6368,
+945.152
+]
+},
+{
+"fma": "FMA37684",
+"name": "Short head of right biceps brachii",
+"group": "muscular",
+"mesh": "FJ1512",
+"members": [
+"FJ1512"
+],
+"vol": 74.0059,
+"nf": 1856,
+"b": [
+-212.4365,
+-109.1433,
+1065.2196,
+-135.2369,
+-75.8709,
+1327.7644
+]
+},
+{
+"fma": "FMA13396",
+"name": "Left scapula",
+"group": "skeletal",
+"mesh": "FJ3279",
+"members": [
+"FJ3279"
+],
+"vol": 73.1745,
+"nf": 28106,
+"b": [
+57.0614,
+-102.845,
+1183.95,
+166.464,
+5.0764,
+1349.86
+]
+},
+{
+"fma": "FMA15900",
+"name": "Urinary bladder",
+"group": "urinary",
+"mesh": "FJ3149",
+"members": [
+"FJ3149"
+],
+"vol": 73.1362,
+"nf": 226,
+"b": [
+-34.1466,
+-128.24,
+789.732,
+32.6238,
+-56.5253,
+829.989
+]
+},
+{
+"fma": "FMA13395",
+"name": "Right scapula",
+"group": "skeletal",
+"mesh": "FJ3384",
+"members": [
+"FJ3384"
+],
+"vol": 73.1196,
+"nf": 26172,
+"b": [
+-166.464,
+-102.856,
+1183.96,
+-57.0538,
+5.0828,
+1349.86
+]
+},
+{
+"fma": "FMA22354",
+"name": "Right sartorius",
+"group": "muscular",
+"mesh": "FJ1434",
+"members": [
+"FJ1434"
+],
+"vol": 70.2343,
+"nf": 3444,
+"b": [
+-131.1857,
+-141.1349,
+274.1898,
+-20.6038,
+-83.9222,
+901.7916
+]
+},
+{
+"fma": "FMA37685",
+"name": "Short head of left biceps brachii",
+"group": "muscular",
+"mesh": "FJ1512M",
+"members": [
+"FJ1512M"
+],
+"vol": 69.6895,
+"nf": 1856,
+"b": [
+135.237,
+-109.102,
+1065.22,
+212.39,
+-75.9581,
+1327.76
+]
+},
+{
+"fma": "FMA7206",
+"name": "Duodenum",
+"group": "digestive",
+"mesh": "FJ2573",
+"members": [
+"FJ2573"
+],
+"vol": 69.5769,
+"nf": 1860,
+"b": [
+-65.6243,
+-156.924,
+985.609,
+32.3295,
+-103.893,
+1077.11
+]
+},
+{
+"fma": "FMA22355",
+"name": "Left sartorius",
+"group": "muscular",
+"mesh": "FJ1434M",
+"members": [
+"FJ1434M"
+],
+"vol": 69.0114,
+"nf": 3444,
+"b": [
+20.6605,
+-140.956,
+274.19,
+131.186,
+-83.9907,
+901.792
+]
+},
+{
+"fma": "FMA45891",
+"name": "Short head of right biceps femoris",
+"group": "muscular",
+"mesh": "FJ1444",
+"members": [
+"FJ1444"
+],
+"vol": 68.6013,
+"nf": 1728,
+"b": [
+-117.5783,
+-87.5258,
+328.1896,
+-80.6712,
+-50.822,
+646.6197
+]
+},
+{
+"fma": "FMA45892",
+"name": "Short head of left biceps femoris",
+"group": "muscular",
+"mesh": "FJ1444M",
+"members": [
+"FJ1444M"
+],
+"vol": 67.8221,
+"nf": 1728,
+"b": [
+80.6712,
+-87.4787,
+328.19,
+117.409,
+-50.8818,
+646.62
+]
+},
+{
+"fma": "FMA9757",
+"name": "Internal intercostal muscle",
+"group": "muscular",
+"mesh": "FJ1455",
+"members": [
+"FJ1455",
+"FJ1455M"
+],
+"vol": 129.962,
+"nf": 179676,
+"b": [
+-132.9141,
+-209.311,
+1018.44,
+132.914,
+-4.6547,
+1314.0234
+]
+},
+{
+"fma": "FMA7198",
+"name": "Pancreas",
+"group": "digestive",
+"mesh": "FJ1895",
+"members": [
+"FJ1895"
+],
+"vol": 64.6295,
+"nf": 4890,
+"b": [
+-47.9774,
+-146.5376,
+1004.2252,
+72.8023,
+-95.3598,
+1078.1986
+]
+},
+{
+"fma": "FMA37695",
+"name": "Medial head of right triceps brachii",
+"group": "muscular",
+"mesh": "FJ1480",
+"members": [
+"FJ1480"
+],
+"vol": 64.1464,
+"nf": 832,
+"b": [
+-226.9635,
+-71.8799,
+1029.3177,
+-167.0341,
+-46.1893,
+1256.036
+]
+},
+{
+"fma": "FMA9758",
+"name": "Innermost intercostal muscle",
+"group": "muscular",
+"mesh": "FJ1454M",
+"members": [
+"FJ1454M",
+"FJ1454"
+],
+"vol": 127.89880000000001,
+"nf": 174436,
+"b": [
+-134.6466,
+-193.3735,
+1019.16,
+134.625,
+-6.2578,
+1315.0211
+]
+},
+{
+"fma": "FMA37696",
+"name": "Medial head of left triceps brachii",
+"group": "muscular",
+"mesh": "FJ1480M",
+"members": [
+"FJ1480M"
+],
+"vol": 62.9033,
+"nf": 832,
+"b": [
+167.374,
+-71.8799,
+1029.35,
+226.963,
+-46.3172,
+1256.04
+]
+},
+{
+"fma": "FMA22552",
+"name": "Right fibularis longus",
+"group": "muscular",
+"mesh": "FJ1410",
+"members": [
+"FJ1410"
+],
+"vol": 62.3597,
+"nf": 3860,
+"b": [
+-126.5801,
+-136.5288,
+-52.9693,
+-82.3101,
+-40.7041,
+351.7697
+]
+},
+{
+"fma": "FMA22553",
+"name": "Left fibularis longus",
+"group": "muscular",
+"mesh": "FJ1410M",
+"members": [
+"FJ1410M"
+],
+"vol": 62.1197,
+"nf": 3860,
+"b": [
+82.4042,
+-136.529,
+-52.8049,
+126.428,
+-40.8001,
+351.77
+]
+},
+{
+"fma": "FMA67944",
+"name": "Cerebellum",
+"group": "nervous",
+"mesh": "FJ1781",
+"members": [
+"FJ1781",
+"FJ1830"
+],
+"vol": 117.7598,
+"nf": 47700,
+"b": [
+-53.9402,
+-68.4757,
+1487.2296,
+52.618,
+-12.1657,
+1540.5128
+]
+},
+{
+"fma": "FMA13405",
+"name": "Right serratus posterior inferior",
+"group": "muscular",
+"mesh": "FJ1541",
+"members": [
+"FJ1541"
+],
+"vol": 57.9187,
+"nf": 13164,
+"b": [
+-106.3146,
+-42.3563,
+969.5149,
+2.4511,
+-1.1969,
+1132.0179
+]
+},
+{
+"fma": "FMA13406",
+"name": "Left serratus posterior inferior",
+"group": "muscular",
+"mesh": "FJ1541M",
+"members": [
+"FJ1541M"
+],
+"vol": 57.5373,
+"nf": 13164,
+"b": [
+-2.4511,
+-42.3157,
+969.515,
+106.243,
+-1.281,
+1132.02
+]
+},
+{
+"fma": "FMA7487",
+"name": "Body of sternum",
+"group": "skeletal",
+"mesh": "FJ3178",
+"members": [
+"FJ3178"
+],
+"vol": 56.3729,
+"nf": 4646,
+"b": [
+-23.6149,
+-213.832,
+1179.65,
+23.9556,
+-165.166,
+1289.64
+]
+},
+{
+"fma": "FMA22450",
+"name": "Right pectineus",
+"group": "muscular",
+"mesh": "FJ1427",
+"members": [
+"FJ1427"
+],
+"vol": 55.3268,
+"nf": 1380,
+"b": [
+-98.6787,
+-136.1128,
+675.1109,
+-22.7376,
+-79.218,
+815.8773
+]
+},
+{
+"fma": "FMA34680",
+"name": "Clavicular part of right deltoid",
+"group": "muscular",
+"mesh": "FJ1468",
+"members": [
+"FJ1468"
+],
+"vol": 54.9907,
+"nf": 2206,
+"b": [
+-203.7212,
+-121.3312,
+1203.8544,
+-88.555,
+-75.1252,
+1355.4122
+]
+},
+{
+"fma": "FMA24481",
+"name": "Left fibula",
+"group": "skeletal",
+"mesh": "FJ3260",
+"members": [
+"FJ3260"
+],
+"vol": 54.9706,
+"nf": 1124,
+"b": [
+84.529,
+-78.119,
+-25.1906,
+120.108,
+-48.534,
+359.131
+]
+},
+{
+"fma": "FMA24480",
+"name": "Right fibula",
+"group": "skeletal",
+"mesh": "FJ3366",
+"members": [
+"FJ3366"
+],
+"vol": 54.9221,
+"nf": 1142,
+"b": [
+-120.165,
+-78.1688,
+-25.2799,
+-84.3445,
+-48.4874,
+359.15
+]
+},
+{
+"fma": "FMA65014",
+"name": "Right flexor hallucis longus",
+"group": "muscular",
+"mesh": "FJ1415",
+"members": [
+"FJ1415"
+],
+"vol": 54.6951,
+"nf": 2758,
+"b": [
+-117.8954,
+-222.6585,
+-71.2882,
+-52.053,
+-44.7213,
+251.6072
+]
+},
+{
+"fma": "FMA22451",
+"name": "Left pectineus",
+"group": "muscular",
+"mesh": "FJ1427M",
+"members": [
+"FJ1427M"
+],
+"vol": 54.5547,
+"nf": 1380,
+"b": [
+22.7376,
+-136.002,
+675.111,
+98.5326,
+-79.218,
+815.854
+]
+},
+{
+"fma": "FMA34681",
+"name": "Clavicular part of left deltoid",
+"group": "muscular",
+"mesh": "FJ1468M",
+"members": [
+"FJ1468M"
+],
+"vol": 54.3354,
+"nf": 2206,
+"b": [
+88.555,
+-121.331,
+1203.85,
+203.619,
+-75.1252,
+1355.39
+]
+},
+{
+"fma": "FMA38479",
+"name": "Right flexor digitorum profundus",
+"group": "muscular",
+"mesh": "FJ1497",
+"members": [
+"FJ1497"
+],
+"vol": 53.9687,
+"nf": 4838,
+"b": [
+-306.9319,
+-186.8782,
+665.4832,
+-203.8767,
+-68.7141,
+1018.8649
+]
+},
+{
+"fma": "FMA65015",
+"name": "Left flexor hallucis longus",
+"group": "muscular",
+"mesh": "FJ1415M",
+"members": [
+"FJ1415M"
+],
+"vol": 53.8494,
+"nf": 2758,
+"b": [
+52.1983,
+-222.611,
+-71.1944,
+117.846,
+-44.8784,
+251.607
+]
+},
+{
+"fma": "FMA38480",
+"name": "Left flexor digitorum profundus",
+"group": "muscular",
+"mesh": "FJ1497M",
+"members": [
+"FJ1497M"
+],
+"vol": 53.4819,
+"nf": 4838,
+"b": [
+203.877,
+-186.878,
+665.536,
+306.932,
+-68.7278,
+1018.86
+]
+},
+{
+"fma": "FMA24498",
+"name": "Left calcaneus",
+"group": "skeletal",
+"mesh": "FJ3256",
+"members": [
+"FJ3256"
+],
+"vol": 52.7819,
+"nf": 1288,
+"b": [
+45.01,
+-94.1418,
+-68.4172,
+100.768,
+-24.2068,
+-19.0712
+]
+},
+{
+"fma": "FMA24497",
+"name": "Right calcaneus",
+"group": "skeletal",
+"mesh": "FJ3360",
+"members": [
+"FJ3360"
+],
+"vol": 52.7383,
+"nf": 1262,
+"b": [
+-100.781,
+-94.1485,
+-68.4907,
+-44.8758,
+-24.0051,
+-19.1547
+]
+},
+{
+"fma": "FMA52748",
+"name": "Mandible",
+"group": "skeletal",
+"mesh": "FJ3289",
+"members": [
+"FJ3289"
+],
+"vol": 52.4041,
+"nf": 5576,
+"b": [
+-53.8459,
+-173.832,
+1421.63,
+52.5541,
+-89.8537,
+1506.1
+]
+},
+{
+"fma": "FMA22740",
+"name": "Right iliocostalis lumborum",
+"group": "muscular",
+"mesh": "FJ1527",
+"members": [
+"FJ1527"
+],
+"vol": 52.1875,
+"nf": 15872,
+"b": [
+-102.3348,
+-35.5677,
+830.0609,
+-5.0456,
+9.2097,
+1238.8984
+]
+},
+{
+"fma": "FMA22741",
+"name": "Left iliocostalis lumborum",
+"group": "muscular",
+"mesh": "FJ1527M",
+"members": [
+"FJ1527M"
+],
+"vol": 52.1014,
+"nf": 15872,
+"b": [
+5.0771,
+-35.5677,
+830.061,
+102.321,
+9.152,
+1238.9
+]
+},
+{
+"fma": "FMA13076",
+"name": "Fifth lumbar vertebra",
+"group": "skeletal",
+"mesh": "FJ3168",
+"members": [
+"FJ3168"
+],
+"vol": 52.0194,
+"nf": 3892,
+"b": [
+-51.0007,
+-99.0765,
+904.595,
+49.5736,
+-18.245,
+954.833
+]
+},
+{
+"fma": "FMA65018",
+"name": "Right tibialis posterior",
+"group": "muscular",
+"mesh": "FJ1440",
+"members": [
+"FJ1440"
+],
+"vol": 50.4153,
+"nf": 5136,
+"b": [
+-104.9261,
+-132.8671,
+-42.6454,
+-42.5966,
+-59.4189,
+335.7451
+]
+},
+{
+"fma": "FMA65019",
+"name": "Left tibialis posterior",
+"group": "muscular",
+"mesh": "FJ1440M",
+"members": [
+"FJ1440M"
+],
+"vol": 49.884,
+"nf": 5136,
+"b": [
+42.6837,
+-132.867,
+-42.5792,
+104.926,
+-59.4189,
+335.745
+]
+},
+{
+"fma": "FMA22452",
+"name": "Right adductor brevis",
+"group": "muscular",
+"mesh": "FJ1401",
+"members": [
+"FJ1401"
+],
+"vol": 49.6292,
+"nf": 1464,
+"b": [
+-98.4602,
+-126.5201,
+601.7214,
+-23.0081,
+-79.6507,
+798.6393
+]
+},
+{
+"fma": "FMA22425",
+"name": "Right tensor fasciae latae",
+"group": "muscular",
+"mesh": "FJ1438",
+"members": [
+"FJ1438"
+],
+"vol": 49.3245,
+"nf": 1254,
+"b": [
+-160.4728,
+-133.7811,
+759.846,
+-128.2017,
+-93.8705,
+918.7137
+]
+},
+{
+"fma": "FMA22454",
+"name": "Left adductor brevis",
+"group": "muscular",
+"mesh": "FJ1401M",
+"members": [
+"FJ1401M"
+],
+"vol": 49.099,
+"nf": 1464,
+"b": [
+23.0962,
+-126.52,
+601.721,
+98.4602,
+-79.7089,
+798.552
+]
+},
+{
+"fma": "FMA23465",
+"name": "Left radius",
+"group": "skeletal",
+"mesh": "FJ3277",
+"members": [
+"FJ3277"
+],
+"vol": 48.9702,
+"nf": 632,
+"b": [
+219.836,
+-127.252,
+806.163,
+279.143,
+-61.4693,
+1035.01
+]
+},
+{
+"fma": "FMA22426",
+"name": "Left tensor fasciae latae",
+"group": "muscular",
+"mesh": "FJ1438M",
+"members": [
+"FJ1438M"
+],
+"vol": 48.3134,
+"nf": 1254,
+"b": [
+128.202,
+-133.305,
+759.846,
+160.033,
+-93.8767,
+918.714
+]
+},
+{
+"fma": "FMA38471",
+"name": "Left flexor digitorum superficialis",
+"group": "muscular",
+"mesh": "FJ1475M",
+"members": [
+"FJ1475M",
+"FJ1499M"
+],
+"vol": 64.1822,
+"nf": 9564,
+"b": [
+178.113,
+-167.848,
+675.814,
+305.869,
+-67.579,
+1053.08
+]
+},
+{
+"fma": "FMA38470",
+"name": "Right flexor digitorum superficialis",
+"group": "muscular",
+"mesh": "FJ1475",
+"members": [
+"FJ1475",
+"FJ1499"
+],
+"vol": 64.4325,
+"nf": 9564,
+"b": [
+-305.9112,
+-167.8943,
+675.8137,
+-178.0972,
+-67.579,
+1053.078
+]
+},
+{
+"fma": "FMA13074",
+"name": "Third lumbar vertebra",
+"group": "skeletal",
+"mesh": "FJ3162",
+"members": [
+"FJ3162"
+],
+"vol": 47.3069,
+"nf": 3272,
+"b": [
+-40.2029,
+-115.353,
+967.693,
+38.841,
+-29.514,
+1009.73
+]
+},
+{
+"fma": "FMA34690",
+"name": "Clavicular part of right pectoralis major",
+"group": "muscular",
+"mesh": "FJ1447",
+"members": [
+"FJ1447"
+],
+"vol": 47.2312,
+"nf": 1846,
+"b": [
+-194.2617,
+-145.1914,
+1234.5129,
+-26.4139,
+-82.0,
+1335.8962
+]
+},
+{
+"fma": "FMA52736",
+"name": "Sphenoid bone",
+"group": "skeletal",
+"mesh": "FJ3394",
+"members": [
+"FJ3394"
+],
+"vol": 47.2253,
+"nf": 8154,
+"b": [
+-56.3198,
+-145.019,
+1478.91,
+55.0329,
+-90.4127,
+1548.46
+]
+},
+{
+"fma": "FMA34691",
+"name": "Clavicular part of left pectoralis major",
+"group": "muscular",
+"mesh": "FJ1447M",
+"members": [
+"FJ1447M"
+],
+"vol": 47.1303,
+"nf": 1846,
+"b": [
+26.4139,
+-145.096,
+1234.51,
+194.262,
+-82.0,
+1335.9
+]
+},
+{
+"fma": "FMA13408",
+"name": "Right sternocleidomastoid",
+"group": "muscular",
+"mesh": "FJ1595",
+"members": [
+"FJ1595"
+],
+"vol": 47.0583,
+"nf": 10344,
+"b": [
+-63.04,
+-156.907,
+1301.9504,
+61.405,
+-37.2539,
+1503.1862
+]
+},
+{
+"fma": "FMA13409",
+"name": "Left sternocleidomastoid",
+"group": "muscular",
+"mesh": "FJ1573",
+"members": [
+"FJ1573"
+],
+"vol": 47.0567,
+"nf": 10224,
+"b": [
+0.5797,
+-156.8056,
+1301.9855,
+61.6655,
+-37.3911,
+1503.0208
+]
+},
+{
+"fma": "FMA13414",
+"name": "Right subscapularis",
+"group": "muscular",
+"mesh": "FJ1504",
+"members": [
+"FJ1504"
+],
+"vol": 46.49,
+"nf": 2092,
+"b": [
+-166.1167,
+-100.0486,
+1195.1649,
+-63.1822,
+-2.7578,
+1324.8041
+]
+},
+{
+"fma": "FMA13075",
+"name": "Fourth lumbar vertebra",
+"group": "skeletal",
+"mesh": "FJ3165",
+"members": [
+"FJ3165"
+],
+"vol": 46.2789,
+"nf": 3512,
+"b": [
+-42.7661,
+-110.405,
+938.664,
+41.4154,
+-26.1562,
+983.402
+]
+},
+{
+"fma": "FMA13415",
+"name": "Left subscapularis",
+"group": "muscular",
+"mesh": "FJ1504M",
+"members": [
+"FJ1504M"
+],
+"vol": 45.9153,
+"nf": 2092,
+"b": [
+63.1822,
+-99.955,
+1195.16,
+166.117,
+-2.7578,
+1324.8001
+]
+},
+{
+"fma": "FMA72654",
+"name": "Left superior frontal gyrus",
+"group": "nervous",
+"mesh": "FJ1833",
+"members": [
+"FJ1833"
+],
+"vol": 44.7839,
+"nf": 6452,
+"b": [
+0.1048,
+-169.7565,
+1552.0408,
+31.8253,
+-53.6666,
+1630.5669
+]
+},
+{
+"fma": "FMA72653",
+"name": "Right superior frontal gyrus",
+"group": "nervous",
+"mesh": "FJ1834",
+"members": [
+"FJ1834"
+],
+"vol": 44.724,
+"nf": 6450,
+"b": [
+-33.3349,
+-169.7565,
+1551.9612,
+-1.4703,
+-53.6566,
+1630.5271
+]
+},
+{
+"fma": "FMA23468",
+"name": "Left ulna",
+"group": "skeletal",
+"mesh": "FJ3286",
+"members": [
+"FJ3286"
+],
+"vol": 44.2288,
+"nf": 824,
+"b": [
+196.892,
+-123.279,
+805.016,
+247.12,
+-44.5523,
+1052.47
+]
+},
+{
+"fma": "FMA65016",
+"name": "Right flexor digitorum longus",
+"group": "muscular",
+"mesh": "FJ1414",
+"members": [
+"FJ1414"
+],
+"vol": 44.1111,
+"nf": 4004,
+"b": [
+-165.7715,
+-226.4539,
+-72.0301,
+-39.3042,
+-55.9549,
+291.1763
+]
+},
+{
+"fma": "FMA33584",
+"name": "Transverse part of right trapezius",
+"group": "muscular",
+"mesh": "FJ1554",
+"members": [
+"FJ1554"
+],
+"vol": 43.9832,
+"nf": 4460,
+"b": [
+-163.2418,
+-69.6539,
+1303.5778,
+3.9492,
+10.7742,
+1382.1543
+]
+},
+{
+"fma": "FMA65017",
+"name": "Left flexor digitorum longus",
+"group": "muscular",
+"mesh": "FJ1414M",
+"members": [
+"FJ1414M"
+],
+"vol": 43.5262,
+"nf": 4004,
+"b": [
+39.3682,
+-226.454,
+-71.9818,
+165.771,
+-56.0802,
+291.152
+]
+},
+{
+"fma": "FMA13073",
+"name": "Second lumbar vertebra",
+"group": "skeletal",
+"mesh": "FJ3159",
+"members": [
+"FJ3159"
+],
+"vol": 43.4968,
+"nf": 3214,
+"b": [
+-40.3509,
+-114.72,
+992.316,
+39.0608,
+-34.3488,
+1039.76
+]
+},
+{
+"fma": "FMA33585",
+"name": "Transverse part of left trapezius",
+"group": "muscular",
+"mesh": "FJ1554M",
+"members": [
+"FJ1554M"
+],
+"vol": 43.3994,
+"nf": 4460,
+"b": [
+-3.8727,
+-69.6539,
+1303.63,
+163.242,
+10.7009,
+1382.11
+]
+},
+{
+"fma": "FMA13072",
+"name": "First lumbar vertebra",
+"group": "skeletal",
+"mesh": "FJ3157",
+"members": [
+"FJ3157"
+],
+"vol": 41.1582,
+"nf": 2972,
+"b": [
+-35.7798,
+-109.48,
+1015.2,
+34.4614,
+-29.2224,
+1071.98
+]
+},
+{
+"fma": "FMA45739",
+"name": "Right platysma",
+"group": "muscular",
+"mesh": "FJ1587",
+"members": [
+"FJ1587"
+],
+"vol": 40.3056,
+"nf": 13780,
+"b": [
+-147.1226,
+-173.5787,
+1319.3718,
+2.8418,
+-49.7093,
+1468.1833
+]
+},
+{
+"fma": "FMA45740",
+"name": "Left platysma",
+"group": "muscular",
+"mesh": "FJ1558",
+"members": [
+"FJ1558"
+],
+"vol": 39.9231,
+"nf": 13396,
+"b": [
+-0.3766,
+-173.5545,
+1319.3494,
+145.7789,
+-49.7474,
+1468.1993
+]
+},
+{
+"fma": "FMA22548",
+"name": "Right extensor digitorum longus",
+"group": "muscular",
+"mesh": "FJ1406",
+"members": [
+"FJ1406"
+],
+"vol": 39.3058,
+"nf": 4546,
+"b": [
+-166.0692,
+-223.6624,
+-67.0626,
+-89.2607,
+-58.3178,
+359.3559
+]
+},
+{
+"fma": "FMA23464",
+"name": "Right radius",
+"group": "skeletal",
+"mesh": "FJ3349",
+"members": [
+"FJ3349"
+],
+"vol": 39.0014,
+"nf": 672,
+"b": [
+-279.535,
+-126.908,
+805.835,
+-219.833,
+-61.1026,
+1035.0501
+]
+},
+{
+"fma": "FMA22549",
+"name": "Left extensor digitorum longus",
+"group": "muscular",
+"mesh": "FJ1406M",
+"members": [
+"FJ1406M"
+],
+"vol": 38.8389,
+"nf": 4546,
+"b": [
+89.3483,
+-223.662,
+-67.0626,
+166.069,
+-58.3178,
+359.356
+]
+},
+{
+"fma": "FMA19618",
+"name": "Corpus cavernosum of penis",
+"group": "reproductive",
+"mesh": "FJ3132",
+"members": [
+"FJ3132"
+],
+"vol": 38.6121,
+"nf": 1272,
+"b": [
+-32.1075,
+-195.617,
+708.396,
+31.1028,
+-64.5032,
+788.676
+]
+},
+{
+"fma": "FMA10081",
+"name": "Twelfth thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3156",
+"members": [
+"FJ3156"
+],
+"vol": 38.4605,
+"nf": 2772,
+"b": [
+-22.3864,
+-101.385,
+1049.96,
+21.0548,
+-22.5609,
+1101.59
+]
+},
+{
+"fma": "FMA10059",
+"name": "Eleventh thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3155",
+"members": [
+"FJ3155"
+],
+"vol": 37.4416,
+"nf": 2674,
+"b": [
+-26.761,
+-92.5324,
+1075.72,
+25.5593,
+-13.0089,
+1129.27
+]
+},
+{
+"fma": "FMA32551",
+"name": "Right teres major",
+"group": "muscular",
+"mesh": "FJ1507",
+"members": [
+"FJ1507"
+],
+"vol": 37.4397,
+"nf": 1042,
+"b": [
+-172.2095,
+-79.5569,
+1189.6538,
+-86.1425,
+1.6568,
+1285.3506
+]
+},
+{
+"fma": "FMA52738",
+"name": "Right temporal bone",
+"group": "skeletal",
+"mesh": "FJ3386",
+"members": [
+"FJ3386"
+],
+"vol": 37.2599,
+"nf": 4928,
+"b": [
+-73.9894,
+-133.736,
+1475.57,
+-12.6951,
+-35.0126,
+1551.53
+]
+},
+{
+"fma": "FMA13375",
+"name": "Right pectoralis minor",
+"group": "muscular",
+"mesh": "FJ1456",
+"members": [
+"FJ1456"
+],
+"vol": 37.2316,
+"nf": 9468,
+"b": [
+-130.2203,
+-173.0468,
+1181.6632,
+-69.7359,
+-80.2891,
+1326.6676
+]
+},
+{
+"fma": "FMA7131",
+"name": "Esophagus",
+"group": "digestive",
+"mesh": "FJ2563",
+"members": [
+"FJ2563"
+],
+"vol": 37.1734,
+"nf": 578,
+"b": [
+-8.8106,
+-124.264,
+1115.99,
+23.6032,
+-66.3873,
+1390.39
+]
+},
+{
+"fma": "FMA13376",
+"name": "Left pectoralis minor",
+"group": "muscular",
+"mesh": "FJ1456M",
+"members": [
+"FJ1456M"
+],
+"vol": 37.1236,
+"nf": 9468,
+"b": [
+69.7359,
+-173.047,
+1181.66,
+130.176,
+-80.3492,
+1326.67
+]
+},
+{
+"fma": "FMA72976",
+"name": "Left occipital lobe",
+"group": "nervous",
+"mesh": "FJ1791",
+"members": [
+"FJ1791"
+],
+"vol": 36.8886,
+"nf": 4390,
+"b": [
+-0.0504,
+-52.9859,
+1517.5201,
+43.6646,
+10.5644,
+1571.6746
+]
+},
+{
+"fma": "FMA52739",
+"name": "Left temporal bone",
+"group": "skeletal",
+"mesh": "FJ3281",
+"members": [
+"FJ3281"
+],
+"vol": 36.8576,
+"nf": 4936,
+"b": [
+11.6242,
+-133.567,
+1475.48,
+72.5853,
+-35.0704,
+1551.46
+]
+},
+{
+"fma": "FMA23467",
+"name": "Right ulna",
+"group": "skeletal",
+"mesh": "FJ3391",
+"members": [
+"FJ3391"
+],
+"vol": 36.6679,
+"nf": 834,
+"b": [
+-247.179,
+-123.494,
+805.173,
+-196.881,
+-44.7992,
+1052.45
+]
+},
+{
+"fma": "FMA72975",
+"name": "Right occipital lobe",
+"group": "nervous",
+"mesh": "FJ1792",
+"members": [
+"FJ1792"
+],
+"vol": 36.6009,
+"nf": 4564,
+"b": [
+-45.0077,
+-52.9908,
+1517.5002,
+-1.2777,
+10.5595,
+1571.5553
+]
+},
+{
+"fma": "FMA10037",
+"name": "Tenth thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3154",
+"members": [
+"FJ3154"
+],
+"vol": 36.282,
+"nf": 2790,
+"b": [
+-33.6568,
+-84.0578,
+1099.77,
+32.2452,
+-7.8225,
+1157.13
+]
+},
+{
+"fma": "FMA32552",
+"name": "Left teres major",
+"group": "muscular",
+"mesh": "FJ1507M",
+"members": [
+"FJ1507M"
+],
+"vol": 36.274,
+"nf": 1042,
+"b": [
+86.1425,
+-79.5569,
+1189.65,
+172.209,
+1.5557,
+1285.35
+]
+},
+{
+"fma": "FMA7486",
+"name": "Manubrium",
+"group": "skeletal",
+"mesh": "FJ3290",
+"members": [
+"FJ3290"
+],
+"vol": 35.9176,
+"nf": 2546,
+"b": [
+-27.4497,
+-178.588,
+1280.27,
+27.4497,
+-130.801,
+1325.25
+]
+},
+{
+"fma": "FMA3768",
+"name": "Arch of aorta",
+"group": "cardiovascular",
+"mesh": "FJ3411",
+"members": [
+"FJ3411"
+],
+"vol": 35.9024,
+"nf": 670,
+"b": [
+-6.8305,
+-137.163,
+1281.9,
+34.8378,
+-49.8449,
+1317.09
+]
+},
+{
+"fma": "FMA50872",
+"name": "Right pulmonary artery",
+"group": "cardiovascular",
+"mesh": "FJ3019",
+"members": [
+"FJ3019"
+],
+"vol": 35.0164,
+"nf": 678,
+"b": [
+-58.9455,
+-131.2,
+1224.4,
+36.938,
+-62.9648,
+1294.01
+]
+},
+{
+"fma": "FMA16983",
+"name": "Distal part of jejunum",
+"group": "digestive",
+"mesh": "FJ2621",
+"members": [
+"FJ2621",
+"FJ2616",
+"FJ2612",
+"FJ2611",
+"FJ2619",
+"FJ2618",
+"FJ2614",
+"FJ2620",
+"FJ2613",
+"FJ2615"
+],
+"vol": 179.4546,
+"nf": 2856,
+"b": [
+-87.0539,
+-183.266,
+914.0,
+46.0163,
+-117.49,
+1016.76
+]
+},
+{
+"fma": "FMA54640",
+"name": "Tongue",
+"group": "digestive",
+"mesh": "FJ2761",
+"members": [
+"FJ2761"
+],
+"vol": 34.4407,
+"nf": 524,
+"b": [
+-19.9706,
+-169.904,
+1430.96,
+18.8003,
+-110.473,
+1467.32
+]
+},
+{
+"fma": "FMA32544",
+"name": "Right supraspinatus",
+"group": "muscular",
+"mesh": "FJ1506",
+"members": [
+"FJ1506"
+],
+"vol": 33.649,
+"nf": 878,
+"b": [
+-188.6518,
+-91.9013,
+1307.3385,
+-63.876,
+-12.9613,
+1342.7391
+]
+},
+{
+"fma": "FMA50873",
+"name": "Left pulmonary artery",
+"group": "cardiovascular",
+"mesh": "FJ2924",
+"members": [
+"FJ2924"
+],
+"vol": 33.6098,
+"nf": 5450,
+"b": [
+14.7515,
+-136.595,
+1226.21,
+79.084,
+-58.0499,
+1294.0501
+]
+},
+{
+"fma": "FMA10951",
+"name": "Inferior vena cava",
+"group": "cardiovascular",
+"mesh": "FJ3441",
+"members": [
+"FJ3441",
+"FJ3659"
+],
+"vol": 65.0249,
+"nf": 3080,
+"b": [
+-26.8256,
+-128.79,
+950.892,
+-2.0585,
+-103.552,
+1190.53
+]
+},
+{
+"fma": "FMA32545",
+"name": "Left supraspinatus",
+"group": "muscular",
+"mesh": "FJ1506M",
+"members": [
+"FJ1506M"
+],
+"vol": 33.3049,
+"nf": 878,
+"b": [
+63.876,
+-91.9013,
+1307.34,
+188.443,
+-12.9613,
+1342.37
+]
+},
+{
+"fma": "FMA70250",
+"name": "Left femoral artery",
+"group": "cardiovascular",
+"mesh": "FJ2074",
+"members": [
+"FJ2074"
+],
+"vol": 33.0522,
+"nf": 740,
+"b": [
+37.7403,
+-143.0963,
+470.3529,
+66.2975,
+-85.345,
+830.4714
+]
+},
+{
+"fma": "FMA70249",
+"name": "Right femoral artery",
+"group": "cardiovascular",
+"mesh": "FJ2143",
+"members": [
+"FJ2143"
+],
+"vol": 32.9325,
+"nf": 752,
+"b": [
+-66.2527,
+-143.0529,
+470.3364,
+-37.6387,
+-85.398,
+830.3253
+]
+},
+{
+"fma": "FMA22560",
+"name": "Right plantaris",
+"group": "muscular",
+"mesh": "FJ1429",
+"members": [
+"FJ1429"
+],
+"vol": 32.849,
+"nf": 2512,
+"b": [
+-100.7708,
+-98.9466,
+-53.2712,
+-38.9754,
+-35.4788,
+455.9098
+]
+},
+{
+"fma": "FMA72672",
+"name": "Left superior parietal lobule",
+"group": "nervous",
+"mesh": "FJ1835",
+"members": [
+"FJ1835"
+],
+"vol": 32.8059,
+"nf": 5364,
+"b": [
+0.0541,
+-50.2767,
+1549.5862,
+36.4204,
+6.6056,
+1617.1687
+]
+},
+{
+"fma": "FMA32553",
+"name": "Right teres minor",
+"group": "muscular",
+"mesh": "FJ1508",
+"members": [
+"FJ1508"
+],
+"vol": 32.7797,
+"nf": 506,
+"b": [
+-190.8236,
+-80.3424,
+1220.5625,
+-105.4089,
+-12.2812,
+1316.9154
+]
+},
+{
+"fma": "FMA72671",
+"name": "Right superior parietal lobule",
+"group": "nervous",
+"mesh": "FJ1836",
+"members": [
+"FJ1836"
+],
+"vol": 32.7789,
+"nf": 5640,
+"b": [
+-37.8674,
+-50.2866,
+1549.5862,
+-1.3918,
+6.9037,
+1617.2582
+]
+},
+{
+"fma": "FMA22561",
+"name": "Left plantaris",
+"group": "muscular",
+"mesh": "FJ1429M",
+"members": [
+"FJ1429M"
+],
+"vol": 32.4504,
+"nf": 2512,
+"b": [
+39.0826,
+-98.8779,
+-53.2398,
+100.568,
+-35.582,
+455.896
+]
+},
+{
+"fma": "FMA32554",
+"name": "Left teres minor",
+"group": "muscular",
+"mesh": "FJ1508M",
+"members": [
+"FJ1508M"
+],
+"vol": 32.1824,
+"nf": 506,
+"b": [
+105.409,
+-80.3106,
+1220.5601,
+190.555,
+-12.4062,
+1316.92
+]
+},
+{
+"fma": "FMA10014",
+"name": "Ninth thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3175",
+"members": [
+"FJ3175"
+],
+"vol": 31.9777,
+"nf": 2586,
+"b": [
+-34.3948,
+-77.6529,
+1126.63,
+32.998,
+-6.1561,
+1184.84
+]
+},
+{
+"fma": "FMA8229",
+"name": "Right seventh rib",
+"group": "skeletal",
+"mesh": "FJ3346",
+"members": [
+"FJ3346"
+],
+"vol": 31.8704,
+"nf": 10032,
+"b": [
+-137.085,
+-180.203,
+1105.1899,
+-13.6897,
+-4.4869,
+1240.27
+]
+},
+{
+"fma": "FMA8256",
+"name": "Left seventh rib",
+"group": "skeletal",
+"mesh": "FJ3234",
+"members": [
+"FJ3234"
+],
+"vol": 31.8623,
+"nf": 10032,
+"b": [
+12.3825,
+-180.208,
+1105.1899,
+135.778,
+-4.4979,
+1240.25
+]
+},
+{
+"fma": "FMA8202",
+"name": "Left sixth rib",
+"group": "skeletal",
+"mesh": "FJ3233",
+"members": [
+"FJ3233"
+],
+"vol": 31.3154,
+"nf": 10264,
+"b": [
+12.7754,
+-193.495,
+1137.9,
+133.054,
+-3.6444,
+1266.83
+]
+},
+{
+"fma": "FMA8175",
+"name": "Right sixth rib",
+"group": "skeletal",
+"mesh": "FJ3344",
+"members": [
+"FJ3344"
+],
+"vol": 31.2673,
+"nf": 10246,
+"b": [
+-134.349,
+-193.505,
+1137.91,
+-14.8373,
+-3.6414,
+1265.7
+]
+},
+{
+"fma": "FMA8066",
+"name": "Right fifth rib",
+"group": "skeletal",
+"mesh": "FJ3342",
+"members": [
+"FJ3342"
+],
+"vol": 29.9546,
+"nf": 9710,
+"b": [
+-127.079,
+-197.651,
+1172.16,
+-15.3142,
+-12.7276,
+1291.32
+]
+},
+{
+"fma": "FMA8093",
+"name": "Left fifth rib",
+"group": "skeletal",
+"mesh": "FJ3232",
+"members": [
+"FJ3232"
+],
+"vol": 29.952,
+"nf": 9710,
+"b": [
+14.0045,
+-197.688,
+1172.17,
+125.768,
+-12.7227,
+1291.32
+]
+},
+{
+"fma": "FMA38502",
+"name": "Left extensor digitorum",
+"group": "muscular",
+"mesh": "FJ1492M",
+"members": [
+"FJ1492M"
+],
+"vol": 29.8415,
+"nf": 4294,
+"b": [
+222.477,
+-162.529,
+677.981,
+305.054,
+-45.3127,
+1059.96
+]
+},
+{
+"fma": "FMA21188",
+"name": "Right femoral vein",
+"group": "cardiovascular",
+"mesh": "FJ2144",
+"members": [
+"FJ2144"
+],
+"vol": 29.2571,
+"nf": 658,
+"b": [
+-73.9177,
+-154.8336,
+483.492,
+-31.8739,
+-83.9367,
+806.903
+]
+},
+{
+"fma": "FMA22340",
+"name": "Right piriformis",
+"group": "muscular",
+"mesh": "FJ1428",
+"members": [
+"FJ1428"
+],
+"vol": 29.2334,
+"nf": 1092,
+"b": [
+-137.06,
+-72.0186,
+805.8499,
+-25.4805,
+-12.0822,
+872.403
+]
+},
+{
+"fma": "FMA21189",
+"name": "Left femoral vein",
+"group": "cardiovascular",
+"mesh": "FJ2102",
+"members": [
+"FJ2102"
+],
+"vol": 29.2232,
+"nf": 658,
+"b": [
+31.7386,
+-154.9102,
+483.492,
+73.9901,
+-83.8602,
+806.9357
+]
+},
+{
+"fma": "FMA22341",
+"name": "Left piriformis",
+"group": "muscular",
+"mesh": "FJ1428M",
+"members": [
+"FJ1428M"
+],
+"vol": 29.1933,
+"nf": 1092,
+"b": [
+25.4805,
+-72.0186,
+806.056,
+137.06,
+-12.0822,
+872.403
+]
+},
+{
+"fma": "FMA24482",
+"name": "Right talus",
+"group": "skeletal",
+"mesh": "FJ3385",
+"members": [
+"FJ3385"
+],
+"vol": 29.1489,
+"nf": 1380,
+"b": [
+-90.1136,
+-105.569,
+-31.1561,
+-49.6273,
+-48.754,
+3.1109
+]
+},
+{
+"fma": "FMA38501",
+"name": "Right extensor digitorum",
+"group": "muscular",
+"mesh": "FJ1492",
+"members": [
+"FJ1492"
+],
+"vol": 29.1177,
+"nf": 4294,
+"b": [
+-305.054,
+-162.5285,
+677.9808,
+-222.4578,
+-45.2683,
+1059.9575
+]
+},
+{
+"fma": "FMA24483",
+"name": "Left talus",
+"group": "skeletal",
+"mesh": "FJ3280",
+"members": [
+"FJ3280"
+],
+"vol": 29.1104,
+"nf": 1356,
+"b": [
+49.6354,
+-105.677,
+-31.3056,
+90.1784,
+-48.814,
+3.0981
+]
+},
+{
+"fma": "FMA9991",
+"name": "Eighth thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3174",
+"members": [
+"FJ3174"
+],
+"vol": 27.7706,
+"nf": 2424,
+"b": [
+-33.6594,
+-72.0276,
+1153.75,
+32.1527,
+-0.9318,
+1213.0501
+]
+},
+{
+"fma": "FMA9968",
+"name": "Seventh thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3173",
+"members": [
+"FJ3173"
+],
+"vol": 27.7271,
+"nf": 2574,
+"b": [
+-37.2263,
+-66.9792,
+1179.3001,
+36.3206,
+-0.6715,
+1241.8001
+]
+},
+{
+"fma": "FMA22591",
+"name": "Right popliteus",
+"group": "muscular",
+"mesh": "FJ1430",
+"members": [
+"FJ1430"
+],
+"vol": 26.8715,
+"nf": 858,
+"b": [
+-109.6787,
+-93.3228,
+261.9221,
+-56.4548,
+-47.2496,
+406.6544
+]
+},
+{
+"fma": "FMA13322",
+"name": "Right clavicle",
+"group": "skeletal",
+"mesh": "FJ3362",
+"members": [
+"FJ3362"
+],
+"vol": 26.8414,
+"nf": 1146,
+"b": [
+-145.277,
+-146.948,
+1308.62,
+-9.6616,
+-54.4125,
+1355.4399
+]
+},
+{
+"fma": "FMA13323",
+"name": "Left clavicle",
+"group": "skeletal",
+"mesh": "FJ3237",
+"members": [
+"FJ3237"
+],
+"vol": 26.8125,
+"nf": 1176,
+"b": [
+8.3787,
+-147.078,
+1308.53,
+143.942,
+-54.3875,
+1355.1801
+]
+},
+{
+"fma": "FMA16981",
+"name": "Proximal part of jejunum",
+"group": "digestive",
+"mesh": "FJ2623",
+"members": [
+"FJ2623",
+"FJ2626",
+"FJ2606",
+"FJ2627",
+"FJ2625",
+"FJ2624",
+"FJ2622",
+"FJ2617"
+],
+"vol": 104.6605,
+"nf": 1944,
+"b": [
+8.669,
+-183.429,
+943.297,
+99.8323,
+-124.421,
+1023.65
+]
+},
+{
+"fma": "FMA22592",
+"name": "Left popliteus",
+"group": "muscular",
+"mesh": "FJ1430M",
+"members": [
+"FJ1430M"
+],
+"vol": 26.5109,
+"nf": 858,
+"b": [
+56.6275,
+-93.2612,
+261.922,
+109.488,
+-47.5807,
+406.611
+]
+},
+{
+"fma": "FMA38617",
+"name": "Humeral head of right flexor carpi ulnaris",
+"group": "muscular",
+"mesh": "FJ1473",
+"members": [
+"FJ1473"
+],
+"vol": 26.0512,
+"nf": 2656,
+"b": [
+-246.4524,
+-136.574,
+781.5544,
+-177.7404,
+-61.0716,
+1048.3665
+]
+},
+{
+"fma": "FMA22728",
+"name": "Right splenius capitis",
+"group": "muscular",
+"mesh": "FJ1545",
+"members": [
+"FJ1545"
+],
+"vol": 26.0422,
+"nf": 7808,
+"b": [
+-60.8389,
+-72.0567,
+1285.3411,
+2.5892,
+2.1126,
+1499.0533
+]
+},
+{
+"fma": "FMA22729",
+"name": "Left splenius capitis",
+"group": "muscular",
+"mesh": "FJ1545M",
+"members": [
+"FJ1545M"
+],
+"vol": 25.9358,
+"nf": 7808,
+"b": [
+-2.5878,
+-72.0167,
+1285.35,
+60.8389,
+2.0678,
+1499.0501
+]
+},
+{
+"fma": "FMA38618",
+"name": "Humeral head of left flexor carpi ulnaris",
+"group": "muscular",
+"mesh": "FJ1473M",
+"members": [
+"FJ1473M"
+],
+"vol": 25.7323,
+"nf": 2656,
+"b": [
+177.829,
+-136.574,
+781.554,
+246.452,
+-61.1693,
+1048.34
+]
+},
+{
+"fma": "FMA7394",
+"name": "Trachea",
+"group": "respiratory",
+"mesh": "FJ2541",
+"members": [
+"FJ2541"
+],
+"vol": 25.6067,
+"nf": 4996,
+"b": [
+-13.1241,
+-110.131,
+1285.09,
+12.8145,
+-77.366,
+1395.4399
+]
+},
+{
+"fma": "FMA86464",
+"name": "Corpus callosum",
+"group": "nervous",
+"mesh": "FJ1742",
+"members": [
+"FJ1742"
+],
+"vol": 25.5203,
+"nf": 30232,
+"b": [
+-26.5708,
+-131.0798,
+1544.3877,
+25.2665,
+-39.4163,
+1583.2798
+]
+},
+{
+"fma": "FMA22742",
+"name": "Right iliocostalis thoracis",
+"group": "muscular",
+"mesh": "FJ1528",
+"members": [
+"FJ1528"
+],
+"vol": 25.4954,
+"nf": 8386,
+"b": [
+-92.016,
+-75.3633,
+1056.623,
+-41.7962,
+0.7068,
+1361.0127
+]
+},
+{
+"fma": "FMA72666",
+"name": "Left postcentral gyrus",
+"group": "nervous",
+"mesh": "FJ1797",
+"members": [
+"FJ1797"
+],
+"vol": 25.4716,
+"nf": 3604,
+"b": [
+0.4077,
+-87.9744,
+1563.8447,
+67.2597,
+-24.2402,
+1623.7877
+]
+},
+{
+"fma": "FMA22743",
+"name": "Left iliocostalis thoracis",
+"group": "muscular",
+"mesh": "FJ1528M",
+"members": [
+"FJ1528M"
+],
+"vol": 25.2899,
+"nf": 8386,
+"b": [
+41.8522,
+-75.3633,
+1056.62,
+92.016,
+0.6964,
+1361.01
+]
+},
+{
+"fma": "FMA38495",
+"name": "Right extensor carpi radialis longus",
+"group": "muscular",
+"mesh": "FJ1490",
+"members": [
+"FJ1490"
+],
+"vol": 25.2812,
+"nf": 2474,
+"b": [
+-277.863,
+-120.9785,
+779.1439,
+-220.0681,
+-52.9625,
+1101.6099
+]
+},
+{
+"fma": "FMA72665",
+"name": "Right postcentral gyrus",
+"group": "nervous",
+"mesh": "FJ1798",
+"members": [
+"FJ1798"
+],
+"vol": 25.2611,
+"nf": 3604,
+"b": [
+-68.4865,
+-87.8651,
+1563.9491,
+-1.6867,
+-24.2303,
+1623.8125
+]
+},
+{
+"fma": "FMA45874",
+"name": "Abdominal part of right pectoralis major",
+"group": "muscular",
+"mesh": "FJ1446",
+"members": [
+"FJ1446"
+],
+"vol": 25.1046,
+"nf": 1536,
+"b": [
+-180.8963,
+-213.7461,
+1104.7821,
+-48.0,
+-81.6289,
+1277.9364
+]
+},
+{
+"fma": "FMA45875",
+"name": "Abdominal part of left pectoralis major",
+"group": "muscular",
+"mesh": "FJ1446M",
+"members": [
+"FJ1446M"
+],
+"vol": 25.0447,
+"nf": 1536,
+"b": [
+48.0,
+-213.628,
+1104.78,
+180.896,
+-81.7564,
+1277.9399
+]
+},
+{
+"fma": "FMA8148",
+"name": "Left fourth rib",
+"group": "skeletal",
+"mesh": "FJ3231",
+"members": [
+"FJ3231"
+],
+"vol": 24.8144,
+"nf": 8850,
+"b": [
+12.9057,
+-192.195,
+1211.1,
+116.281,
+-23.1919,
+1315.35
+]
+},
+{
+"fma": "FMA7957",
+"name": "Right fourth rib",
+"group": "skeletal",
+"mesh": "FJ3340",
+"members": [
+"FJ3340"
+],
+"vol": 24.7752,
+"nf": 8832,
+"b": [
+-117.593,
+-192.192,
+1211.1,
+-15.0119,
+-23.1945,
+1315.35
+]
+},
+{
+"fma": "FMA53650",
+"name": "Left maxilla",
+"group": "skeletal",
+"mesh": "FJ3269",
+"members": [
+"FJ3269"
+],
+"vol": 24.7645,
+"nf": 5198,
+"b": [
+-3.0679,
+-182.88,
+1463.99,
+45.7952,
+-126.814,
+1533.29
+]
+},
+{
+"fma": "FMA38496",
+"name": "Left extensor carpi radialis longus",
+"group": "muscular",
+"mesh": "FJ1490M",
+"members": [
+"FJ1490M"
+],
+"vol": 24.6255,
+"nf": 2474,
+"b": [
+220.068,
+-120.979,
+779.144,
+277.863,
+-53.2059,
+1101.61
+]
+},
+{
+"fma": "FMA8310",
+"name": "Left eighth rib",
+"group": "skeletal",
+"mesh": "FJ3235",
+"members": [
+"FJ3235"
+],
+"vol": 24.0261,
+"nf": 8336,
+"b": [
+12.3704,
+-162.675,
+1074.65,
+131.638,
+-4.5696,
+1211.32
+]
+},
+{
+"fma": "FMA8283",
+"name": "Right eighth rib",
+"group": "skeletal",
+"mesh": "FJ3347",
+"members": [
+"FJ3347"
+],
+"vol": 24.0261,
+"nf": 8336,
+"b": [
+-132.968,
+-162.678,
+1074.66,
+-13.6765,
+-4.5645,
+1211.33
+]
+},
+{
+"fma": "FMA72669",
+"name": "Right angular gyrus",
+"group": "nervous",
+"mesh": "FJ1733",
+"members": [
+"FJ1733"
+],
+"vol": 23.997,
+"nf": 3554,
+"b": [
+-66.004,
+-44.8683,
+1539.3264,
+-23.0591,
+1.2566,
+1602.842
+]
+},
+{
+"fma": "FMA72662",
+"name": "Left precentral gyrus",
+"group": "nervous",
+"mesh": "FJ1800",
+"members": [
+"FJ1800"
+],
+"vol": 23.856,
+"nf": 4042,
+"b": [
+0.3817,
+-104.9231,
+1560.5958,
+62.973,
+-39.2412,
+1626.8839
+]
+},
+{
+"fma": "FMA72661",
+"name": "Right precentral gyrus",
+"group": "nervous",
+"mesh": "FJ1801",
+"members": [
+"FJ1801"
+],
+"vol": 23.8297,
+"nf": 4042,
+"b": [
+-64.2965,
+-104.8535,
+1560.5262,
+-1.5661,
+-39.3182,
+1626.7845
+]
+},
+{
+"fma": "FMA72670",
+"name": "Left angular gyrus",
+"group": "nervous",
+"mesh": "FJ1732",
+"members": [
+"FJ1732"
+],
+"vol": 23.8195,
+"nf": 3588,
+"b": [
+21.8485,
+-44.7491,
+1539.2568,
+64.7437,
+1.2616,
+1602.8221
+]
+},
+{
+"fma": "FMA9945",
+"name": "Sixth thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3171",
+"members": [
+"FJ3171"
+],
+"vol": 23.5493,
+"nf": 2248,
+"b": [
+-36.4227,
+-65.2209,
+1209.38,
+35.0339,
+-1.1924,
+1269.08
+]
+},
+{
+"fma": "FMA53649",
+"name": "Right maxilla",
+"group": "skeletal",
+"mesh": "FJ3375",
+"members": [
+"FJ3375"
+],
+"vol": 23.3476,
+"nf": 5324,
+"b": [
+-47.6107,
+-184.029,
+1463.99,
+-0.251,
+-129.374,
+1533.35
+]
+},
+{
+"fma": "FMA16982",
+"name": "Middle part of jejunum",
+"group": "digestive",
+"mesh": "FJ2610",
+"members": [
+"FJ2610",
+"FJ2628",
+"FJ2608",
+"FJ2607",
+"FJ2609"
+],
+"vol": 83.4099,
+"nf": 1226,
+"b": [
+18.9091,
+-179.273,
+909.207,
+106.621,
+-129.096,
+977.201
+]
+},
+{
+"fma": "FMA72657",
+"name": "Right inferior frontal gyrus",
+"group": "nervous",
+"mesh": "FJ1745",
+"members": [
+"FJ1745"
+],
+"vol": 22.3037,
+"nf": 3292,
+"b": [
+-62.5071,
+-153.1329,
+1546.3263,
+-27.1942,
+-89.5925,
+1607.2979
+]
+},
+{
+"fma": "FMA72658",
+"name": "Left inferior frontal gyrus",
+"group": "nervous",
+"mesh": "FJ1744",
+"members": [
+"FJ1744"
+],
+"vol": 22.2505,
+"nf": 3290,
+"b": [
+25.9019,
+-153.1031,
+1546.376,
+61.2198,
+-89.6124,
+1607.2432
+]
+},
+{
+"fma": "FMA38460",
+"name": "Right flexor carpi radialis",
+"group": "muscular",
+"mesh": "FJ1496",
+"members": [
+"FJ1496"
+],
+"vol": 21.9621,
+"nf": 1148,
+"b": [
+-272.1109,
+-136.5136,
+780.6971,
+-184.3599,
+-70.8677,
+1057.479
+]
+},
+{
+"fma": "FMA258847",
+"name": "Right calcaneal tendon",
+"group": "muscular",
+"mesh": "FJ1405",
+"members": [
+"FJ1405"
+],
+"vol": 21.7727,
+"nf": 3882,
+"b": [
+-97.7132,
+-55.2824,
+-56.1546,
+-40.8228,
+-24.6524,
+157.8225
+]
+},
+{
+"fma": "FMA264844",
+"name": "Left calcaneal tendon",
+"group": "muscular",
+"mesh": "FJ1405M",
+"members": [
+"FJ1405M"
+],
+"vol": 21.5709,
+"nf": 3882,
+"b": [
+40.8228,
+-55.2824,
+-56.1546,
+97.7132,
+-24.6621,
+157.823
+]
+},
+{
+"fma": "FMA72686",
+"name": "Left middle temporal gyrus",
+"group": "nervous",
+"mesh": "FJ1789",
+"members": [
+"FJ1789"
+],
+"vol": 21.3679,
+"nf": 2710,
+"b": [
+33.0962,
+-125.203,
+1522.0928,
+68.9905,
+-13.8534,
+1556.1089
+]
+},
+{
+"fma": "FMA9922",
+"name": "Fifth thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3169",
+"members": [
+"FJ3169"
+],
+"vol": 21.3119,
+"nf": 2280,
+"b": [
+-36.1515,
+-66.009,
+1239.77,
+34.8897,
+0.0186,
+1297.27
+]
+},
+{
+"fma": "FMA72655",
+"name": "Right middle frontal gyrus",
+"group": "nervous",
+"mesh": "FJ1788",
+"members": [
+"FJ1788"
+],
+"vol": 21.1823,
+"nf": 3326,
+"b": [
+-50.5784,
+-159.3237,
+1560.3416,
+-15.8319,
+-73.7122,
+1622.4708
+]
+},
+{
+"fma": "FMA3736",
+"name": "Ascending aorta",
+"group": "cardiovascular",
+"mesh": "FJ3413",
+"members": [
+"FJ3413"
+],
+"vol": 21.1578,
+"nf": 396,
+"b": [
+-6.8222,
+-137.439,
+1234.0601,
+28.943,
+-106.662,
+1281.9
+]
+},
+{
+"fma": "FMA72685",
+"name": "Right middle temporal gyrus",
+"group": "nervous",
+"mesh": "FJ1790",
+"members": [
+"FJ1790"
+],
+"vol": 21.1168,
+"nf": 2754,
+"b": [
+-70.0426,
+-125.1931,
+1522.2667,
+-34.3645,
+-13.908,
+1555.7014
+]
+},
+{
+"fma": "FMA37665",
+"name": "Right coracobrachialis",
+"group": "muscular",
+"mesh": "FJ1488",
+"members": [
+"FJ1488"
+],
+"vol": 21.0543,
+"nf": 444,
+"b": [
+-189.4263,
+-106.175,
+1170.126,
+-130.1507,
+-66.7806,
+1327.874
+]
+},
+{
+"fma": "FMA72656",
+"name": "Left middle frontal gyrus",
+"group": "nervous",
+"mesh": "FJ1787",
+"members": [
+"FJ1787"
+],
+"vol": 21.0068,
+"nf": 3416,
+"b": [
+14.4923,
+-159.3287,
+1560.2472,
+49.2537,
+-73.9258,
+1622.5354
+]
+},
+{
+"fma": "FMA8391",
+"name": "Left ninth rib",
+"group": "skeletal",
+"mesh": "FJ3236",
+"members": [
+"FJ3236"
+],
+"vol": 21.0065,
+"nf": 7576,
+"b": [
+14.5582,
+-135.602,
+1050.09,
+127.783,
+-7.5277,
+1185.36
+]
+},
+{
+"fma": "FMA8364",
+"name": "Right ninth rib",
+"group": "skeletal",
+"mesh": "FJ3348",
+"members": [
+"FJ3348"
+],
+"vol": 21.0024,
+"nf": 7576,
+"b": [
+-129.098,
+-135.632,
+1050.09,
+-15.8646,
+-7.5291,
+1185.37
+]
+},
+{
+"fma": "FMA38461",
+"name": "Left flexor carpi radialis",
+"group": "muscular",
+"mesh": "FJ1496M",
+"members": [
+"FJ1496M"
+],
+"vol": 20.9862,
+"nf": 1148,
+"b": [
+184.36,
+-136.407,
+780.697,
+272.111,
+-70.8677,
+1057.48
+]
+},
+{
+"fma": "FMA72687",
+"name": "Right inferior temporal gyrus",
+"group": "nervous",
+"mesh": "FJ1747",
+"members": [
+"FJ1747"
+],
+"vol": 20.5431,
+"nf": 2768,
+"b": [
+-61.4155,
+-122.5885,
+1513.2878,
+-18.0979,
+-26.3835,
+1542.8718
+]
+},
+{
+"fma": "FMA13381",
+"name": "Right rhomboid major",
+"group": "muscular",
+"mesh": "FJ1536",
+"members": [
+"FJ1536"
+],
+"vol": 20.4365,
+"nf": 7202,
+"b": [
+-89.5036,
+-22.0981,
+1188.1918,
+0.8199,
+6.0922,
+1361.6567
+]
+},
+{
+"fma": "FMA13382",
+"name": "Left rhomboid major",
+"group": "muscular",
+"mesh": "FJ1536M",
+"members": [
+"FJ1536M"
+],
+"vol": 20.3553,
+"nf": 7202,
+"b": [
+-0.7768,
+-22.0981,
+1188.1899,
+89.5036,
+6.0922,
+1361.66
+]
+},
+{
+"fma": "FMA38619",
+"name": "Ulnar head of right flexor carpi ulnaris",
+"group": "muscular",
+"mesh": "FJ1518",
+"members": [
+"FJ1518"
+],
+"vol": 20.323,
+"nf": 1538,
+"b": [
+-229.5141,
+-116.2021,
+830.476,
+-189.2927,
+-47.3981,
+1043.3909
+]
+},
+{
+"fma": "FMA37666",
+"name": "Left coracobrachialis",
+"group": "muscular",
+"mesh": "FJ1488M",
+"members": [
+"FJ1488M"
+],
+"vol": 20.3181,
+"nf": 444,
+"b": [
+130.151,
+-106.175,
+1170.13,
+189.426,
+-66.8605,
+1327.87
+]
+},
+{
+"fma": "FMA72688",
+"name": "Left inferior temporal gyrus",
+"group": "nervous",
+"mesh": "FJ1746",
+"members": [
+"FJ1746"
+],
+"vol": 20.2032,
+"nf": 2732,
+"b": [
+16.8374,
+-122.6133,
+1513.2432,
+60.6468,
+-26.4034,
+1542.8619
+]
+},
+{
+"fma": "FMA38620",
+"name": "Ulnar head of left flexor carpi ulnaris",
+"group": "muscular",
+"mesh": "FJ1518M",
+"members": [
+"FJ1518M"
+],
+"vol": 20.1196,
+"nf": 1538,
+"b": [
+189.38,
+-116.202,
+830.476,
+229.514,
+-47.3981,
+1043.36
+]
+},
+{
+"fma": "FMA13403",
+"name": "Right serratus posterior superior",
+"group": "muscular",
+"mesh": "FJ1542",
+"members": [
+"FJ1542"
+],
+"vol": 20.0262,
+"nf": 9066,
+"b": [
+-103.1411,
+-73.6913,
+1254.3728,
+0.7037,
+-8.9546,
+1385.5251
+]
+},
+{
+"fma": "FMA38499",
+"name": "Left extensor carpi radialis brevis",
+"group": "muscular",
+"mesh": "FJ1489M",
+"members": [
+"FJ1489M"
+],
+"vol": 20.0155,
+"nf": 2098,
+"b": [
+228.364,
+-115.743,
+776.055,
+272.638,
+-50.2609,
+1078.71
+]
+},
+{
+"fma": "FMA13404",
+"name": "Left serratus posterior superior",
+"group": "muscular",
+"mesh": "FJ1542M",
+"members": [
+"FJ1542M"
+],
+"vol": 19.839,
+"nf": 9066,
+"b": [
+-0.7037,
+-73.6913,
+1254.37,
+103.141,
+-8.9894,
+1385.49
+]
+},
+{
+"fma": "FMA38498",
+"name": "Right extensor carpi radialis brevis",
+"group": "muscular",
+"mesh": "FJ1489",
+"members": [
+"FJ1489"
+],
+"vol": 19.773,
+"nf": 2098,
+"b": [
+-272.7311,
+-115.7807,
+776.042,
+-228.3637,
+-50.1629,
+1078.7104
+]
+},
+{
+"fma": "FMA8612",
+"name": "Pulmonary trunk",
+"group": "cardiovascular",
+"mesh": "FJ2966",
+"members": [
+"FJ2966"
+],
+"vol": 19.3503,
+"nf": 1302,
+"b": [
+11.2747,
+-158.864,
+1256.5,
+42.075,
+-116.516,
+1293.61
+]
+},
+{
+"fma": "FMA14966",
+"name": "Distal part of ileum",
+"group": "digestive",
+"mesh": "FJ2589",
+"members": [
+"FJ2589",
+"FJ2588",
+"FJ2587",
+"FJ2591",
+"FJ2592",
+"FJ2597",
+"FJ2598",
+"FJ2590",
+"FJ2595",
+"FJ2593",
+"FJ2594"
+],
+"vol": 129.8111,
+"nf": 2654,
+"b": [
+-79.9084,
+-162.835,
+805.29,
+56.6944,
+-119.97,
+885.464
+]
+},
+{
+"fma": "FMA9248",
+"name": "Fourth thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3166",
+"members": [
+"FJ3166"
+],
+"vol": 18.9942,
+"nf": 2066,
+"b": [
+-35.4617,
+-69.6049,
+1277.74,
+34.282,
+-0.1979,
+1321.41
+]
+},
+{
+"fma": "FMA9209",
+"name": "Third thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3163",
+"members": [
+"FJ3163"
+],
+"vol": 18.6273,
+"nf": 2038,
+"b": [
+-32.9661,
+-76.7363,
+1302.23,
+31.8409,
+-1.3601,
+1341.85
+]
+},
+{
+"fma": "FMA14964",
+"name": "Proximal part of ileum",
+"group": "digestive",
+"mesh": "FJ2574",
+"members": [
+"FJ2574",
+"FJ2605",
+"FJ2575",
+"FJ2600",
+"FJ2601",
+"FJ2602",
+"FJ2603",
+"FJ2596",
+"FJ2585",
+"FJ2604"
+],
+"vol": 120.73310000000001,
+"nf": 2728,
+"b": [
+-77.4416,
+-179.765,
+854.588,
+101.842,
+-122.856,
+952.636
+]
+},
+{
+"fma": "FMA22327",
+"name": "Left obturator externus",
+"group": "muscular",
+"mesh": "FJ1425M",
+"members": [
+"FJ1425M"
+],
+"vol": 18.2576,
+"nf": 784,
+"b": [
+24.4292,
+-109.507,
+767.38,
+128.389,
+-55.4672,
+796.614
+]
+},
+{
+"fma": "FMA8039",
+"name": "Left third rib",
+"group": "skeletal",
+"mesh": "FJ3230",
+"members": [
+"FJ3230"
+],
+"vol": 17.9061,
+"nf": 7254,
+"b": [
+12.7243,
+-179.257,
+1243.84,
+107.633,
+-36.8579,
+1335.98
+]
+},
+{
+"fma": "FMA7909",
+"name": "Right third rib",
+"group": "skeletal",
+"mesh": "FJ3338",
+"members": [
+"FJ3338"
+],
+"vol": 17.8959,
+"nf": 7254,
+"b": [
+-108.947,
+-179.268,
+1243.82,
+-14.024,
+-36.829,
+1335.97
+]
+},
+{
+"fma": "FMA22326",
+"name": "Right obturator externus",
+"group": "muscular",
+"mesh": "FJ1425",
+"members": [
+"FJ1425"
+],
+"vol": 17.7527,
+"nf": 784,
+"b": [
+-128.5302,
+-109.5075,
+767.1125,
+-24.4292,
+-55.3018,
+796.6144
+]
+},
+{
+"fma": "FMA8248",
+"name": "Right seventh costal cartilage",
+"group": "skeletal",
+"mesh": "FJ3345",
+"members": [
+"FJ3345"
+],
+"vol": 17.604,
+"nf": 2450,
+"b": [
+-109.909,
+-213.208,
+1102.5601,
+49.5653,
+-170.775,
+1186.45
+]
+},
+{
+"fma": "FMA8275",
+"name": "Left seventh costal cartilage",
+"group": "skeletal",
+"mesh": "FJ3255",
+"members": [
+"FJ3255"
+],
+"vol": 17.5591,
+"nf": 2314,
+"b": [
+3.329,
+-213.216,
+1102.58,
+108.457,
+-170.904,
+1186.41
+]
+},
+{
+"fma": "FMA19617",
+"name": "Corpus spongiosum of penis",
+"group": "reproductive",
+"mesh": "FJ3133",
+"members": [
+"FJ3133"
+],
+"vol": 17.5462,
+"nf": 576,
+"b": [
+-11.2803,
+-187.136,
+708.947,
+9.974,
+-75.0153,
+780.231
+]
+},
+{
+"fma": "FMA9187",
+"name": "Second thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3160",
+"members": [
+"FJ3160"
+],
+"vol": 17.5238,
+"nf": 1938,
+"b": [
+-35.9221,
+-82.6758,
+1326.59,
+34.5784,
+-12.1205,
+1360.36
+]
+},
+{
+"fma": "FMA14965",
+"name": "Middle part of ileum",
+"group": "digestive",
+"mesh": "FJ2578",
+"members": [
+"FJ2578",
+"FJ2580",
+"FJ2577",
+"FJ2579",
+"FJ2586",
+"FJ2582",
+"FJ2583",
+"FJ2581",
+"FJ2584",
+"FJ2576"
+],
+"vol": 132.3321,
+"nf": 2502,
+"b": [
+-61.0277,
+-174.753,
+837.147,
+82.0279,
+-133.025,
+906.352
+]
+},
+{
+"fma": "FMA22324",
+"name": "Right obturator internus",
+"group": "muscular",
+"mesh": "FJ1426",
+"members": [
+"FJ1426"
+],
+"vol": 17.151,
+"nf": 2466,
+"b": [
+-119.051,
+-107.0963,
+770.3734,
+-21.5333,
+-29.2266,
+827.5733
+]
+},
+{
+"fma": "FMA8472",
+"name": "Left tenth rib",
+"group": "skeletal",
+"mesh": "FJ3225",
+"members": [
+"FJ3225"
+],
+"vol": 17.0286,
+"nf": 6826,
+"b": [
+15.5623,
+-117.715,
+1022.96,
+122.349,
+-11.3545,
+1158.99
+]
+},
+{
+"fma": "FMA8445",
+"name": "Right tenth rib",
+"group": "skeletal",
+"mesh": "FJ3330",
+"members": [
+"FJ3330"
+],
+"vol": 17.0087,
+"nf": 6820,
+"b": [
+-123.648,
+-117.687,
+1022.98,
+-16.8729,
+-11.3593,
+1158.98
+]
+},
+{
+"fma": "FMA38464",
+"name": "Left palmaris longus",
+"group": "muscular",
+"mesh": "FJ1502M",
+"members": [
+"FJ1502M"
+],
+"vol": 16.8842,
+"nf": 4968,
+"b": [
+179.427,
+-149.692,
+733.007,
+290.62,
+-71.6094,
+1053.8001
+]
+},
+{
+"fma": "FMA22325",
+"name": "Left obturator internus",
+"group": "muscular",
+"mesh": "FJ1426M",
+"members": [
+"FJ1426M"
+],
+"vol": 16.8404,
+"nf": 2466,
+"b": [
+21.5333,
+-107.096,
+770.373,
+119.051,
+-29.3431,
+827.494
+]
+},
+{
+"fma": "FMA72667",
+"name": "Right supramarginal gyrus",
+"group": "nervous",
+"mesh": "FJ1842",
+"members": [
+"FJ1842"
+],
+"vol": 16.8205,
+"nf": 2314,
+"b": [
+-70.0248,
+-73.1544,
+1561.2153,
+-24.3272,
+-35.3223,
+1602.6597
+]
+},
+{
+"fma": "FMA7202",
+"name": "Gallbladder",
+"group": "digestive",
+"mesh": "FJ2817",
+"members": [
+"FJ2817"
+],
+"vol": 16.7138,
+"nf": 2396,
+"b": [
+-63.2817,
+-178.56,
+1051.07,
+-26.8404,
+-130.151,
+1091.48
+]
+},
+{
+"fma": "FMA72668",
+"name": "Left supramarginal gyrus",
+"group": "nervous",
+"mesh": "FJ1841",
+"members": [
+"FJ1841"
+],
+"vol": 16.6631,
+"nf": 2344,
+"b": [
+23.0896,
+-73.1494,
+1561.1458,
+68.9263,
+-35.3124,
+1602.9678
+]
+},
+{
+"fma": "FMA15572",
+"name": "Left ureter",
+"group": "urinary",
+"mesh": "FJ3144",
+"members": [
+"FJ3144"
+],
+"vol": 16.5966,
+"nf": 2062,
+"b": [
+23.2688,
+-119.751,
+818.039,
+79.3766,
+-61.611,
+1072.57
+]
+},
+{
+"fma": "FMA52740",
+"name": "Ethmoid",
+"group": "skeletal",
+"mesh": "FJ3199",
+"members": [
+"FJ3199"
+],
+"vol": 16.4796,
+"nf": 22276,
+"b": [
+-21.5099,
+-167.2,
+1497.28,
+20.2014,
+-119.816,
+1532.34
+]
+},
+{
+"fma": "FMA38517",
+"name": "Left abductor pollicis longus",
+"group": "muscular",
+"mesh": "FJ1484M",
+"members": [
+"FJ1484M"
+],
+"vol": 16.2543,
+"nf": 1874,
+"b": [
+227.545,
+-131.777,
+788.749,
+289.429,
+-70.0494,
+970.775
+]
+},
+{
+"fma": "FMA72805",
+"name": "Posterior part of left superior temporal gyrus",
+"group": "nervous",
+"mesh": "FJ1839",
+"members": [
+"FJ1839"
+],
+"vol": 16.1821,
+"nf": 2264,
+"b": [
+37.9501,
+-95.6323,
+1533.849,
+69.8246,
+-21.752,
+1573.0177
+]
+},
+{
+"fma": "FMA16037",
+"name": "Intervertebral disk of fifth lumbar vertebra",
+"group": "skeletal",
+"mesh": "FJ3217",
+"members": [
+"FJ3217"
+],
+"vol": 16.1668,
+"nf": 3498,
+"b": [
+-24.355,
+-91.0785,
+894.826,
+22.9925,
+-53.946,
+923.771
+]
+},
+{
+"fma": "FMA72804",
+"name": "Posterior part of right superior temporal gyrus",
+"group": "nervous",
+"mesh": "FJ1840",
+"members": [
+"FJ1840"
+],
+"vol": 16.1468,
+"nf": 2264,
+"b": [
+-71.3028,
+-95.677,
+1533.8938,
+-39.2444,
+-21.6576,
+1572.978
+]
+},
+{
+"fma": "FMA68418",
+"name": "Right main bronchus proper",
+"group": "respiratory",
+"mesh": "FJ2539",
+"members": [
+"FJ2539"
+],
+"vol": 16.0113,
+"nf": 4468,
+"b": [
+-50.4191,
+-98.4928,
+1204.03,
+-0.3772,
+-61.3287,
+1298.0
+]
+},
+{
+"fma": "FMA38516",
+"name": "Right abductor pollicis longus",
+"group": "muscular",
+"mesh": "FJ1484",
+"members": [
+"FJ1484"
+],
+"vol": 15.9363,
+"nf": 1874,
+"b": [
+-289.4623,
+-131.7766,
+788.7495,
+-227.4747,
+-69.9998,
+970.7753
+]
+},
+{
+"fma": "FMA256194",
+"name": "Orbital gyrus",
+"group": "nervous",
+"mesh": "FJ1794",
+"members": [
+"FJ1794",
+"FJ1793"
+],
+"vol": 31.4834,
+"nf": 5318,
+"b": [
+-42.3781,
+-165.4611,
+1533.6056,
+41.1317,
+-98.0043,
+1564.0243
+]
+},
+{
+"fma": "FMA38463",
+"name": "Right palmaris longus",
+"group": "muscular",
+"mesh": "FJ1502",
+"members": [
+"FJ1502"
+],
+"vol": 15.7446,
+"nf": 4968,
+"b": [
+-290.6199,
+-149.6921,
+733.0074,
+-179.2673,
+-71.6094,
+1053.7996
+]
+},
+{
+"fma": "FMA72717",
+"name": "Right cingulate gyrus",
+"group": "nervous",
+"mesh": "FJ1740",
+"members": [
+"FJ1740"
+],
+"vol": 15.4739,
+"nf": 2346,
+"b": [
+-29.6768,
+-142.1636,
+1530.5116,
+-1.3748,
+-30.6798,
+1597.3463
+]
+},
+{
+"fma": "FMA72718",
+"name": "Left cingulate gyrus",
+"group": "nervous",
+"mesh": "FJ1739",
+"members": [
+"FJ1739"
+],
+"vol": 15.3098,
+"nf": 2416,
+"b": [
+-0.0581,
+-142.1338,
+1530.4917,
+28.3682,
+-30.6251,
+1597.3264
+]
+},
+{
+"fma": "FMA43886",
+"name": "Right adductor minimus",
+"group": "muscular",
+"mesh": "FJ1404",
+"members": [
+"FJ1404"
+],
+"vol": 15.2306,
+"nf": 1958,
+"b": [
+-101.2563,
+-115.6492,
+664.733,
+-15.6927,
+-70.4097,
+786.1316
+]
+},
+{
+"fma": "FMA54319",
+"name": "Pubic hair",
+"group": "integumentary",
+"mesh": "FJ2815",
+"members": [
+"FJ2815"
+],
+"vol": 15.2266,
+"nf": 2960,
+"b": [
+-61.809,
+-187.252,
+765.261,
+59.9573,
+-149.848,
+828.9
+]
+},
+{
+"fma": "FMA9165",
+"name": "First thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3158",
+"members": [
+"FJ3158"
+],
+"vol": 15.1069,
+"nf": 1700,
+"b": [
+-37.383,
+-86.8719,
+1347.22,
+35.9162,
+-17.0867,
+1376.9
+]
+},
+{
+"fma": "FMA15571",
+"name": "Right ureter",
+"group": "urinary",
+"mesh": "FJ3146",
+"members": [
+"FJ3146"
+],
+"vol": 15.0014,
+"nf": 1924,
+"b": [
+-72.7935,
+-118.969,
+811.203,
+-9.3993,
+-60.3459,
+1057.0
+]
+},
+{
+"fma": "FMA43887",
+"name": "Left adductor minimus",
+"group": "muscular",
+"mesh": "FJ1404M",
+"members": [
+"FJ1404M"
+],
+"vol": 14.9998,
+"nf": 1958,
+"b": [
+15.842,
+-115.57,
+664.733,
+101.256,
+-70.4713,
+786.026
+]
+},
+{
+"fma": "FMA7396",
+"name": "Left main bronchus",
+"group": "respiratory",
+"mesh": "FJ2450",
+"members": [
+"FJ2450"
+],
+"vol": 14.7517,
+"nf": 4136,
+"b": [
+0.4212,
+-93.3835,
+1220.82,
+72.3474,
+-61.0014,
+1296.71
+]
+},
+{
+"fma": "FMA37461",
+"name": "Right flexor digitorum brevis",
+"group": "muscular",
+"mesh": "FJ1413",
+"members": [
+"FJ1413"
+],
+"vol": 14.6198,
+"nf": 2436,
+"b": [
+-164.3259,
+-218.1938,
+-72.8882,
+-58.6026,
+-45.6258,
+-53.5916
+]
+},
+{
+"fma": "FMA22872",
+"name": "Right semispinalis thoracis",
+"group": "muscular",
+"mesh": "FJ1540",
+"members": [
+"FJ1540"
+],
+"vol": 14.5286,
+"nf": 5176,
+"b": [
+-33.0915,
+-44.4057,
+1082.0656,
+1.0013,
+-2.1678,
+1358.1947
+]
+},
+{
+"fma": "FMA37462",
+"name": "Left flexor digitorum brevis",
+"group": "muscular",
+"mesh": "FJ1413M",
+"members": [
+"FJ1413M"
+],
+"vol": 14.4427,
+"nf": 2436,
+"b": [
+58.6026,
+-218.194,
+-72.8101,
+164.326,
+-45.6258,
+-53.9255
+]
+},
+{
+"fma": "FMA74075",
+"name": "Set of right levatores costarum longi",
+"group": "muscular",
+"mesh": "FJ1463",
+"members": [
+"FJ1463"
+],
+"vol": 14.3061,
+"nf": 12210,
+"b": [
+-74.5451,
+-72.497,
+1061.2128,
+-28.6357,
+-4.2048,
+1380.2997
+]
+},
+{
+"fma": "FMA7882",
+"name": "Right second rib",
+"group": "skeletal",
+"mesh": "FJ3336",
+"members": [
+"FJ3336"
+],
+"vol": 14.2837,
+"nf": 5594,
+"b": [
+-96.9721,
+-167.157,
+1273.5501,
+-16.0495,
+-50.6529,
+1359.03
+]
+},
+{
+"fma": "FMA18885",
+"name": "Right external iliac vein",
+"group": "cardiovascular",
+"mesh": "FJ3568",
+"members": [
+"FJ3568"
+],
+"vol": 14.2762,
+"nf": 724,
+"b": [
+-52.122,
+-151.591,
+795.63,
+-24.8083,
+-62.4437,
+905.549
+]
+},
+{
+"fma": "FMA8012",
+"name": "Left second rib",
+"group": "skeletal",
+"mesh": "FJ3229",
+"members": [
+"FJ3229"
+],
+"vol": 14.2738,
+"nf": 5594,
+"b": [
+14.7349,
+-167.127,
+1273.51,
+95.661,
+-50.6468,
+1359.03
+]
+},
+{
+"fma": "FMA22873",
+"name": "Left semispinalis thoracis",
+"group": "muscular",
+"mesh": "FJ1540M",
+"members": [
+"FJ1540M"
+],
+"vol": 14.1839,
+"nf": 5176,
+"b": [
+-1.0013,
+-44.4057,
+1082.07,
+32.9098,
+-2.2087,
+1358.1899
+]
+},
+{
+"fma": "FMA74076",
+"name": "Set of left levatores costarum longi",
+"group": "muscular",
+"mesh": "FJ1463M",
+"members": [
+"FJ1463M"
+],
+"vol": 14.1273,
+"nf": 12210,
+"b": [
+28.6357,
+-72.497,
+1061.21,
+74.5211,
+-4.295,
+1380.3001
+]
+},
+{
+"fma": "FMA24507",
+"name": "Right first metatarsal bone",
+"group": "skeletal",
+"mesh": "FJ3351",
+"members": [
+"FJ3351"
+],
+"vol": 13.3024,
+"nf": 1122,
+"b": [
+-104.365,
+-192.182,
+-65.3292,
+-74.8137,
+-129.944,
+-22.1202
+]
+},
+{
+"fma": "FMA24508",
+"name": "Left first metatarsal bone",
+"group": "skeletal",
+"mesh": "FJ3241",
+"members": [
+"FJ3241"
+],
+"vol": 13.2781,
+"nf": 1172,
+"b": [
+74.837,
+-192.241,
+-65.3757,
+104.378,
+-129.971,
+-22.1406
+]
+},
+{
+"fma": "FMA32541",
+"name": "Left levator scapulae",
+"group": "muscular",
+"mesh": "FJ1532M",
+"members": [
+"FJ1532M"
+],
+"vol": 12.9961,
+"nf": 4718,
+"b": [
+21.0748,
+-82.4535,
+1309.32,
+81.0786,
+-12.0873,
+1468.5601
+]
+},
+{
+"fma": "FMA32540",
+"name": "Right levator scapulae",
+"group": "muscular",
+"mesh": "FJ1532",
+"members": [
+"FJ1532"
+],
+"vol": 12.9671,
+"nf": 4718,
+"b": [
+-81.0786,
+-82.5287,
+1309.3202,
+-21.0748,
+-12.0873,
+1468.5638
+]
+},
+{
+"fma": "FMA22338",
+"name": "Right quadratus femoris",
+"group": "muscular",
+"mesh": "FJ1432",
+"members": [
+"FJ1432"
+],
+"vol": 12.921,
+"nf": 1196,
+"b": [
+-127.187,
+-57.9508,
+743.579,
+-56.5706,
+-42.4347,
+789.8624
+]
+},
+{
+"fma": "FMA22339",
+"name": "Left quadratus femoris",
+"group": "muscular",
+"mesh": "FJ1432M",
+"members": [
+"FJ1432M"
+],
+"vol": 12.7809,
+"nf": 1196,
+"b": [
+56.5706,
+-57.8864,
+743.654,
+127.187,
+-42.6561,
+789.854
+]
+},
+{
+"fma": "FMA12525",
+"name": "Seventh cervical vertebra",
+"group": "skeletal",
+"mesh": "FJ3172",
+"members": [
+"FJ3172"
+],
+"vol": 12.72,
+"nf": 1820,
+"b": [
+-33.2293,
+-90.0319,
+1364.71,
+31.9316,
+-21.2664,
+1391.84
+]
+},
+{
+"fma": "FMA22554",
+"name": "Right fibularis brevis",
+"group": "muscular",
+"mesh": "FJ1409",
+"members": [
+"FJ1409"
+],
+"vol": 12.7147,
+"nf": 1766,
+"b": [
+-117.7448,
+-95.2255,
+-55.9004,
+-82.0859,
+-42.6247,
+188.7958
+]
+},
+{
+"fma": "FMA18886",
+"name": "Left external iliac vein",
+"group": "cardiovascular",
+"mesh": "FJ3484",
+"members": [
+"FJ3484",
+"FJ3522"
+],
+"vol": 13.7728,
+"nf": 838,
+"b": [
+7.7498,
+-150.513,
+804.442,
+57.1352,
+-67.8084,
+913.867
+]
+},
+{
+"fma": "FMA22555",
+"name": "Left fibularis brevis",
+"group": "muscular",
+"mesh": "FJ1409M",
+"members": [
+"FJ1409M"
+],
+"vol": 12.3467,
+"nf": 1766,
+"b": [
+82.143,
+-95.2255,
+-55.9004,
+117.745,
+-42.7176,
+188.796
+]
+},
+{
+"fma": "FMA4720",
+"name": "Superior vena cava",
+"group": "cardiovascular",
+"mesh": "FJ3645",
+"members": [
+"FJ3645"
+],
+"vol": 12.2508,
+"nf": 598,
+"b": [
+-26.6349,
+-127.276,
+1274.8101,
+-4.1094,
+-103.587,
+1309.8101
+]
+},
+{
+"fma": "FMA77380",
+"name": "Right popliteal artery",
+"group": "cardiovascular",
+"mesh": "FJ2170",
+"members": [
+"FJ2170"
+],
+"vol": 12.2192,
+"nf": 16778,
+"b": [
+-95.8453,
+-95.7918,
+283.2731,
+-55.8546,
+-52.6932,
+480.78
+]
+},
+{
+"fma": "FMA77381",
+"name": "Left popliteal artery",
+"group": "cardiovascular",
+"mesh": "FJ2086",
+"members": [
+"FJ2086"
+],
+"vol": 12.2176,
+"nf": 16732,
+"b": [
+55.8552,
+-95.7886,
+283.2729,
+95.8454,
+-52.6941,
+480.7787
+]
+},
+{
+"fma": "FMA38561",
+"name": "Humeral head of left pronator teres",
+"group": "muscular",
+"mesh": "FJ1474M",
+"members": [
+"FJ1474M"
+],
+"vol": 12.2019,
+"nf": 1846,
+"b": [
+187.418,
+-102.553,
+916.652,
+257.321,
+-67.6887,
+1065.38
+]
+},
+{
+"fma": "FMA9762",
+"name": "Left transversus thoracis",
+"group": "muscular",
+"mesh": "FJ1461M",
+"members": [
+"FJ1461M"
+],
+"vol": 12.1718,
+"nf": 4188,
+"b": [
+2.331,
+-209.521,
+1143.45,
+89.5742,
+-155.483,
+1288.41
+]
+},
+{
+"fma": "FMA38560",
+"name": "Humeral head of right pronator teres",
+"group": "muscular",
+"mesh": "FJ1474",
+"members": [
+"FJ1474"
+],
+"vol": 12.1437,
+"nf": 1846,
+"b": [
+-257.3587,
+-102.5855,
+916.6519,
+-187.4177,
+-67.6887,
+1065.3837
+]
+},
+{
+"fma": "FMA12520",
+"name": "Axis",
+"group": "skeletal",
+"mesh": "FJ3177",
+"members": [
+"FJ3177"
+],
+"vol": 12.0906,
+"nf": 2288,
+"b": [
+-25.9616,
+-86.5391,
+1433.17,
+24.5742,
+-36.6709,
+1478.35
+]
+},
+{
+"fma": "FMA16036",
+"name": "Intervertebral disk of fourth lumbar vertebra",
+"group": "skeletal",
+"mesh": "FJ3216",
+"members": [
+"FJ3216"
+],
+"vol": 11.7498,
+"nf": 3512,
+"b": [
+-25.2531,
+-102.767,
+930.628,
+23.8987,
+-64.255,
+953.593
+]
+},
+{
+"fma": "FMA22726",
+"name": "Right splenius cervicis",
+"group": "muscular",
+"mesh": "FJ1546",
+"members": [
+"FJ1546"
+],
+"vol": 11.6031,
+"nf": 6256,
+"b": [
+-41.2464,
+-77.1696,
+1217.1926,
+1.5864,
+4.8836,
+1471.3927
+]
+},
+{
+"fma": "FMA24528",
+"name": "Right cuboid bone",
+"group": "skeletal",
+"mesh": "FJ3364",
+"members": [
+"FJ3364"
+],
+"vol": 11.5384,
+"nf": 932,
+"b": [
+-115.085,
+-116.768,
+-51.1216,
+-82.3665,
+-83.7327,
+-22.0883
+]
+},
+{
+"fma": "FMA22727",
+"name": "Left splenius cervicis",
+"group": "muscular",
+"mesh": "FJ1546M",
+"members": [
+"FJ1546M"
+],
+"vol": 11.5255,
+"nf": 6256,
+"b": [
+-1.5864,
+-77.1696,
+1217.1899,
+41.1962,
+4.8083,
+1471.39
+]
+},
+{
+"fma": "FMA24529",
+"name": "Left cuboid bone",
+"group": "skeletal",
+"mesh": "FJ3258",
+"members": [
+"FJ3258"
+],
+"vol": 11.3921,
+"nf": 886,
+"b": [
+81.965,
+-116.685,
+-51.5223,
+115.134,
+-83.163,
+-21.853
+]
+},
+{
+"fma": "FMA9600",
+"name": "Prostate",
+"group": "reproductive",
+"mesh": "FJ3139",
+"members": [
+"FJ3139"
+],
+"vol": 11.3329,
+"nf": 442,
+"b": [
+-17.8262,
+-96.4608,
+772.083,
+16.4578,
+-64.5049,
+792.439
+]
+},
+{
+"fma": "FMA8532",
+"name": "Left eleventh rib",
+"group": "skeletal",
+"mesh": "FJ3226",
+"members": [
+"FJ3226"
+],
+"vol": 11.3067,
+"nf": 4866,
+"b": [
+16.279,
+-96.0117,
+1008.06,
+110.054,
+-17.9614,
+1121.74
+]
+},
+{
+"fma": "FMA8531",
+"name": "Right eleventh rib",
+"group": "skeletal",
+"mesh": "FJ3331",
+"members": [
+"FJ3331"
+],
+"vol": 11.2957,
+"nf": 4866,
+"b": [
+-111.353,
+-96.0183,
+1008.08,
+-17.5963,
+-17.962,
+1121.73
+]
+},
+{
+"fma": "FMA38513",
+"name": "Right supinator",
+"group": "muscular",
+"mesh": "FJ1505",
+"members": [
+"FJ1505"
+],
+"vol": 11.2952,
+"nf": 3110,
+"b": [
+-254.1557,
+-90.5488,
+932.5342,
+-222.2974,
+-56.0641,
+1056.3843
+]
+},
+{
+"fma": "FMA9761",
+"name": "Right transversus thoracis",
+"group": "muscular",
+"mesh": "FJ1461",
+"members": [
+"FJ1461"
+],
+"vol": 11.2848,
+"nf": 4188,
+"b": [
+-89.5742,
+-209.5211,
+1143.452,
+-2.331,
+-155.432,
+1288.4116
+]
+},
+{
+"fma": "FMA24487",
+"name": "Left patella",
+"group": "skeletal",
+"mesh": "FJ3275",
+"members": [
+"FJ3275"
+],
+"vol": 11.2202,
+"nf": 310,
+"b": [
+60.5925,
+-122.751,
+361.497,
+102.224,
+-100.901,
+400.763
+]
+},
+{
+"fma": "FMA38514",
+"name": "Left supinator",
+"group": "muscular",
+"mesh": "FJ1505M",
+"members": [
+"FJ1505M"
+],
+"vol": 11.218,
+"nf": 3110,
+"b": [
+222.361,
+-90.5488,
+932.534,
+254.095,
+-56.2606,
+1056.38
+]
+},
+{
+"fma": "FMA24486",
+"name": "Right patella",
+"group": "skeletal",
+"mesh": "FJ3381",
+"members": [
+"FJ3381"
+],
+"vol": 11.1653,
+"nf": 306,
+"b": [
+-102.288,
+-122.727,
+361.486,
+-60.6208,
+-100.992,
+400.796
+]
+},
+{
+"fma": "FMA67943",
+"name": "Pons",
+"group": "nervous",
+"mesh": "FJ1775",
+"members": [
+"FJ1775",
+"FJ1822"
+],
+"vol": 22.0434,
+"nf": 20650,
+"b": [
+-21.7624,
+-96.9938,
+1502.0546,
+20.461,
+-62.5696,
+1530.691
+]
+},
+{
+"fma": "FMA11338",
+"name": "Ileocecal junction",
+"group": "digestive",
+"mesh": "FJ2599",
+"members": [
+"FJ2599"
+],
+"vol": 10.7412,
+"nf": 288,
+"b": [
+-79.8441,
+-141.283,
+870.103,
+-51.3778,
+-107.182,
+923.257
+]
+},
+{
+"fma": "FMA8194",
+"name": "Right sixth costal cartilage",
+"group": "skeletal",
+"mesh": "FJ3343",
+"members": [
+"FJ3343"
+],
+"vol": 10.6575,
+"nf": 1546,
+"b": [
+-93.6974,
+-212.187,
+1137.5601,
+-13.8655,
+-184.749,
+1197.25
+]
+},
+{
+"fma": "FMA8221",
+"name": "Left sixth costal cartilage",
+"group": "skeletal",
+"mesh": "FJ3254",
+"members": [
+"FJ3254"
+],
+"vol": 10.6564,
+"nf": 1498,
+"b": [
+13.8622,
+-212.161,
+1137.58,
+93.0014,
+-185.172,
+1197.28
+]
+},
+{
+"fma": "FMA38508",
+"name": "Left extensor carpi ulnaris",
+"group": "muscular",
+"mesh": "FJ1472M",
+"members": [
+"FJ1472M",
+"FJ1517M"
+],
+"vol": 17.444499999999998,
+"nf": 3394,
+"b": [
+219.476,
+-126.799,
+771.166,
+237.43,
+-49.6848,
+1058.87
+]
+},
+{
+"fma": "FMA38507",
+"name": "Right extensor carpi ulnaris",
+"group": "muscular",
+"mesh": "FJ1472",
+"members": [
+"FJ1472",
+"FJ1517"
+],
+"vol": 16.6147,
+"nf": 3394,
+"b": [
+-237.4304,
+-126.8748,
+771.1657,
+-219.4764,
+-49.6848,
+1058.8724
+]
+},
+{
+"fma": "FMA72801",
+"name": "Anterior part of left superior temporal gyrus",
+"group": "nervous",
+"mesh": "FJ1837",
+"members": [
+"FJ1837"
+],
+"vol": 10.2646,
+"nf": 1804,
+"b": [
+26.6111,
+-128.1119,
+1523.7526,
+62.5799,
+-54.1918,
+1572.8091
+]
+},
+{
+"fma": "FMA4761",
+"name": "Left brachiocephalic vein",
+"group": "cardiovascular",
+"mesh": "FJ3482",
+"members": [
+"FJ3482"
+],
+"vol": 10.1738,
+"nf": 748,
+"b": [
+-23.7897,
+-132.357,
+1295.88,
+28.0068,
+-110.543,
+1347.99
+]
+},
+{
+"fma": "FMA72800",
+"name": "Anterior part of right superior temporal gyrus",
+"group": "nervous",
+"mesh": "FJ1838",
+"members": [
+"FJ1838"
+],
+"vol": 10.121,
+"nf": 1892,
+"b": [
+-63.9146,
+-128.1368,
+1523.7377,
+-28.0005,
+-54.1819,
+1572.8389
+]
+},
+{
+"fma": "FMA12524",
+"name": "Sixth cervical vertebra",
+"group": "skeletal",
+"mesh": "FJ3170",
+"members": [
+"FJ3170"
+],
+"vol": 10.0122,
+"nf": 2374,
+"b": [
+-31.2652,
+-91.671,
+1381.59,
+29.9477,
+-29.1794,
+1404.74
+]
+},
+{
+"fma": "FMA15630",
+"name": "Left adrenal gland",
+"group": "endocrine",
+"mesh": "FJ3129",
+"members": [
+"FJ3129"
+],
+"vol": 9.8894,
+"nf": 3996,
+"b": [
+27.315,
+-83.2855,
+1063.34,
+75.4916,
+-63.135,
+1108.22
+]
+},
+{
+"fma": "FMA12519",
+"name": "Atlas",
+"group": "skeletal",
+"mesh": "FJ3176",
+"members": [
+"FJ3176"
+],
+"vol": 9.8657,
+"nf": 2094,
+"b": [
+-41.3646,
+-87.6442,
+1462.21,
+40.2307,
+-40.5958,
+1481.4301
+]
+},
+{
+"fma": "FMA12523",
+"name": "Fifth cervical vertebra",
+"group": "skeletal",
+"mesh": "FJ3167",
+"members": [
+"FJ3167"
+],
+"vol": 9.863,
+"nf": 2196,
+"b": [
+-29.6978,
+-90.7726,
+1393.77,
+28.3332,
+-36.0825,
+1417.99
+]
+},
+{
+"fma": "FMA21388",
+"name": "Left common iliac vein",
+"group": "cardiovascular",
+"mesh": "FJ3465",
+"members": [
+"FJ3465"
+],
+"vol": 9.6446,
+"nf": 430,
+"b": [
+-15.0957,
+-123.136,
+900.591,
+26.2479,
+-76.9055,
+965.174
+]
+},
+{
+"fma": "FMA63822",
+"name": "Posterior intercostal arteries",
+"group": "cardiovascular",
+"mesh": "FJ1961",
+"members": [
+"FJ1961",
+"FJ1975"
+],
+"vol": 18.4639,
+"nf": 73014,
+"b": [
+-132.4101,
+-201.1489,
+1008.26,
+132.3919,
+-7.6401,
+1325.52
+]
+},
+{
+"fma": "FMA21379",
+"name": "Right great saphenous vein",
+"group": "cardiovascular",
+"mesh": "FJ2145",
+"members": [
+"FJ2145"
+],
+"vol": 9.4615,
+"nf": 30036,
+"b": [
+-94.8896,
+-153.9539,
+-26.3853,
+-13.4192,
+-48.0836,
+795.8514
+]
+},
+{
+"fma": "FMA72690",
+"name": "Left fusiform gyrus",
+"group": "nervous",
+"mesh": "FJ1783",
+"members": [
+"FJ1783"
+],
+"vol": 9.4603,
+"nf": 1550,
+"b": [
+10.4809,
+-110.6729,
+1515.5908,
+42.4846,
+-49.5722,
+1542.2407
+]
+},
+{
+"fma": "FMA21380",
+"name": "Left great saphenous vein",
+"group": "cardiovascular",
+"mesh": "FJ2103",
+"members": [
+"FJ2103"
+],
+"vol": 9.4598,
+"nf": 30040,
+"b": [
+13.4183,
+-153.9492,
+-26.3853,
+94.8886,
+-48.0805,
+795.8483
+]
+},
+{
+"fma": "FMA72689",
+"name": "Right fusiform gyrus",
+"group": "nervous",
+"mesh": "FJ1784",
+"members": [
+"FJ1784"
+],
+"vol": 9.4504,
+"nf": 1626,
+"b": [
+-43.7232,
+-110.6779,
+1515.5015,
+-11.799,
+-49.5871,
+1542.3079
+]
+},
+{
+"fma": "FMA44329",
+"name": "Left popliteal vein",
+"group": "cardiovascular",
+"mesh": "FJ2117",
+"members": [
+"FJ2117"
+],
+"vol": 9.3971,
+"nf": 16592,
+"b": [
+64.1606,
+-94.2608,
+319.4864,
+101.7616,
+-55.0537,
+496.1449
+]
+},
+{
+"fma": "FMA44328",
+"name": "Right popliteal vein",
+"group": "cardiovascular",
+"mesh": "FJ2171",
+"members": [
+"FJ2171"
+],
+"vol": 9.3961,
+"nf": 16660,
+"b": [
+-101.7678,
+-94.2617,
+319.4858,
+-64.162,
+-55.0532,
+496.1452
+]
+},
+{
+"fma": "FMA16034",
+"name": "Intervertebral disk of second lumbar vertebra",
+"group": "skeletal",
+"mesh": "FJ3214",
+"members": [
+"FJ3214"
+],
+"vol": 9.3776,
+"nf": 3406,
+"b": [
+-22.9699,
+-115.991,
+1001.12,
+21.649,
+-78.1293,
+1012.57
+]
+},
+{
+"fma": "FMA43896",
+"name": "Right anterior tibial artery",
+"group": "cardiovascular",
+"mesh": "FJ2130",
+"members": [
+"FJ2130"
+],
+"vol": 9.2998,
+"nf": 17334,
+"b": [
+-105.5585,
+-98.1097,
+4.3171,
+-68.1304,
+-70.1043,
+321.8221
+]
+},
+{
+"fma": "FMA43897",
+"name": "Left anterior tibial artery",
+"group": "cardiovascular",
+"mesh": "FJ2065",
+"members": [
+"FJ2065"
+],
+"vol": 9.2965,
+"nf": 17412,
+"b": [
+68.1314,
+-98.1073,
+4.3183,
+105.5587,
+-70.1061,
+321.8224
+]
+},
+{
+"fma": "FMA18807",
+"name": "Left external iliac artery",
+"group": "cardiovascular",
+"mesh": "FJ3466",
+"members": [
+"FJ3466"
+],
+"vol": 9.1789,
+"nf": 462,
+"b": [
+25.5364,
+-152.944,
+809.832,
+65.4415,
+-78.1363,
+912.336
+]
+},
+{
+"fma": "FMA12521",
+"name": "Third cervical vertebra",
+"group": "skeletal",
+"mesh": "FJ3161",
+"members": [
+"FJ3161"
+],
+"vol": 9.121,
+"nf": 2030,
+"b": [
+-29.8428,
+-87.8132,
+1417.0,
+28.5393,
+-38.1331,
+1445.74
+]
+},
+{
+"fma": "FMA15415",
+"name": "Left portal vein",
+"group": "cardiovascular",
+"mesh": "FJ2404",
+"members": [
+"FJ2404"
+],
+"vol": 9.0217,
+"nf": 6706,
+"b": [
+-87.0472,
+-193.4348,
+1074.2922,
+50.7205,
+-121.0886,
+1163.5076
+]
+},
+{
+"fma": "FMA37460",
+"name": "Left abductor hallucis",
+"group": "muscular",
+"mesh": "FJ1400M",
+"members": [
+"FJ1400M"
+],
+"vol": 8.9025,
+"nf": 1068,
+"b": [
+53.8719,
+-193.433,
+-65.6836,
+89.0347,
+-57.1954,
+-39.6504
+]
+},
+{
+"fma": "FMA23083",
+"name": "Thoracic rotator",
+"group": "muscular",
+"mesh": "FJ1525M",
+"members": [
+"FJ1525M",
+"FJ1525"
+],
+"vol": 17.6381,
+"nf": 22124,
+"b": [
+-30.0671,
+-59.4396,
+1079.2759,
+30.0671,
+-12.3842,
+1378.7529
+]
+},
+{
+"fma": "FMA37459",
+"name": "Right abductor hallucis",
+"group": "muscular",
+"mesh": "FJ1400",
+"members": [
+"FJ1400"
+],
+"vol": 8.806,
+"nf": 1068,
+"b": [
+-89.0347,
+-193.4328,
+-65.6836,
+-53.8536,
+-57.1954,
+-39.6504
+]
+},
+{
+"fma": "FMA258716",
+"name": "Left thalamus",
+"group": "nervous",
+"mesh": "FJ1782",
+"members": [
+"FJ1782"
+],
+"vol": 8.7541,
+"nf": 1702,
+"b": [
+-0.1094,
+-98.4123,
+1542.0573,
+23.4032,
+-61.7961,
+1565.7806
+]
+},
+{
+"fma": "FMA258714",
+"name": "Right thalamus",
+"group": "nervous",
+"mesh": "FJ1827",
+"members": [
+"FJ1827"
+],
+"vol": 8.6321,
+"nf": 758,
+"b": [
+-24.6572,
+-98.4099,
+1542.0869,
+-1.1983,
+-61.8349,
+1565.7894
+]
+},
+{
+"fma": "FMA12522",
+"name": "Fourth cervical vertebra",
+"group": "skeletal",
+"mesh": "FJ3164",
+"members": [
+"FJ3164"
+],
+"vol": 8.5041,
+"nf": 2410,
+"b": [
+-27.7534,
+-89.1081,
+1404.6,
+26.3775,
+-40.6936,
+1432.14
+]
+},
+{
+"fma": "FMA18806",
+"name": "Right external iliac artery",
+"group": "cardiovascular",
+"mesh": "FJ3567",
+"members": [
+"FJ3567"
+],
+"vol": 8.4079,
+"nf": 396,
+"b": [
+-61.287,
+-144.498,
+803.613,
+-27.4583,
+-77.7971,
+913.54
+]
+},
+{
+"fma": "FMA10446",
+"name": "Intervertebral disk",
+"group": "skeletal",
+"mesh": "FJ3211",
+"members": [
+"FJ3211"
+],
+"vol": 8.1218,
+"nf": 3476,
+"b": [
+-21.7746,
+-105.126,
+1061.5,
+20.4661,
+-65.797,
+1078.89
+]
+},
+{
+"fma": "FMA16033",
+"name": "Intervertebral disk of first lumbar vertebra",
+"group": "skeletal",
+"mesh": "FJ3212",
+"members": [
+"FJ3212"
+],
+"vol": 8.0129,
+"nf": 3498,
+"b": [
+-21.8952,
+-112.303,
+1032.5601,
+20.5982,
+-74.5321,
+1048.57
+]
+},
+{
+"fma": "FMA24521",
+"name": "Right medial cuneiform bone",
+"group": "skeletal",
+"mesh": "FJ3377",
+"members": [
+"FJ3377"
+],
+"vol": 7.9876,
+"nf": 952,
+"b": [
+-94.1276,
+-140.507,
+-45.2732,
+-66.0044,
+-111.982,
+-14.2296
+]
+},
+{
+"fma": "FMA13325",
+"name": "Right cephalic vein",
+"group": "cardiovascular",
+"mesh": "FJ2272",
+"members": [
+"FJ2272"
+],
+"vol": 7.9847,
+"nf": 22622,
+"b": [
+-279.0406,
+-131.7327,
+774.4651,
+-106.8278,
+-77.6523,
+1326.8234
+]
+},
+{
+"fma": "FMA13326",
+"name": "Left cephalic vein",
+"group": "cardiovascular",
+"mesh": "FJ2220",
+"members": [
+"FJ2220"
+],
+"vol": 7.9834,
+"nf": 22874,
+"b": [
+106.826,
+-131.7322,
+774.4693,
+279.0396,
+-77.6532,
+1326.8235
+]
+},
+{
+"fma": "FMA22779",
+"name": "Right spinalis thoracis",
+"group": "muscular",
+"mesh": "FJ1544",
+"members": [
+"FJ1544"
+],
+"vol": 7.9486,
+"nf": 7422,
+"b": [
+-12.114,
+-43.8988,
+974.2387,
+2.3039,
+2.8865,
+1334.7968
+]
+},
+{
+"fma": "FMA24522",
+"name": "Left medial cuneiform bone",
+"group": "skeletal",
+"mesh": "FJ3271",
+"members": [
+"FJ3271"
+],
+"vol": 7.9354,
+"nf": 996,
+"b": [
+66.0426,
+-140.519,
+-45.1444,
+94.1094,
+-112.061,
+-14.1921
+]
+},
+{
+"fma": "FMA21387",
+"name": "Right common iliac vein",
+"group": "cardiovascular",
+"mesh": "FJ3566",
+"members": [
+"FJ3566"
+],
+"vol": 7.9079,
+"nf": 358,
+"b": [
+-35.8807,
+-123.448,
+900.632,
+-3.5885,
+-88.3336,
+964.607
+]
+},
+{
+"fma": "FMA16035",
+"name": "Intervertebral disk of third lumbar vertebra",
+"group": "skeletal",
+"mesh": "FJ3215",
+"members": [
+"FJ3215"
+],
+"vol": 7.8966,
+"nf": 3454,
+"b": [
+-23.0097,
+-112.853,
+963.294,
+21.7167,
+-74.5784,
+980.707
+]
+},
+{
+"fma": "FMA22780",
+"name": "Left spinalis thoracis",
+"group": "muscular",
+"mesh": "FJ1544M",
+"members": [
+"FJ1544M"
+],
+"vol": 7.8454,
+"nf": 7422,
+"b": [
+-2.3039,
+-43.8988,
+974.239,
+12.0499,
+2.807,
+1334.8001
+]
+},
+{
+"fma": "FMA38505",
+"name": "Left extensor digiti minimi",
+"group": "muscular",
+"mesh": "FJ1491M",
+"members": [
+"FJ1491M"
+],
+"vol": 7.8074,
+"nf": 1434,
+"b": [
+226.988,
+-143.255,
+724.668,
+243.222,
+-53.9249,
+1049.62
+]
+},
+{
+"fma": "FMA37706",
+"name": "Left anconeus",
+"group": "muscular",
+"mesh": "FJ1485M",
+"members": [
+"FJ1485M"
+],
+"vol": 7.7814,
+"nf": 1278,
+"b": [
+206.336,
+-67.018,
+959.533,
+229.308,
+-41.8221,
+1060.89
+]
+},
+{
+"fma": "FMA24516",
+"name": "Left fifth metatarsal bone",
+"group": "skeletal",
+"mesh": "FJ3253",
+"members": [
+"FJ3253"
+],
+"vol": 7.5702,
+"nf": 864,
+"b": [
+106.437,
+-155.086,
+-69.814,
+152.375,
+-89.2924,
+-39.7727
+]
+},
+{
+"fma": "FMA24500",
+"name": "Navicular bone of right foot",
+"group": "skeletal",
+"mesh": "FJ3308",
+"members": [
+"FJ3308"
+],
+"vol": 7.5013,
+"nf": 716,
+"b": [
+-96.754,
+-120.993,
+-30.7763,
+-58.1896,
+-94.329,
+-6.1558
+]
+},
+{
+"fma": "FMA24515",
+"name": "Right fifth metatarsal bone",
+"group": "skeletal",
+"mesh": "FJ3359",
+"members": [
+"FJ3359"
+],
+"vol": 7.5009,
+"nf": 794,
+"b": [
+-152.331,
+-155.078,
+-69.8196,
+-106.458,
+-89.3821,
+-39.8794
+]
+},
+{
+"fma": "FMA24501",
+"name": "Navicular bone of left foot",
+"group": "skeletal",
+"mesh": "FJ3307",
+"members": [
+"FJ3307"
+],
+"vol": 7.4979,
+"nf": 744,
+"b": [
+57.9296,
+-121.097,
+-30.9742,
+96.6438,
+-94.276,
+-6.2971
+]
+},
+{
+"fma": "FMA22877",
+"name": "Left semispinalis capitis",
+"group": "muscular",
+"mesh": "FJ1538M",
+"members": [
+"FJ1538M"
+],
+"vol": 7.4708,
+"nf": 1912,
+"b": [
+3.3422,
+-68.7731,
+1375.22,
+43.5047,
+-14.6068,
+1494.67
+]
+},
+{
+"fma": "FMA37705",
+"name": "Right anconeus",
+"group": "muscular",
+"mesh": "FJ1485",
+"members": [
+"FJ1485"
+],
+"vol": 7.4648,
+"nf": 1278,
+"b": [
+-229.3076,
+-67.018,
+959.5328,
+-206.3364,
+-41.6961,
+1060.8947
+]
+},
+{
+"fma": "FMA8112",
+"name": "Left fifth costal cartilage",
+"group": "skeletal",
+"mesh": "FJ3251",
+"members": [
+"FJ3251"
+],
+"vol": 7.4303,
+"nf": 1086,
+"b": [
+17.7153,
+-209.038,
+1171.61,
+82.0336,
+-189.325,
+1215.24
+]
+},
+{
+"fma": "FMA8070",
+"name": "Right fifth costal cartilage",
+"group": "skeletal",
+"mesh": "FJ3341",
+"members": [
+"FJ3341"
+],
+"vol": 7.4069,
+"nf": 1168,
+"b": [
+-82.1658,
+-209.036,
+1171.61,
+-17.6996,
+-189.316,
+1215.25
+]
+},
+{
+"fma": "FMA22546",
+"name": "Right extensor hallucis longus",
+"group": "muscular",
+"mesh": "FJ1408",
+"members": [
+"FJ1408"
+],
+"vol": 7.3424,
+"nf": 1668,
+"b": [
+-107.6242,
+-209.4753,
+-56.6407,
+-79.8589,
+-65.581,
+215.8333
+]
+},
+{
+"fma": "FMA22547",
+"name": "Left extensor hallucis longus",
+"group": "muscular",
+"mesh": "FJ1408M",
+"members": [
+"FJ1408M"
+],
+"vol": 7.2519,
+"nf": 1668,
+"b": [
+79.9472,
+-209.475,
+-56.6407,
+107.598,
+-65.6176,
+215.833
+]
+},
+{
+"fma": "FMA22876",
+"name": "Right semispinalis capitis",
+"group": "muscular",
+"mesh": "FJ1538",
+"members": [
+"FJ1538"
+],
+"vol": 7.1686,
+"nf": 1912,
+"b": [
+-43.5047,
+-68.7731,
+1375.2246,
+-3.3422,
+-14.6068,
+1494.6692
+]
+},
+{
+"fma": "FMA22909",
+"name": "Right basilic vein",
+"group": "cardiovascular",
+"mesh": "FJ2270",
+"members": [
+"FJ2270"
+],
+"vol": 7.1313,
+"nf": 18150,
+"b": [
+-235.4875,
+-114.8151,
+788.8275,
+-151.0001,
+-62.8255,
+1237.2428
+]
+},
+{
+"fma": "FMA22910",
+"name": "Left basilic vein",
+"group": "cardiovascular",
+"mesh": "FJ2218",
+"members": [
+"FJ2218"
+],
+"vol": 7.1304,
+"nf": 18338,
+"b": [
+150.9976,
+-114.814,
+788.8293,
+235.4865,
+-62.8266,
+1237.2435
+]
+},
+{
+"fma": "FMA4751",
+"name": "Right brachiocephalic vein",
+"group": "cardiovascular",
+"mesh": "FJ3583",
+"members": [
+"FJ3583"
+],
+"vol": 7.1117,
+"nf": 546,
+"b": [
+-31.9655,
+-131.271,
+1298.02,
+-10.296,
+-109.377,
+1349.86
+]
+},
+{
+"fma": "FMA45858",
+"name": "Right iliococcygeus",
+"group": "muscular",
+"mesh": "FJ2549",
+"members": [
+"FJ2549"
+],
+"vol": 7.096,
+"nf": 3864,
+"b": [
+-49.1884,
+-88.1942,
+776.094,
+44.3877,
+-15.0529,
+821.722
+]
+},
+{
+"fma": "FMA45859",
+"name": "Left iliococcygeus",
+"group": "muscular",
+"mesh": "FJ2544",
+"members": [
+"FJ2544"
+],
+"vol": 7.0944,
+"nf": 3846,
+"b": [
+0.6764,
+-88.0783,
+776.097,
+49.0794,
+-15.0949,
+821.629
+]
+},
+{
+"fma": "FMA13508",
+"name": "Intervertebral disk of eleventh thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3210",
+"members": [
+"FJ3210"
+],
+"vol": 7.071,
+"nf": 3336,
+"b": [
+-20.7728,
+-97.0122,
+1091.61,
+19.4286,
+-56.9869,
+1108.24
+]
+},
+{
+"fma": "FMA13506",
+"name": "Intervertebral disk of ninth thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3208",
+"members": [
+"FJ3208"
+],
+"vol": 6.9861,
+"nf": 2940,
+"b": [
+-19.5791,
+-79.6317,
+1147.11,
+18.2622,
+-43.5852,
+1162.54
+]
+},
+{
+"fma": "FMA4838",
+"name": "Azygos vein",
+"group": "cardiovascular",
+"mesh": "FJ3416",
+"members": [
+"FJ3416"
+],
+"vol": 6.877,
+"nf": 18260,
+"b": [
+-18.1502,
+-113.029,
+1073.75,
+-5.6216,
+-59.8457,
+1291.3001
+]
+},
+{
+"fma": "FMA13507",
+"name": "Intervertebral disk of tenth thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3209",
+"members": [
+"FJ3209"
+],
+"vol": 6.7235,
+"nf": 3102,
+"b": [
+-19.9665,
+-87.7942,
+1119.91,
+18.6696,
+-49.6815,
+1135.3101
+]
+},
+{
+"fma": "FMA38504",
+"name": "Right extensor digiti minimi",
+"group": "muscular",
+"mesh": "FJ1491",
+"members": [
+"FJ1491"
+],
+"vol": 6.7117,
+"nf": 1434,
+"b": [
+-243.2222,
+-143.2978,
+724.6047,
+-226.9875,
+-53.727,
+1049.6195
+]
+},
+{
+"fma": "FMA22745",
+"name": "Left iliocostalis cervicis",
+"group": "muscular",
+"mesh": "FJ1526M",
+"members": [
+"FJ1526M"
+],
+"vol": 6.7034,
+"nf": 3072,
+"b": [
+22.3597,
+-80.8834,
+1239.77,
+73.506,
+-5.9855,
+1419.71
+]
+},
+{
+"fma": "FMA22744",
+"name": "Right iliocostalis cervicis",
+"group": "muscular",
+"mesh": "FJ1526",
+"members": [
+"FJ1526"
+],
+"vol": 6.6296,
+"nf": 3072,
+"b": [
+-73.5213,
+-80.8972,
+1239.7733,
+-22.3597,
+-5.938,
+1419.7065
+]
+},
+{
+"fma": "FMA71194",
+"name": "Right lobe of thymus",
+"group": "lymphatic",
+"mesh": "FJ3151",
+"members": [
+"FJ3151"
+],
+"vol": 6.5741,
+"nf": 1030,
+"b": [
+-24.7545,
+-144.267,
+1261.16,
+2.4189,
+-122.13,
+1329.75
+]
+},
+{
+"fma": "FMA38455",
+"name": "Left pronator quadratus",
+"group": "muscular",
+"mesh": "FJ1503M",
+"members": [
+"FJ1503M"
+],
+"vol": 6.5624,
+"nf": 1838,
+"b": [
+226.095,
+-126.181,
+820.455,
+271.768,
+-102.551,
+870.571
+]
+},
+{
+"fma": "FMA38454",
+"name": "Right pronator quadratus",
+"group": "muscular",
+"mesh": "FJ1503",
+"members": [
+"FJ1503"
+],
+"vol": 6.5535,
+"nf": 1838,
+"b": [
+-271.7676,
+-126.1806,
+820.4553,
+-226.0946,
+-102.2435,
+870.571
+]
+},
+{
+"fma": "FMA7211",
+"name": "Right testis",
+"group": "reproductive",
+"mesh": "FJ3142",
+"members": [
+"FJ3142"
+],
+"vol": 6.4851,
+"nf": 212,
+"b": [
+-30.846,
+-163.355,
+690.56,
+-10.4597,
+-141.19,
+718.988
+]
+},
+{
+"fma": "FMA7212",
+"name": "Left testis",
+"group": "reproductive",
+"mesh": "FJ3138",
+"members": [
+"FJ3138"
+],
+"vol": 6.415,
+"nf": 210,
+"b": [
+7.4975,
+-163.514,
+689.753,
+27.5581,
+-141.355,
+718.683
+]
+},
+{
+"fma": "FMA8533",
+"name": "Right twelfth rib",
+"group": "skeletal",
+"mesh": "FJ3332",
+"members": [
+"FJ3332"
+],
+"vol": 6.4127,
+"nf": 2818,
+"b": [
+-86.5332,
+-66.0973,
+1011.34,
+-18.2125,
+-27.9922,
+1089.17
+]
+},
+{
+"fma": "FMA8534",
+"name": "Left twelfth rib",
+"group": "skeletal",
+"mesh": "FJ3227",
+"members": [
+"FJ3227"
+],
+"vol": 6.4031,
+"nf": 2818,
+"b": [
+16.8903,
+-66.0698,
+1011.33,
+85.2211,
+-28.0149,
+1089.16
+]
+},
+{
+"fma": "FMA22692",
+"name": "Left brachial artery",
+"group": "cardiovascular",
+"mesh": "FJ2219",
+"members": [
+"FJ2219"
+],
+"vol": 6.3659,
+"nf": 3470,
+"b": [
+143.0301,
+-88.9771,
+1020.5886,
+217.468,
+-72.3385,
+1274.3607
+]
+},
+{
+"fma": "FMA22691",
+"name": "Right brachial artery",
+"group": "cardiovascular",
+"mesh": "FJ2271",
+"members": [
+"FJ2271"
+],
+"vol": 6.3626,
+"nf": 3112,
+"b": [
+-217.479,
+-88.987,
+1020.5792,
+-143.0281,
+-72.3284,
+1274.3589
+]
+},
+{
+"fma": "FMA14766",
+"name": "Left common iliac artery",
+"group": "cardiovascular",
+"mesh": "FJ3464",
+"members": [
+"FJ3464"
+],
+"vol": 6.2959,
+"nf": 248,
+"b": [
+0.9081,
+-129.72,
+901.733,
+35.9843,
+-90.635,
+964.635
+]
+},
+{
+"fma": "FMA51042",
+"name": "Right deep femoral vein",
+"group": "cardiovascular",
+"mesh": "FJ2135",
+"members": [
+"FJ2135"
+],
+"vol": 6.2683,
+"nf": 6346,
+"b": [
+-78.763,
+-143.4491,
+508.33,
+-32.8659,
+-105.0311,
+818.5012
+]
+},
+{
+"fma": "FMA51043",
+"name": "Left deep femoral vein",
+"group": "cardiovascular",
+"mesh": "FJ2099",
+"members": [
+"FJ2099"
+],
+"vol": 6.2658,
+"nf": 6338,
+"b": [
+32.8628,
+-143.4363,
+508.3301,
+78.7767,
+-105.032,
+818.5048
+]
+},
+{
+"fma": "FMA18247",
+"name": "Glans penis",
+"group": "reproductive",
+"mesh": "FJ3134",
+"members": [
+"FJ3134"
+],
+"vol": 6.2523,
+"nf": 1374,
+"b": [
+-15.5145,
+-200.861,
+707.639,
+14.1674,
+-176.125,
+738.116
+]
+},
+{
+"fma": "FMA44336",
+"name": "Right anterior tibial vein",
+"group": "cardiovascular",
+"mesh": "FJ2193",
+"members": [
+"FJ2193"
+],
+"vol": 6.2016,
+"nf": 12756,
+"b": [
+-108.8185,
+-92.6608,
+40.2999,
+-81.6584,
+-69.5397,
+324.045
+]
+},
+{
+"fma": "FMA44337",
+"name": "Left anterior tibial vein",
+"group": "cardiovascular",
+"mesh": "FJ2183",
+"members": [
+"FJ2183"
+],
+"vol": 6.2009,
+"nf": 12794,
+"b": [
+81.6572,
+-92.6594,
+40.2995,
+108.821,
+-69.5378,
+324.0446
+]
+},
+{
+"fma": "FMA13504",
+"name": "Intervertebral disk of seventh thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3206",
+"members": [
+"FJ3206"
+],
+"vol": 6.1486,
+"nf": 2630,
+"b": [
+-17.619,
+-69.4926,
+1200.95,
+16.2887,
+-32.8435,
+1213.1801
+]
+},
+{
+"fma": "FMA7857",
+"name": "Right first rib",
+"group": "skeletal",
+"mesh": "FJ3334",
+"members": [
+"FJ3334"
+],
+"vol": 6.081,
+"nf": 3276,
+"b": [
+-69.7641,
+-130.424,
+1310.07,
+-15.1109,
+-64.4146,
+1370.48
+]
+},
+{
+"fma": "FMA13505",
+"name": "Intervertebral disk of eighth thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3207",
+"members": [
+"FJ3207"
+],
+"vol": 6.0767,
+"nf": 2894,
+"b": [
+-18.4752,
+-74.1825,
+1174.72,
+17.1607,
+-38.3823,
+1189.37
+]
+},
+{
+"fma": "FMA7987",
+"name": "Left first rib",
+"group": "skeletal",
+"mesh": "FJ3228",
+"members": [
+"FJ3228"
+],
+"vol": 6.0722,
+"nf": 3276,
+"b": [
+13.8004,
+-130.42,
+1310.07,
+68.4546,
+-64.417,
+1370.48
+]
+},
+{
+"fma": "FMA13503",
+"name": "Intervertebral disk of sixth thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3205",
+"members": [
+"FJ3205"
+],
+"vol": 6.0301,
+"nf": 2564,
+"b": [
+-17.6541,
+-66.1989,
+1227.09,
+16.3522,
+-30.6065,
+1239.14
+]
+},
+{
+"fma": "FMA71195",
+"name": "Left lobe of thymus",
+"group": "lymphatic",
+"mesh": "FJ3150",
+"members": [
+"FJ3150"
+],
+"vol": 5.988,
+"nf": 1050,
+"b": [
+-3.5099,
+-159.289,
+1257.5501,
+21.8142,
+-119.742,
+1316.6801
+]
+},
+{
+"fma": "FMA68227",
+"name": "Inferior lingular bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2441",
+"members": [
+"FJ2441",
+"FJ2475"
+],
+"vol": 6.5969,
+"nf": 1348,
+"b": [
+52.3373,
+-177.871,
+1170.73,
+104.394,
+-73.7573,
+1267.04
+]
+},
+{
+"fma": "FMA74077",
+"name": "Set of right levatores costarum breves",
+"group": "muscular",
+"mesh": "FJ1462",
+"members": [
+"FJ1462"
+],
+"vol": 5.8476,
+"nf": 6050,
+"b": [
+-70.8734,
+-72.6249,
+1063.189,
+-20.8167,
+-6.6645,
+1379.7891
+]
+},
+{
+"fma": "FMA38484",
+"name": "Left flexor pollicis longus",
+"group": "muscular",
+"mesh": "FJ1498M",
+"members": [
+"FJ1498M"
+],
+"vol": 5.8375,
+"nf": 1442,
+"b": [
+238.495,
+-165.883,
+735.216,
+314.051,
+-87.6318,
+965.909
+]
+},
+{
+"fma": "FMA24466",
+"name": "Right second metacarpal bone",
+"group": "skeletal",
+"mesh": "FJ3352",
+"members": [
+"FJ3352"
+],
+"vol": 5.8365,
+"nf": 748,
+"b": [
+-292.687,
+-142.787,
+718.871,
+-261.82,
+-117.057,
+786.869
+]
+},
+{
+"fma": "FMA22874",
+"name": "Right semispinalis cervicis",
+"group": "muscular",
+"mesh": "FJ1539",
+"members": [
+"FJ1539"
+],
+"vol": 5.7851,
+"nf": 3406,
+"b": [
+-29.6575,
+-64.558,
+1281.3026,
+0.9224,
+-18.5036,
+1429.8988
+]
+},
+{
+"fma": "FMA24467",
+"name": "Left second metacarpal bone",
+"group": "skeletal",
+"mesh": "FJ3243",
+"members": [
+"FJ3243"
+],
+"vol": 5.7699,
+"nf": 774,
+"b": [
+261.841,
+-142.433,
+719.042,
+292.613,
+-117.117,
+786.869
+]
+},
+{
+"fma": "FMA45854",
+"name": "Right pubococcygeus",
+"group": "muscular",
+"mesh": "FJ2550",
+"members": [
+"FJ2550"
+],
+"vol": 5.7556,
+"nf": 4616,
+"b": [
+-35.4065,
+-100.53,
+767.246,
+28.2547,
+-10.482,
+814.623
+]
+},
+{
+"fma": "FMA22875",
+"name": "Left semispinalis cervicis",
+"group": "muscular",
+"mesh": "FJ1539M",
+"members": [
+"FJ1539M"
+],
+"vol": 5.7475,
+"nf": 3406,
+"b": [
+-0.9224,
+-64.558,
+1281.3001,
+29.6575,
+-18.6131,
+1429.9
+]
+},
+{
+"fma": "FMA45855",
+"name": "Left pubococcygeus",
+"group": "muscular",
+"mesh": "FJ2545",
+"members": [
+"FJ2545"
+],
+"vol": 5.7149,
+"nf": 4670,
+"b": [
+3.1619,
+-100.419,
+767.159,
+35.3417,
+-10.4693,
+814.51
+]
+},
+{
+"fma": "FMA52893",
+"name": "Left zygomatic bone",
+"group": "skeletal",
+"mesh": "FJ3287",
+"members": [
+"FJ3287"
+],
+"vol": 5.6695,
+"nf": 1434,
+"b": [
+31.8933,
+-161.432,
+1480.62,
+63.2444,
+-121.743,
+1536.74
+]
+},
+{
+"fma": "FMA52892",
+"name": "Right zygomatic bone",
+"group": "skeletal",
+"mesh": "FJ3392",
+"members": [
+"FJ3392"
+],
+"vol": 5.6386,
+"nf": 1556,
+"b": [
+-64.5779,
+-161.453,
+1480.64,
+-33.2346,
+-121.774,
+1536.64
+]
+},
+{
+"fma": "FMA15629",
+"name": "Right adrenal gland",
+"group": "endocrine",
+"mesh": "FJ3130",
+"members": [
+"FJ3130"
+],
+"vol": 5.6242,
+"nf": 2294,
+"b": [
+-62.5344,
+-102.342,
+1045.52,
+-30.6302,
+-75.1055,
+1087.8001
+]
+},
+{
+"fma": "FMA74078",
+"name": "Set of left levatores costarum breves",
+"group": "muscular",
+"mesh": "FJ1462M",
+"members": [
+"FJ1462M"
+],
+"vol": 5.5986,
+"nf": 6050,
+"b": [
+20.8167,
+-72.6249,
+1063.1899,
+70.8734,
+-6.722,
+1379.79
+]
+},
+{
+"fma": "FMA38563",
+"name": "Ulnar head of left pronator teres",
+"group": "muscular",
+"mesh": "FJ1516M",
+"members": [
+"FJ1516M"
+],
+"vol": 5.5625,
+"nf": 1040,
+"b": [
+204.265,
+-98.3823,
+927.743,
+256.314,
+-74.0591,
+1023.43
+]
+},
+{
+"fma": "FMA24469",
+"name": "Left third metacarpal bone",
+"group": "skeletal",
+"mesh": "FJ3246",
+"members": [
+"FJ3246"
+],
+"vol": 5.5513,
+"nf": 708,
+"b": [
+252.36,
+-142.813,
+720.649,
+272.252,
+-112.41,
+785.025
+]
+},
+{
+"fma": "FMA45857",
+"name": "Left puborectalis",
+"group": "muscular",
+"mesh": "FJ1458M",
+"members": [
+"FJ1458M"
+],
+"vol": 5.5462,
+"nf": 3634,
+"b": [
+3.2146,
+-102.803,
+763.102,
+32.6258,
+-21.3057,
+791.816
+]
+},
+{
+"fma": "FMA24468",
+"name": "Right third metacarpal bone",
+"group": "skeletal",
+"mesh": "FJ3354",
+"members": [
+"FJ3354"
+],
+"vol": 5.5153,
+"nf": 702,
+"b": [
+-272.346,
+-142.733,
+720.84,
+-252.486,
+-112.326,
+785.262
+]
+},
+{
+"fma": "FMA44334",
+"name": "Right small saphenous vein",
+"group": "cardiovascular",
+"mesh": "FJ2176",
+"members": [
+"FJ2176"
+],
+"vol": 5.4837,
+"nf": 16332,
+"b": [
+-112.4364,
+-86.3961,
+-44.2455,
+-62.3067,
+-11.0664,
+410.1717
+]
+},
+{
+"fma": "FMA44335",
+"name": "Left small saphenous vein",
+"group": "cardiovascular",
+"mesh": "FJ2121",
+"members": [
+"FJ2121"
+],
+"vol": 5.4835,
+"nf": 16336,
+"b": [
+62.3089,
+-86.393,
+-44.2439,
+112.4417,
+-11.0617,
+410.1733
+]
+},
+{
+"fma": "FMA24509",
+"name": "Right second metatarsal bone",
+"group": "skeletal",
+"mesh": "FJ3353",
+"members": [
+"FJ3353"
+],
+"vol": 5.4782,
+"nf": 752,
+"b": [
+-121.273,
+-187.406,
+-66.3178,
+-90.6566,
+-122.448,
+-18.3247
+]
+},
+{
+"fma": "FMA38482",
+"name": "Right flexor pollicis longus",
+"group": "muscular",
+"mesh": "FJ1498",
+"members": [
+"FJ1498"
+],
+"vol": 5.4499,
+"nf": 1442,
+"b": [
+-314.051,
+-165.8833,
+735.2164,
+-238.4947,
+-87.6318,
+965.9094
+]
+},
+{
+"fma": "FMA24510",
+"name": "Left second metatarsal bone",
+"group": "skeletal",
+"mesh": "FJ3244",
+"members": [
+"FJ3244"
+],
+"vol": 5.4398,
+"nf": 774,
+"b": [
+90.5894,
+-187.371,
+-66.1637,
+121.348,
+-122.489,
+-18.3069
+]
+},
+{
+"fma": "FMA24511",
+"name": "Right third metatarsal bone",
+"group": "skeletal",
+"mesh": "FJ3355",
+"members": [
+"FJ3355"
+],
+"vol": 5.425,
+"nf": 700,
+"b": [
+-133.596,
+-180.857,
+-66.3774,
+-98.3222,
+-118.361,
+-23.6725
+]
+},
+{
+"fma": "FMA24512",
+"name": "Left third metatarsal bone",
+"group": "skeletal",
+"mesh": "FJ3247",
+"members": [
+"FJ3247"
+],
+"vol": 5.4128,
+"nf": 742,
+"b": [
+98.3199,
+-180.795,
+-66.5048,
+133.61,
+-118.141,
+-23.6681
+]
+},
+{
+"fma": "FMA22757",
+"name": "Right longissimus cervicis",
+"group": "muscular",
+"mesh": "FJ1534",
+"members": [
+"FJ1534"
+],
+"vol": 5.4018,
+"nf": 2816,
+"b": [
+-40.0135,
+-79.7243,
+1251.8744,
+-19.884,
+-12.9148,
+1447.6241
+]
+},
+{
+"fma": "FMA22758",
+"name": "Left longissimus cervicis",
+"group": "muscular",
+"mesh": "FJ1534M",
+"members": [
+"FJ1534M"
+],
+"vol": 5.3796,
+"nf": 2816,
+"b": [
+19.884,
+-79.7243,
+1251.87,
+39.7896,
+-13.1,
+1447.62
+]
+},
+{
+"fma": "FMA13384",
+"name": "Left rhomboid minor",
+"group": "muscular",
+"mesh": "FJ1537M",
+"members": [
+"FJ1537M"
+],
+"vol": 5.3525,
+"nf": 2206,
+"b": [
+-0.916,
+-36.0764,
+1280.8001,
+61.7054,
+-4.816,
+1387.51
+]
+},
+{
+"fma": "FMA23090",
+"name": "Left lumbar rotator",
+"group": "muscular",
+"mesh": "FJ1522M",
+"members": [
+"FJ1522M"
+],
+"vol": 5.3438,
+"nf": 4742,
+"b": [
+-0.7453,
+-72.8484,
+935.724,
+38.8969,
+-32.4011,
+1100.5501
+]
+},
+{
+"fma": "FMA13383",
+"name": "Right rhomboid minor",
+"group": "muscular",
+"mesh": "FJ1537",
+"members": [
+"FJ1537"
+],
+"vol": 5.3185,
+"nf": 2206,
+"b": [
+-61.7606,
+-36.0764,
+1280.8032,
+0.9161,
+-4.7702,
+1387.5121
+]
+},
+{
+"fma": "FMA24513",
+"name": "Right fourth metatarsal bone",
+"group": "skeletal",
+"mesh": "FJ3357",
+"members": [
+"FJ3357"
+],
+"vol": 5.2985,
+"nf": 674,
+"b": [
+-142.67,
+-169.684,
+-67.3439,
+-101.867,
+-106.976,
+-31.9585
+]
+},
+{
+"fma": "FMA62004",
+"name": "Medulla oblongata",
+"group": "nervous",
+"mesh": "FJ1831",
+"members": [
+"FJ1831",
+"FJ1769"
+],
+"vol": 10.5337,
+"nf": 12096,
+"b": [
+-14.0264,
+-84.4444,
+1464.4928,
+12.717,
+-51.2349,
+1505.7831
+]
+},
+{
+"fma": "FMA24514",
+"name": "Left fourth metatarsal bone",
+"group": "skeletal",
+"mesh": "FJ3250",
+"members": [
+"FJ3250"
+],
+"vol": 5.2189,
+"nf": 772,
+"b": [
+101.773,
+-169.425,
+-67.3905,
+142.638,
+-106.966,
+-32.0211
+]
+},
+{
+"fma": "FMA44338",
+"name": "Right posterior tibial vein",
+"group": "cardiovascular",
+"mesh": "FJ2173",
+"members": [
+"FJ2173"
+],
+"vol": 5.1946,
+"nf": 13782,
+"b": [
+-102.3861,
+-87.9422,
+-45.677,
+-39.77,
+-49.1837,
+283.8524
+]
+},
+{
+"fma": "FMA44339",
+"name": "Left posterior tibial vein",
+"group": "cardiovascular",
+"mesh": "FJ2118",
+"members": [
+"FJ2118"
+],
+"vol": 5.1927,
+"nf": 13826,
+"b": [
+39.7728,
+-87.8949,
+-45.6661,
+102.385,
+-49.1873,
+283.8509
+]
+},
+{
+"fma": "FMA45856",
+"name": "Right puborectalis",
+"group": "muscular",
+"mesh": "FJ2551",
+"members": [
+"FJ2551"
+],
+"vol": 5.0926,
+"nf": 3638,
+"b": [
+-32.4661,
+-102.803,
+763.008,
+24.6095,
+-21.3057,
+791.816
+]
+},
+{
+"fma": "FMA43898",
+"name": "Right posterior tibial artery",
+"group": "cardiovascular",
+"mesh": "FJ2172",
+"members": [
+"FJ2172"
+],
+"vol": 5.051,
+"nf": 13130,
+"b": [
+-91.1346,
+-86.7936,
+-41.347,
+-44.4751,
+-50.3444,
+289.7693
+]
+},
+{
+"fma": "FMA43899",
+"name": "Left posterior tibial artery",
+"group": "cardiovascular",
+"mesh": "FJ2087",
+"members": [
+"FJ2087"
+],
+"vol": 5.0492,
+"nf": 13218,
+"b": [
+44.4706,
+-86.7757,
+-41.3402,
+91.1341,
+-50.3443,
+289.7671
+]
+},
+{
+"fma": "FMA38523",
+"name": "Left extensor pollicis longus",
+"group": "muscular",
+"mesh": "FJ1495M",
+"members": [
+"FJ1495M"
+],
+"vol": 5.0454,
+"nf": 1326,
+"b": [
+224.628,
+-163.375,
+733.037,
+319.379,
+-75.6899,
+935.089
+]
+},
+{
+"fma": "FMA13347",
+"name": "Left sternohyoid",
+"group": "muscular",
+"mesh": "FJ1574",
+"members": [
+"FJ1574"
+],
+"vol": 5.0163,
+"nf": 3078,
+"b": [
+2.4218,
+-137.6656,
+1313.4684,
+25.0196,
+-107.8399,
+1429.037
+]
+},
+{
+"fma": "FMA13346",
+"name": "Right sternohyoid",
+"group": "muscular",
+"mesh": "FJ1596",
+"members": [
+"FJ1596"
+],
+"vol": 5.013,
+"nf": 3116,
+"b": [
+-26.3241,
+-137.7799,
+1313.4547,
+-3.7196,
+-107.8333,
+1429.0338
+]
+},
+{
+"fma": "FMA45973",
+"name": "Lateral head of right flexor hallucis brevis",
+"group": "muscular",
+"mesh": "FJ1393",
+"members": [
+"FJ1393"
+],
+"vol": 4.9933,
+"nf": 1742,
+"b": [
+-105.095,
+-195.2311,
+-71.0494,
+-68.4896,
+-118.2435,
+-33.7525
+]
+},
+{
+"fma": "FMA38522",
+"name": "Right extensor pollicis longus",
+"group": "muscular",
+"mesh": "FJ1495",
+"members": [
+"FJ1495"
+],
+"vol": 4.9919,
+"nf": 1326,
+"b": [
+-319.4259,
+-163.3753,
+733.0375,
+-224.6277,
+-75.6649,
+935.0895
+]
+},
+{
+"fma": "FMA46702",
+"name": "Left genioglossus",
+"group": "muscular",
+"mesh": "FJ2738",
+"members": [
+"FJ2738"
+],
+"vol": 4.9908,
+"nf": 8214,
+"b": [
+-1.5063,
+-164.546,
+1427.97,
+7.2716,
+-117.236,
+1456.1801
+]
+},
+{
+"fma": "FMA22936",
+"name": "Left medial brachial vein",
+"group": "cardiovascular",
+"mesh": "FJ2313",
+"members": [
+"FJ2313"
+],
+"vol": 4.9759,
+"nf": 2852,
+"b": [
+149.9931,
+-97.2632,
+1018.3881,
+218.216,
+-82.701,
+1234.9895
+]
+},
+{
+"fma": "FMA45974",
+"name": "Lateral head of left flexor hallucis brevis",
+"group": "muscular",
+"mesh": "FJ1393M",
+"members": [
+"FJ1393M"
+],
+"vol": 4.9758,
+"nf": 1742,
+"b": [
+68.4896,
+-195.231,
+-71.0494,
+105.095,
+-118.244,
+-33.7525
+]
+},
+{
+"fma": "FMA22935",
+"name": "Right medial brachial vein",
+"group": "cardiovascular",
+"mesh": "FJ2341",
+"members": [
+"FJ2341"
+],
+"vol": 4.9735,
+"nf": 2570,
+"b": [
+-218.2086,
+-97.269,
+1018.3879,
+-149.9765,
+-82.6936,
+1234.9901
+]
+},
+{
+"fma": "FMA13348",
+"name": "Right omohyoid",
+"group": "muscular",
+"mesh": "FJ1586",
+"members": [
+"FJ1586"
+],
+"vol": 4.9377,
+"nf": 5414,
+"b": [
+-105.8642,
+-122.3287,
+1317.8563,
+-12.7414,
+-26.3921,
+1427.2346
+]
+},
+{
+"fma": "FMA38562",
+"name": "Ulnar head of right pronator teres",
+"group": "muscular",
+"mesh": "FJ1516",
+"members": [
+"FJ1516"
+],
+"vol": 4.9367,
+"nf": 1040,
+"b": [
+-256.314,
+-98.3823,
+927.7427,
+-204.2655,
+-73.9929,
+1023.4337
+]
+},
+{
+"fma": "FMA13349",
+"name": "Left omohyoid",
+"group": "muscular",
+"mesh": "FJ1565",
+"members": [
+"FJ1565"
+],
+"vol": 4.9158,
+"nf": 5358,
+"b": [
+11.3209,
+-122.3212,
+1317.8572,
+104.5499,
+-26.4492,
+1427.2343
+]
+},
+{
+"fma": "FMA14765",
+"name": "Right common iliac artery",
+"group": "cardiovascular",
+"mesh": "FJ3565",
+"members": [
+"FJ3565"
+],
+"vol": 4.8989,
+"nf": 220,
+"b": [
+-37.5029,
+-130.066,
+903.462,
+10.1767,
+-105.044,
+964.665
+]
+},
+{
+"fma": "FMA13390",
+"name": "Right scalenus medius",
+"group": "muscular",
+"mesh": "FJ1593",
+"members": [
+"FJ1593"
+],
+"vol": 4.8885,
+"nf": 4102,
+"b": [
+-55.5911,
+-86.0401,
+1343.179,
+-22.1477,
+-71.341,
+1448.6145
+]
+},
+{
+"fma": "FMA13391",
+"name": "Left scalenus medius",
+"group": "muscular",
+"mesh": "FJ1571",
+"members": [
+"FJ1571"
+],
+"vol": 4.8855,
+"nf": 4074,
+"b": [
+20.9021,
+-86.0078,
+1343.2236,
+54.2779,
+-71.3475,
+1448.6145
+]
+},
+{
+"fma": "FMA19236",
+"name": "Left deferent duct",
+"group": "reproductive",
+"mesh": "FJ3135",
+"members": [
+"FJ3135"
+],
+"vol": 4.874,
+"nf": 1110,
+"b": [
+2.5517,
+-154.805,
+694.599,
+102.625,
+-52.5625,
+857.811
+]
+},
+{
+"fma": "FMA46698",
+"name": "Right genioglossus",
+"group": "muscular",
+"mesh": "FJ2750",
+"members": [
+"FJ2750"
+],
+"vol": 4.8445,
+"nf": 7594,
+"b": [
+-8.5836,
+-164.541,
+1427.95,
+-0.6507,
+-117.241,
+1456.1801
+]
+},
+{
+"fma": "FMA13351",
+"name": "Left sternothyroid",
+"group": "muscular",
+"mesh": "FJ1575",
+"members": [
+"FJ1575"
+],
+"vol": 4.7699,
+"nf": 2590,
+"b": [
+2.4757,
+-141.1647,
+1301.8077,
+21.7014,
+-96.5536,
+1415.511
+]
+},
+{
+"fma": "FMA13350",
+"name": "Right sternothyroid",
+"group": "muscular",
+"mesh": "FJ1597",
+"members": [
+"FJ1597"
+],
+"vol": 4.7631,
+"nf": 2608,
+"b": [
+-23.0107,
+-141.2426,
+1301.7953,
+-3.785,
+-96.5652,
+1415.7261
+]
+},
+{
+"fma": "FMA46310",
+"name": "Left longus capitis",
+"group": "muscular",
+"mesh": "FJ1561",
+"members": [
+"FJ1561"
+],
+"vol": 4.7513,
+"nf": 3898,
+"b": [
+1.0078,
+-95.1038,
+1385.6951,
+25.5221,
+-77.3292,
+1496.6407
+]
+},
+{
+"fma": "FMA46309",
+"name": "Right longus capitis",
+"group": "muscular",
+"mesh": "FJ1582",
+"members": [
+"FJ1582"
+],
+"vol": 4.738,
+"nf": 3956,
+"b": [
+-26.8396,
+-95.1031,
+1385.6409,
+-2.3069,
+-77.1956,
+1496.6903
+]
+},
+{
+"fma": "FMA3932",
+"name": "Brachiocephalic artery",
+"group": "cardiovascular",
+"mesh": "FJ3417",
+"members": [
+"FJ3417"
+],
+"vol": 4.6963,
+"nf": 262,
+"b": [
+-19.2828,
+-119.657,
+1304.32,
+18.2457,
+-101.973,
+1342.28
+]
+},
+{
+"fma": "FMA4694",
+"name": "Left subclavian artery",
+"group": "cardiovascular",
+"mesh": "FJ3479",
+"members": [
+"FJ3479"
+],
+"vol": 4.6916,
+"nf": 646,
+"b": [
+17.6857,
+-105.634,
+1307.3101,
+86.5465,
+-86.8478,
+1356.46
+]
+},
+{
+"fma": "FMA32531",
+"name": "Left rectus capitis posterior major",
+"group": "muscular",
+"mesh": "FJ1567",
+"members": [
+"FJ1567"
+],
+"vol": 4.6637,
+"nf": 1566,
+"b": [
+0.1831,
+-50.4553,
+1440.6017,
+36.3961,
+-24.5731,
+1488.5559
+]
+},
+{
+"fma": "FMA32530",
+"name": "Right rectus capitis posterior major",
+"group": "muscular",
+"mesh": "FJ1589",
+"members": [
+"FJ1589"
+],
+"vol": 4.6605,
+"nf": 1572,
+"b": [
+-36.4988,
+-50.4856,
+1440.9413,
+0.5581,
+-24.5648,
+1488.5834
+]
+},
+{
+"fma": "FMA46018",
+"name": "Oblique head of right adductor hallucis",
+"group": "muscular",
+"mesh": "FJ1398",
+"members": [
+"FJ1398"
+],
+"vol": 4.6193,
+"nf": 1054,
+"b": [
+-113.1336,
+-173.6396,
+-65.6678,
+-95.3024,
+-107.2423,
+-36.7519
+]
+},
+{
+"fma": "FMA46019",
+"name": "Oblique head of left adductor hallucis",
+"group": "muscular",
+"mesh": "FJ1398M",
+"members": [
+"FJ1398M"
+],
+"vol": 4.5828,
+"nf": 1054,
+"b": [
+95.3024,
+-173.64,
+-65.6678,
+113.134,
+-107.242,
+-36.7519
+]
+},
+{
+"fma": "FMA22334",
+"name": "Right gemellus superior",
+"group": "muscular",
+"mesh": "FJ1417",
+"members": [
+"FJ1417"
+],
+"vol": 4.5726,
+"nf": 402,
+"b": [
+-125.1906,
+-78.0416,
+797.9514,
+-45.3349,
+-32.8739,
+825.1885
+]
+},
+{
+"fma": "FMA13330",
+"name": "Right axillary vein",
+"group": "cardiovascular",
+"mesh": "FJ2269",
+"members": [
+"FJ2269"
+],
+"vol": 4.4905,
+"nf": 2146,
+"b": [
+-157.2051,
+-115.1991,
+1232.8201,
+-74.9073,
+-91.3449,
+1335.1542
+]
+},
+{
+"fma": "FMA13331",
+"name": "Left axillary vein",
+"group": "cardiovascular",
+"mesh": "FJ2217",
+"members": [
+"FJ2217"
+],
+"vol": 4.4842,
+"nf": 2110,
+"b": [
+74.915,
+-115.1881,
+1232.8298,
+157.1762,
+-91.308,
+1335.1537
+]
+},
+{
+"fma": "FMA14542",
+"name": "Appendix",
+"group": "digestive",
+"mesh": "FJ2565",
+"members": [
+"FJ2565"
+],
+"vol": 4.4784,
+"nf": 442,
+"b": [
+-88.4236,
+-120.79,
+865.587,
+-18.8631,
+-81.7847,
+883.656
+]
+},
+{
+"fma": "FMA24526",
+"name": "Left lateral cuneiform bone",
+"group": "skeletal",
+"mesh": "FJ3267",
+"members": [
+"FJ3267"
+],
+"vol": 4.4218,
+"nf": 680,
+"b": [
+87.226,
+-125.146,
+-40.6271,
+112.885,
+-100.898,
+-14.8154
+]
+},
+{
+"fma": "FMA53655",
+"name": "Right palatine bone",
+"group": "skeletal",
+"mesh": "FJ3379",
+"members": [
+"FJ3379"
+],
+"vol": 4.3522,
+"nf": 1736,
+"b": [
+-28.8104,
+-149.907,
+1470.45,
+0.1472,
+-103.313,
+1513.34
+]
+},
+{
+"fma": "FMA24525",
+"name": "Right lateral cuneiform bone",
+"group": "skeletal",
+"mesh": "FJ3373",
+"members": [
+"FJ3373"
+],
+"vol": 4.352,
+"nf": 626,
+"b": [
+-112.875,
+-125.232,
+-40.5644,
+-87.1983,
+-100.838,
+-14.8562
+]
+},
+{
+"fma": "FMA53656",
+"name": "Left palatine bone",
+"group": "skeletal",
+"mesh": "FJ3273",
+"members": [
+"FJ3273"
+],
+"vol": 4.3295,
+"nf": 1938,
+"b": [
+-1.5432,
+-149.962,
+1470.16,
+27.4584,
+-103.322,
+1513.4
+]
+},
+{
+"fma": "FMA37463",
+"name": "Abductor digiti minimi of right foot",
+"group": "muscular",
+"mesh": "FJ1390",
+"members": [
+"FJ1390"
+],
+"vol": 4.3117,
+"nf": 1276,
+"b": [
+-154.6039,
+-152.8232,
+-69.7144,
+-61.3968,
+-43.733,
+-53.7564
+]
+},
+{
+"fma": "FMA46631",
+"name": "Right superior pharyngeal constrictor",
+"group": "muscular",
+"mesh": "FJ2759",
+"members": [
+"FJ2759"
+],
+"vol": 4.2998,
+"nf": 10702,
+"b": [
+-33.6258,
+-127.765,
+1446.16,
+-0.6604,
+-95.0792,
+1499.76
+]
+},
+{
+"fma": "FMA46632",
+"name": "Left superior pharyngeal constrictor",
+"group": "muscular",
+"mesh": "FJ2747",
+"members": [
+"FJ2747"
+],
+"vol": 4.2787,
+"nf": 10702,
+"b": [
+-0.6495,
+-127.777,
+1446.16,
+32.2937,
+-95.0792,
+1499.76
+]
+},
+{
+"fma": "FMA37465",
+"name": "Right flexor accessorius",
+"group": "muscular",
+"mesh": "FJ1412",
+"members": [
+"FJ1412"
+],
+"vol": 4.2553,
+"nf": 842,
+"b": [
+-109.1614,
+-118.9437,
+-62.4437,
+-60.0618,
+-50.2609,
+-46.3628
+]
+},
+{
+"fma": "FMA68215",
+"name": "Lateral segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2449",
+"members": [
+"FJ2449",
+"FJ2504",
+"FJ2503",
+"FJ2505"
+],
+"vol": 5.4209,
+"nf": 4520,
+"b": [
+-113.986,
+-144.783,
+1189.08,
+-25.8977,
+-77.0711,
+1253.57
+]
+},
+{
+"fma": "FMA43253",
+"name": "Proximal phalanx of right big toe",
+"group": "skeletal",
+"mesh": "FJ3310",
+"members": [
+"FJ3310"
+],
+"vol": 4.2294,
+"nf": 486,
+"b": [
+-117.196,
+-219.289,
+-68.6391,
+-86.6596,
+-186.07,
+-51.4087
+]
+},
+{
+"fma": "FMA24465",
+"name": "Left first metacarpal bone",
+"group": "skeletal",
+"mesh": "FJ3240",
+"members": [
+"FJ3240"
+],
+"vol": 4.1856,
+"nf": 578,
+"b": [
+272.353,
+-153.782,
+760.295,
+309.625,
+-123.406,
+797.407
+]
+},
+{
+"fma": "FMA43254",
+"name": "Proximal phalanx of left big toe",
+"group": "skeletal",
+"mesh": "FJ3329",
+"members": [
+"FJ3329"
+],
+"vol": 4.1661,
+"nf": 516,
+"b": [
+86.7033,
+-219.271,
+-68.4152,
+117.082,
+-186.036,
+-51.5522
+]
+},
+{
+"fma": "FMA22336",
+"name": "Right gemellus inferior",
+"group": "muscular",
+"mesh": "FJ1416",
+"members": [
+"FJ1416"
+],
+"vol": 4.1622,
+"nf": 642,
+"b": [
+-125.8653,
+-77.8251,
+780.9007,
+-55.5291,
+-23.7929,
+803.014
+]
+},
+{
+"fma": "FMA61993",
+"name": "Midbrain",
+"group": "nervous",
+"mesh": "FJ1817",
+"members": [
+"FJ1817",
+"FJ1770"
+],
+"vol": 8.3216,
+"nf": 12908,
+"b": [
+-15.3305,
+-95.9517,
+1528.49,
+14.0196,
+-66.5765,
+1545.5322
+]
+},
+{
+"fma": "FMA37466",
+"name": "Left flexor accessorius",
+"group": "muscular",
+"mesh": "FJ1412M",
+"members": [
+"FJ1412M"
+],
+"vol": 4.143,
+"nf": 842,
+"b": [
+60.0618,
+-118.944,
+-62.4437,
+109.161,
+-50.2609,
+-46.4407
+]
+},
+{
+"fma": "FMA37464",
+"name": "Abductor digiti minimi of left foot",
+"group": "muscular",
+"mesh": "FJ1390M",
+"members": [
+"FJ1390M"
+],
+"vol": 4.1085,
+"nf": 1276,
+"b": [
+61.3968,
+-152.823,
+-69.7144,
+154.604,
+-43.733,
+-53.7564
+]
+},
+{
+"fma": "FMA14338",
+"name": "Right hepatic vein",
+"group": "cardiovascular",
+"mesh": "FJ2416",
+"members": [
+"FJ2416"
+],
+"vol": 4.1049,
+"nf": 3538,
+"b": [
+-108.321,
+-157.3256,
+1095.9443,
+-20.6473,
+-75.9822,
+1166.1324
+]
+},
+{
+"fma": "FMA24464",
+"name": "Right first metacarpal bone",
+"group": "skeletal",
+"mesh": "FJ3350",
+"members": [
+"FJ3350"
+],
+"vol": 4.094,
+"nf": 566,
+"b": [
+-309.577,
+-153.861,
+760.281,
+-272.236,
+-123.627,
+797.238
+]
+},
+{
+"fma": "FMA7976",
+"name": "Right fourth costal cartilage",
+"group": "skeletal",
+"mesh": "FJ3339",
+"members": [
+"FJ3339"
+],
+"vol": 4.0936,
+"nf": 694,
+"b": [
+-59.9068,
+-198.587,
+1211.1,
+-14.3111,
+-184.204,
+1235.5601
+]
+},
+{
+"fma": "FMA8167",
+"name": "Left fourth costal cartilage",
+"group": "skeletal",
+"mesh": "FJ3248",
+"members": [
+"FJ3248"
+],
+"vol": 4.0877,
+"nf": 658,
+"b": [
+14.3017,
+-198.577,
+1211.08,
+59.7768,
+-184.326,
+1235.57
+]
+},
+{
+"fma": "FMA42404",
+"name": "Set of dorsal interossei of right hand",
+"group": "muscular",
+"mesh": "FJ1509",
+"members": [
+"FJ1509"
+],
+"vol": 4.0692,
+"nf": 2618,
+"b": [
+-297.0948,
+-144.8623,
+716.681,
+-235.2509,
+-119.069,
+785.5555
+]
+},
+{
+"fma": "FMA13502",
+"name": "Intervertebral disk of fifth thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3204",
+"members": [
+"FJ3204"
+],
+"vol": 4.0321,
+"nf": 1836,
+"b": [
+-15.9234,
+-65.3025,
+1254.5,
+14.6322,
+-33.5565,
+1265.0
+]
+},
+{
+"fma": "FMA22850",
+"name": "Lateral lumbar intertransversarius",
+"group": "muscular",
+"mesh": "FJ1547",
+"members": [
+"FJ1547",
+"FJ1547M"
+],
+"vol": 7.9528,
+"nf": 2724,
+"b": [
+-46.8852,
+-70.8849,
+942.031,
+46.8852,
+-41.0583,
+1088.5601
+]
+},
+{
+"fma": "FMA42405",
+"name": "Set of dorsal interossei of left hand",
+"group": "muscular",
+"mesh": "FJ1509M",
+"members": [
+"FJ1509M"
+],
+"vol": 3.981,
+"nf": 2618,
+"b": [
+235.251,
+-144.862,
+716.681,
+296.951,
+-119.124,
+785.555
+]
+},
+{
+"fma": "FMA19235",
+"name": "Right deferent duct",
+"group": "reproductive",
+"mesh": "FJ3140",
+"members": [
+"FJ3140"
+],
+"vol": 3.8452,
+"nf": 944,
+"b": [
+-84.0843,
+-154.479,
+694.59,
+-3.8981,
+-52.9636,
+860.94
+]
+},
+{
+"fma": "FMA51144",
+"name": "Right extensor hallucis brevis",
+"group": "muscular",
+"mesh": "FJ1407",
+"members": [
+"FJ1407"
+],
+"vol": 3.8439,
+"nf": 1230,
+"b": [
+-104.459,
+-198.0374,
+-53.3597,
+-90.2747,
+-78.1345,
+-7.0469
+]
+},
+{
+"fma": "FMA22655",
+"name": "Right axillary artery",
+"group": "cardiovascular",
+"mesh": "FJ2268",
+"members": [
+"FJ2268"
+],
+"vol": 3.7974,
+"nf": 1826,
+"b": [
+-151.4588,
+-106.4423,
+1258.1034,
+-76.9194,
+-80.0397,
+1339.8672
+]
+},
+{
+"fma": "FMA22656",
+"name": "Left axillary artery",
+"group": "cardiovascular",
+"mesh": "FJ2216",
+"members": [
+"FJ2216"
+],
+"vol": 3.7964,
+"nf": 1800,
+"b": [
+76.9156,
+-106.4431,
+1258.114,
+151.4869,
+-80.0568,
+1339.8621
+]
+},
+{
+"fma": "FMA51145",
+"name": "Left extensor hallucis brevis",
+"group": "muscular",
+"mesh": "FJ1407M",
+"members": [
+"FJ1407M"
+],
+"vol": 3.7755,
+"nf": 1230,
+"b": [
+90.3251,
+-198.037,
+-53.3597,
+104.34,
+-78.1345,
+-7.4344
+]
+},
+{
+"fma": "FMA38519",
+"name": "Right extensor pollicis brevis",
+"group": "muscular",
+"mesh": "FJ1494",
+"members": [
+"FJ1494"
+],
+"vol": 3.6707,
+"nf": 998,
+"b": [
+-311.4018,
+-147.6532,
+758.4376,
+-234.9232,
+-90.9047,
+893.9954
+]
+},
+{
+"fma": "FMA72705",
+"name": "Right parahippocampal gyrus",
+"group": "nervous",
+"mesh": "FJ1786",
+"members": [
+"FJ1786"
+],
+"vol": 3.6653,
+"nf": 882,
+"b": [
+-31.2721,
+-100.8407,
+1521.5952,
+-10.14,
+-51.1184,
+1543.7557
+]
+},
+{
+"fma": "FMA22337",
+"name": "Left gemellus inferior",
+"group": "muscular",
+"mesh": "FJ1416M",
+"members": [
+"FJ1416M"
+],
+"vol": 3.6542,
+"nf": 642,
+"b": [
+55.5291,
+-77.8251,
+780.901,
+125.865,
+-23.8822,
+802.879
+]
+},
+{
+"fma": "FMA44885",
+"name": "Right fibular vein",
+"group": "cardiovascular",
+"mesh": "FJ2200",
+"members": [
+"FJ2200"
+],
+"vol": 3.6281,
+"nf": 10564,
+"b": [
+-93.3901,
+-70.3217,
+-45.87,
+-63.8235,
+-41.0353,
+265.7257
+]
+},
+{
+"fma": "FMA44886",
+"name": "Left fibular vein",
+"group": "cardiovascular",
+"mesh": "FJ2187",
+"members": [
+"FJ2187"
+],
+"vol": 3.6272,
+"nf": 10618,
+"b": [
+63.8267,
+-70.304,
+-45.869,
+93.3877,
+-41.0358,
+265.6948
+]
+},
+{
+"fma": "FMA23089",
+"name": "Right lumbar rotator",
+"group": "muscular",
+"mesh": "FJ1522",
+"members": [
+"FJ1522"
+],
+"vol": 3.6254,
+"nf": 4742,
+"b": [
+-38.8969,
+-72.8625,
+935.7242,
+0.7625,
+-32.3516,
+1100.5524
+]
+},
+{
+"fma": "FMA24471",
+"name": "Left fourth metacarpal bone",
+"group": "skeletal",
+"mesh": "FJ3249",
+"members": [
+"FJ3249"
+],
+"vol": 3.6096,
+"nf": 528,
+"b": [
+241.356,
+-141.911,
+725.253,
+253.774,
+-115.898,
+785.218
+]
+},
+{
+"fma": "FMA72706",
+"name": "Left parahippocampal gyrus",
+"group": "nervous",
+"mesh": "FJ1785",
+"members": [
+"FJ1785"
+],
+"vol": 3.604,
+"nf": 740,
+"b": [
+8.8406,
+-100.8407,
+1521.6449,
+29.9926,
+-51.1035,
+1543.7458
+]
+},
+{
+"fma": "FMA46443",
+"name": "Right coccygeus",
+"group": "muscular",
+"mesh": "FJ2547",
+"members": [
+"FJ2547"
+],
+"vol": 3.6027,
+"nf": 2086,
+"b": [
+-48.7138,
+-38.0385,
+788.078,
+-2.4765,
+-8.7095,
+828.624
+]
+},
+{
+"fma": "FMA46444",
+"name": "Left coccygeus",
+"group": "muscular",
+"mesh": "FJ1449M",
+"members": [
+"FJ1449M"
+],
+"vol": 3.5909,
+"nf": 2088,
+"b": [
+2.4765,
+-38.0385,
+788.078,
+48.7138,
+-8.7999,
+828.624
+]
+},
+{
+"fma": "FMA24470",
+"name": "Right fourth metacarpal bone",
+"group": "skeletal",
+"mesh": "FJ3356",
+"members": [
+"FJ3356"
+],
+"vol": 3.5854,
+"nf": 536,
+"b": [
+-253.741,
+-141.971,
+725.279,
+-241.426,
+-115.917,
+785.158
+]
+},
+{
+"fma": "FMA7875",
+"name": "Right first costal cartilage",
+"group": "skeletal",
+"mesh": "FJ3333",
+"members": [
+"FJ3333"
+],
+"vol": 3.5849,
+"nf": 676,
+"b": [
+-56.1874,
+-150.757,
+1296.91,
+-19.5121,
+-122.171,
+1320.22
+]
+},
+{
+"fma": "FMA13501",
+"name": "Intervertebral disk of fourth thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3203",
+"members": [
+"FJ3203"
+],
+"vol": 3.5819,
+"nf": 1560,
+"b": [
+-15.4939,
+-66.7359,
+1278.03,
+14.2347,
+-37.6833,
+1291.33
+]
+},
+{
+"fma": "FMA14340",
+"name": "Middle hepatic vein",
+"group": "cardiovascular",
+"mesh": "FJ2414",
+"members": [
+"FJ2414"
+],
+"vol": 3.581,
+"nf": 2260,
+"b": [
+-60.3071,
+-189.49,
+1103.1527,
+-5.149,
+-118.1172,
+1164.9384
+]
+},
+{
+"fma": "FMA15414",
+"name": "Right portal vein",
+"group": "cardiovascular",
+"mesh": "FJ2405",
+"members": [
+"FJ2405"
+],
+"vol": 3.5619,
+"nf": 3230,
+"b": [
+-97.6318,
+-151.6434,
+1081.1079,
+-21.4472,
+-49.5854,
+1138.6799
+]
+},
+{
+"fma": "FMA8031",
+"name": "Left second costal cartilage",
+"group": "skeletal",
+"mesh": "FJ3242",
+"members": [
+"FJ3242"
+],
+"vol": 3.5597,
+"nf": 588,
+"b": [
+10.2025,
+-178.245,
+1270.17,
+48.0573,
+-157.748,
+1288.01
+]
+},
+{
+"fma": "FMA7886",
+"name": "Right second costal cartilage",
+"group": "skeletal",
+"mesh": "FJ3335",
+"members": [
+"FJ3335"
+],
+"vol": 3.551,
+"nf": 658,
+"b": [
+-48.187,
+-178.261,
+1270.12,
+-10.2446,
+-157.745,
+1288.02
+]
+},
+{
+"fma": "FMA8005",
+"name": "Left first costal cartilage",
+"group": "skeletal",
+"mesh": "FJ3239",
+"members": [
+"FJ3239"
+],
+"vol": 3.5209,
+"nf": 642,
+"b": [
+19.4952,
+-150.812,
+1296.87,
+56.1953,
+-122.324,
+1320.25
+]
+},
+{
+"fma": "FMA22754",
+"name": "Right longissimus capitis",
+"group": "muscular",
+"mesh": "FJ1533",
+"members": [
+"FJ1533"
+],
+"vol": 3.5007,
+"nf": 2260,
+"b": [
+-60.4982,
+-79.0256,
+1334.6425,
+-24.0834,
+-35.1513,
+1499.8983
+]
+},
+{
+"fma": "FMA55099",
+"name": "Thyroid cartilage",
+"group": "respiratory",
+"mesh": "FJ2808",
+"members": [
+"FJ2808"
+],
+"vol": 3.4344,
+"nf": 2610,
+"b": [
+-19.9803,
+-122.446,
+1391.41,
+18.6825,
+-91.5061,
+1430.9301
+]
+},
+{
+"fma": "FMA7913",
+"name": "Right third costal cartilage",
+"group": "skeletal",
+"mesh": "FJ3337",
+"members": [
+"FJ3337"
+],
+"vol": 3.4117,
+"nf": 652,
+"b": [
+-50.7242,
+-190.108,
+1242.38,
+-13.051,
+-171.421,
+1259.98
+]
+},
+{
+"fma": "FMA22756",
+"name": "Left longissimus capitis",
+"group": "muscular",
+"mesh": "FJ1533M",
+"members": [
+"FJ1533M"
+],
+"vol": 3.3811,
+"nf": 2260,
+"b": [
+24.0834,
+-78.9706,
+1334.64,
+60.4982,
+-35.1513,
+1499.9
+]
+},
+{
+"fma": "FMA8058",
+"name": "Left third costal cartilage",
+"group": "skeletal",
+"mesh": "FJ3245",
+"members": [
+"FJ3245"
+],
+"vol": 3.3781,
+"nf": 604,
+"b": [
+13.0945,
+-190.074,
+1242.4,
+50.7226,
+-171.438,
+1259.99
+]
+},
+{
+"fma": "FMA24473",
+"name": "Left fifth metacarpal bone",
+"group": "skeletal",
+"mesh": "FJ3252",
+"members": [
+"FJ3252"
+],
+"vol": 3.3728,
+"nf": 500,
+"b": [
+225.27,
+-144.42,
+732.031,
+245.394,
+-120.224,
+786.759
+]
+},
+{
+"fma": "FMA24472",
+"name": "Right fifth metacarpal bone",
+"group": "skeletal",
+"mesh": "FJ3358",
+"members": [
+"FJ3358"
+],
+"vol": 3.3275,
+"nf": 506,
+"b": [
+-245.314,
+-144.52,
+732.016,
+-225.202,
+-120.076,
+786.919
+]
+},
+{
+"fma": "FMA68233",
+"name": "Left posterior basal segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2446",
+"members": [
+"FJ2446",
+"FJ2528",
+"FJ2527",
+"FJ2530",
+"FJ2529",
+"FJ2531"
+],
+"vol": 5.0829,
+"nf": 1460,
+"b": [
+36.5772,
+-71.0844,
+1129.6801,
+83.4517,
+-20.3139,
+1231.34
+]
+},
+{
+"fma": "FMA38526",
+"name": "Left extensor indicis",
+"group": "muscular",
+"mesh": "FJ1493M",
+"members": [
+"FJ1493M"
+],
+"vol": 3.3006,
+"nf": 720,
+"b": [
+229.502,
+-173.595,
+668.708,
+307.647,
+-95.2863,
+868.257
+]
+},
+{
+"fma": "FMA22335",
+"name": "Left gemellus superior",
+"group": "muscular",
+"mesh": "FJ1417M",
+"members": [
+"FJ1417M"
+],
+"vol": 3.2907,
+"nf": 402,
+"b": [
+45.3349,
+-78.0416,
+798.182,
+125.191,
+-33.1697,
+825.188
+]
+},
+{
+"fma": "FMA13500",
+"name": "Intervertebral disk of third thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3224",
+"members": [
+"FJ3224"
+],
+"vol": 3.2073,
+"nf": 1474,
+"b": [
+-15.5442,
+-71.5834,
+1299.73,
+14.2062,
+-45.6897,
+1314.4
+]
+},
+{
+"fma": "FMA46635",
+"name": "Right inferior pharyngeal constrictor",
+"group": "muscular",
+"mesh": "FJ2752",
+"members": [
+"FJ2752"
+],
+"vol": 3.1764,
+"nf": 7448,
+"b": [
+-20.1456,
+-102.754,
+1385.29,
+-0.5892,
+-85.3808,
+1450.38
+]
+},
+{
+"fma": "FMA46636",
+"name": "Left inferior pharyngeal constrictor",
+"group": "muscular",
+"mesh": "FJ2740",
+"members": [
+"FJ2740"
+],
+"vol": 3.1549,
+"nf": 7422,
+"b": [
+-0.8486,
+-102.749,
+1385.3001,
+18.826,
+-85.3808,
+1450.3001
+]
+},
+{
+"fma": "FMA14749",
+"name": "Superior mesenteric artery",
+"group": "cardiovascular",
+"mesh": "FJ1928",
+"members": [
+"FJ1928"
+],
+"vol": 3.0917,
+"nf": 1088,
+"b": [
+-60.9633,
+-151.4274,
+909.3868,
+8.4914,
+-112.0758,
+1054.7134
+]
+},
+{
+"fma": "FMA46124",
+"name": "Transverse head of left adductor pollicis",
+"group": "muscular",
+"mesh": "FJ1515M",
+"members": [
+"FJ1515M"
+],
+"vol": 3.0642,
+"nf": 754,
+"b": [
+258.639,
+-146.721,
+738.634,
+299.765,
+-124.208,
+776.706
+]
+},
+{
+"fma": "FMA71908",
+"name": "Proximal phalanx of left middle finger",
+"group": "skeletal",
+"mesh": "FJ3316",
+"members": [
+"FJ3316"
+],
+"vol": 3.062,
+"nf": 460,
+"b": [
+259.201,
+-164.096,
+684.299,
+277.38,
+-135.192,
+724.966
+]
+},
+{
+"fma": "FMA13412",
+"name": "Right subclavius",
+"group": "muscular",
+"mesh": "FJ1460",
+"members": [
+"FJ1460"
+],
+"vol": 3.0601,
+"nf": 1640,
+"b": [
+-104.677,
+-134.8744,
+1311.3984,
+-34.288,
+-74.0712,
+1342.8928
+]
+},
+{
+"fma": "FMA24452",
+"name": "Proximal phalanx of right middle finger",
+"group": "skeletal",
+"mesh": "FJ3325",
+"members": [
+"FJ3325"
+],
+"vol": 3.0584,
+"nf": 458,
+"b": [
+-277.414,
+-164.201,
+684.281,
+-259.208,
+-135.112,
+724.861
+]
+},
+{
+"fma": "FMA13411",
+"name": "Left subclavius",
+"group": "muscular",
+"mesh": "FJ1460M",
+"members": [
+"FJ1460M"
+],
+"vol": 3.0517,
+"nf": 1640,
+"b": [
+34.288,
+-134.874,
+1311.4,
+104.677,
+-74.0993,
+1342.86
+]
+},
+{
+"fma": "FMA46123",
+"name": "Transverse head of right adductor pollicis",
+"group": "muscular",
+"mesh": "FJ1515",
+"members": [
+"FJ1515"
+],
+"vol": 3.0354,
+"nf": 754,
+"b": [
+-299.7653,
+-146.7211,
+738.6338,
+-258.6394,
+-124.2076,
+776.7057
+]
+},
+{
+"fma": "FMA68230",
+"name": "Left medial basal segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2442",
+"members": [
+"FJ2442",
+"FJ2537"
+],
+"vol": 3.2381,
+"nf": 822,
+"b": [
+62.6008,
+-130.53,
+1145.87,
+122.877,
+-63.472,
+1231.13
+]
+},
+{
+"fma": "FMA38525",
+"name": "Right extensor indicis",
+"group": "muscular",
+"mesh": "FJ1493",
+"members": [
+"FJ1493"
+],
+"vol": 3.0194,
+"nf": 720,
+"b": [
+-307.6474,
+-173.595,
+668.7079,
+-229.502,
+-95.2799,
+868.257
+]
+},
+{
+"fma": "FMA14336",
+"name": "Left renal vein",
+"group": "cardiovascular",
+"mesh": "FJ3477",
+"members": [
+"FJ3477"
+],
+"vol": 2.9387,
+"nf": 652,
+"b": [
+-15.7686,
+-132.426,
+1023.29,
+31.6965,
+-89.5806,
+1039.75
+]
+},
+{
+"fma": "FMA68221",
+"name": "Right posterior basal segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2457",
+"members": [
+"FJ2457",
+"FJ2487",
+"FJ2470",
+"FJ2489",
+"FJ2481",
+"FJ2486"
+],
+"vol": 3.6151,
+"nf": 4158,
+"b": [
+-83.2905,
+-74.9853,
+1135.71,
+-34.1872,
+-24.457,
+1229.39
+]
+},
+{
+"fma": "FMA4058",
+"name": "Left common carotid artery",
+"group": "cardiovascular",
+"mesh": "FJ3483",
+"members": [
+"FJ3483"
+],
+"vol": 2.835,
+"nf": 170,
+"b": [
+10.8208,
+-112.224,
+1307.39,
+22.933,
+-96.0063,
+1373.6801
+]
+},
+{
+"fma": "FMA4763",
+"name": "Left subclavian vein",
+"group": "cardiovascular",
+"mesh": "FJ3486",
+"members": [
+"FJ3486"
+],
+"vol": 2.8237,
+"nf": 434,
+"b": [
+19.3808,
+-121.076,
+1325.1899,
+94.2578,
+-105.442,
+1353.47
+]
+},
+{
+"fma": "FMA13392",
+"name": "Right scalenus anterior",
+"group": "muscular",
+"mesh": "FJ1592",
+"members": [
+"FJ1592"
+],
+"vol": 2.8185,
+"nf": 2632,
+"b": [
+-56.3497,
+-96.8922,
+1334.3333,
+-22.269,
+-78.8042,
+1420.9946
+]
+},
+{
+"fma": "FMA13393",
+"name": "Left scalenus anterior",
+"group": "muscular",
+"mesh": "FJ1570",
+"members": [
+"FJ1570"
+],
+"vol": 2.8178,
+"nf": 2596,
+"b": [
+21.0125,
+-96.8711,
+1334.2811,
+55.0447,
+-78.8861,
+1420.959
+]
+},
+{
+"fma": "FMA3953",
+"name": "Right subclavian artery",
+"group": "cardiovascular",
+"mesh": "FJ3579",
+"members": [
+"FJ3579"
+],
+"vol": 2.8176,
+"nf": 452,
+"b": [
+-82.176,
+-112.221,
+1330.9399,
+-9.7473,
+-94.3546,
+1353.03
+]
+},
+{
+"fma": "FMA24524",
+"name": "Left intermediate cuneiform bone",
+"group": "skeletal",
+"mesh": "FJ3264",
+"members": [
+"FJ3264"
+],
+"vol": 2.7401,
+"nf": 466,
+"b": [
+82.0136,
+-130.33,
+-34.4288,
+101.955,
+-109.632,
+-11.3104
+]
+},
+{
+"fma": "FMA24523",
+"name": "Right intermediate cuneiform bone",
+"group": "skeletal",
+"mesh": "FJ3370",
+"members": [
+"FJ3370"
+],
+"vol": 2.7037,
+"nf": 450,
+"b": [
+-102.007,
+-130.534,
+-34.4366,
+-81.8595,
+-109.585,
+-11.3854
+]
+},
+{
+"fma": "FMA38520",
+"name": "Left extensor pollicis brevis",
+"group": "muscular",
+"mesh": "FJ1494M",
+"members": [
+"FJ1494M"
+],
+"vol": 2.6833,
+"nf": 998,
+"b": [
+234.923,
+-147.653,
+758.438,
+311.402,
+-90.9047,
+893.995
+]
+},
+{
+"fma": "FMA13389",
+"name": "Left scalenus posterior",
+"group": "muscular",
+"mesh": "FJ1572",
+"members": [
+"FJ1572"
+],
+"vol": 2.6461,
+"nf": 2756,
+"b": [
+23.6221,
+-81.4771,
+1341.3693,
+72.7543,
+-56.0756,
+1402.9569
+]
+},
+{
+"fma": "FMA13388",
+"name": "Right scalenus posterior",
+"group": "muscular",
+"mesh": "FJ1594",
+"members": [
+"FJ1594"
+],
+"vol": 2.6459,
+"nf": 2778,
+"b": [
+-74.0721,
+-81.4639,
+1341.3207,
+-24.8928,
+-56.0773,
+1402.9382
+]
+},
+{
+"fma": "FMA32537",
+"name": "Left obliquus capitis inferior",
+"group": "muscular",
+"mesh": "FJ1563",
+"members": [
+"FJ1563"
+],
+"vol": 2.593,
+"nf": 1044,
+"b": [
+0.6068,
+-73.2426,
+1435.9053,
+42.5704,
+-37.6191,
+1468.8599
+]
+},
+{
+"fma": "FMA68220",
+"name": "Right lateral basal segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2455",
+"members": [
+"FJ2455",
+"FJ2491",
+"FJ2490",
+"FJ2492"
+],
+"vol": 3.2263,
+"nf": 2928,
+"b": [
+-113.667,
+-77.3136,
+1141.87,
+-38.3642,
+-59.7242,
+1229.7
+]
+},
+{
+"fma": "FMA14752",
+"name": "Right renal artery",
+"group": "cardiovascular",
+"mesh": "FJ2038",
+"members": [
+"FJ2038"
+],
+"vol": 2.5659,
+"nf": 206,
+"b": [
+-42.3734,
+-119.6209,
+1025.0192,
+12.8286,
+-97.2067,
+1048.9386
+]
+},
+{
+"fma": "FMA68232",
+"name": "Left lateral basal segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2445",
+"members": [
+"FJ2445",
+"FJ2532",
+"FJ2533",
+"FJ2534"
+],
+"vol": 3.6552,
+"nf": 1126,
+"b": [
+66.7749,
+-92.7563,
+1124.85,
+121.353,
+-41.169,
+1219.21
+]
+},
+{
+"fma": "FMA32536",
+"name": "Right obliquus capitis inferior",
+"group": "muscular",
+"mesh": "FJ1584",
+"members": [
+"FJ1584"
+],
+"vol": 2.5552,
+"nf": 1032,
+"b": [
+-40.4659,
+-74.1564,
+1436.3635,
+-1.6132,
+-36.949,
+1470.2532
+]
+},
+{
+"fma": "FMA14332",
+"name": "Superior mesenteric vein",
+"group": "cardiovascular",
+"mesh": "FJ3647",
+"members": [
+"FJ3647"
+],
+"vol": 2.5535,
+"nf": 702,
+"b": [
+-62.5509,
+-149.633,
+910.141,
+-5.0205,
+-109.144,
+1066.98
+]
+},
+{
+"fma": "FMA4762",
+"name": "Left internal jugular vein",
+"group": "cardiovascular",
+"mesh": "FJ3485",
+"members": [
+"FJ3485"
+],
+"vol": 2.5256,
+"nf": 280,
+"b": [
+18.1075,
+-122.114,
+1337.41,
+30.9054,
+-111.701,
+1380.4301
+]
+},
+{
+"fma": "FMA68223",
+"name": "Left apical segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2444",
+"members": [
+"FJ2444",
+"FJ2460",
+"FJ2461",
+"FJ2462",
+"FJ2463",
+"FJ2464"
+],
+"vol": 3.8125,
+"nf": 1226,
+"b": [
+23.1878,
+-97.9901,
+1271.82,
+69.0193,
+-66.3597,
+1353.14
+]
+},
+{
+"fma": "FMA46634",
+"name": "Left middle pharyngeal constrictor",
+"group": "muscular",
+"mesh": "FJ2754",
+"members": [
+"FJ2754"
+],
+"vol": 2.4941,
+"nf": 5912,
+"b": [
+-19.2071,
+-123.312,
+1429.99,
+-0.4219,
+-91.3296,
+1470.46
+]
+},
+{
+"fma": "FMA46633",
+"name": "Right middle pharyngeal constrictor",
+"group": "muscular",
+"mesh": "FJ2742",
+"members": [
+"FJ2742"
+],
+"vol": 2.4917,
+"nf": 5904,
+"b": [
+-0.663,
+-122.932,
+1430.11,
+17.6506,
+-91.3659,
+1470.35
+]
+},
+{
+"fma": "FMA46286",
+"name": "Vertical intermediate part of left longus colli",
+"group": "muscular",
+"mesh": "FJ1601",
+"members": [
+"FJ1601"
+],
+"vol": 2.4876,
+"nf": 3002,
+"b": [
+-0.331,
+-92.0779,
+1333.5448,
+14.8673,
+-75.3923,
+1471.2781
+]
+},
+{
+"fma": "FMA81752",
+"name": "Right cervical rotator",
+"group": "muscular",
+"mesh": "FJ1524",
+"members": [
+"FJ1524"
+],
+"vol": 2.4855,
+"nf": 3534,
+"b": [
+-28.5178,
+-67.0748,
+1359.1879,
+0.3893,
+-42.8984,
+1470.5411
+]
+},
+{
+"fma": "FMA13495",
+"name": "Intervertebral disk of second thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3223",
+"members": [
+"FJ3223"
+],
+"vol": 2.4804,
+"nf": 1374,
+"b": [
+-16.6084,
+-78.2662,
+1320.74,
+15.3047,
+-55.3544,
+1335.62
+]
+},
+{
+"fma": "FMA46292",
+"name": "Right digastric",
+"group": "muscular",
+"mesh": "FJ1579",
+"members": [
+"FJ1579",
+"FJ1556"
+],
+"vol": 3.0603999999999996,
+"nf": 2952,
+"b": [
+-57.6109,
+-158.504,
+1429.7762,
+-3.832,
+-66.1834,
+1495.0945
+]
+},
+{
+"fma": "FMA42399",
+"name": "Set of lumbricals of left hand",
+"group": "muscular",
+"mesh": "FJ1510M",
+"members": [
+"FJ1510M"
+],
+"vol": 2.4591,
+"nf": 2668,
+"b": [
+224.17,
+-158.278,
+684.882,
+300.038,
+-126.894,
+774.908
+]
+},
+{
+"fma": "FMA4755",
+"name": "Right subclavian vein",
+"group": "cardiovascular",
+"mesh": "FJ3587",
+"members": [
+"FJ3587"
+],
+"vol": 2.4588,
+"nf": 368,
+"b": [
+-86.8287,
+-121.793,
+1327.73,
+-22.3423,
+-108.497,
+1351.5501
+]
+},
+{
+"fma": "FMA46293",
+"name": "Left digastric",
+"group": "muscular",
+"mesh": "FJ1578",
+"members": [
+"FJ1578",
+"FJ1555",
+"FJ1560"
+],
+"vol": 3.0894000000000004,
+"nf": 3284,
+"b": [
+2.5083,
+-158.4545,
+1428.597,
+56.2016,
+-66.212,
+1495.0374
+]
+},
+{
+"fma": "FMA24451",
+"name": "Proximal phalanx of right index finger",
+"group": "skeletal",
+"mesh": "FJ3322",
+"members": [
+"FJ3322"
+],
+"vol": 2.4438,
+"nf": 386,
+"b": [
+-302.765,
+-156.758,
+685.819,
+-280.952,
+-134.093,
+723.197
+]
+},
+{
+"fma": "FMA7488",
+"name": "Xiphoid process",
+"group": "skeletal",
+"mesh": "FJ3153",
+"members": [
+"FJ3153"
+],
+"vol": 2.4336,
+"nf": 922,
+"b": [
+-10.3378,
+-213.353,
+1164.02,
+10.6039,
+-198.509,
+1184.5
+]
+},
+{
+"fma": "FMA22851",
+"name": "Medial lumbar intertransversarius",
+"group": "muscular",
+"mesh": "FJ1548",
+"members": [
+"FJ1548",
+"FJ1548M"
+],
+"vol": 4.6632,
+"nf": 3472,
+"b": [
+-46.3993,
+-72.881,
+938.7379,
+46.3993,
+-57.0992,
+1051.2802
+]
+},
+{
+"fma": "FMA45972",
+"name": "Medial head of left flexor hallucis brevis",
+"group": "muscular",
+"mesh": "FJ1396M",
+"members": [
+"FJ1396M"
+],
+"vol": 2.3582,
+"nf": 992,
+"b": [
+68.1456,
+-195.006,
+-69.0187,
+95.2413,
+-118.076,
+-31.2599
+]
+},
+{
+"fma": "FMA9710",
+"name": "Vomer",
+"group": "skeletal",
+"mesh": "FJ3395",
+"members": [
+"FJ3395"
+],
+"vol": 2.3542,
+"nf": 7218,
+"b": [
+-6.1112,
+-165.807,
+1474.59,
+4.811,
+-110.747,
+1518.11
+]
+},
+{
+"fma": "FMA24446",
+"name": "Right capitate",
+"group": "skeletal",
+"mesh": "FJ3361",
+"members": [
+"FJ3361"
+],
+"vol": 2.3434,
+"nf": 428,
+"b": [
+-264.482,
+-127.492,
+782.191,
+-248.401,
+-110.534,
+804.597
+]
+},
+{
+"fma": "FMA45971",
+"name": "Medial head of right flexor hallucis brevis",
+"group": "muscular",
+"mesh": "FJ1396",
+"members": [
+"FJ1396"
+],
+"vol": 2.3231,
+"nf": 992,
+"b": [
+-95.2413,
+-195.0058,
+-69.0187,
+-68.1456,
+-118.0758,
+-31.2599
+]
+},
+{
+"fma": "FMA42398",
+"name": "Set of lumbricals of right hand",
+"group": "muscular",
+"mesh": "FJ1510",
+"members": [
+"FJ1510"
+],
+"vol": 2.3106,
+"nf": 2668,
+"b": [
+-300.0384,
+-158.2781,
+684.8818,
+-224.1699,
+-126.8358,
+774.908
+]
+},
+{
+"fma": "FMA13900",
+"name": "Intervertebral disk of seventh cervical vertebra",
+"group": "skeletal",
+"mesh": "FJ3221",
+"members": [
+"FJ3221"
+],
+"vol": 2.3027,
+"nf": 1092,
+"b": [
+-16.3312,
+-87.6123,
+1360.0,
+14.939,
+-69.7753,
+1371.67
+]
+},
+{
+"fma": "FMA14753",
+"name": "Left renal artery",
+"group": "cardiovascular",
+"mesh": "FJ2046",
+"members": [
+"FJ2046"
+],
+"vol": 2.2889,
+"nf": 288,
+"b": [
+3.604,
+-120.3663,
+1036.3922,
+39.4612,
+-96.7569,
+1049.7913
+]
+},
+{
+"fma": "FMA71916",
+"name": "Proximal phalanx of left ring finger",
+"group": "skeletal",
+"mesh": "FJ3317",
+"members": [
+"FJ3317"
+],
+"vol": 2.2852,
+"nf": 376,
+"b": [
+240.492,
+-161.93,
+690.052,
+253.886,
+-135.709,
+728.958
+]
+},
+{
+"fma": "FMA24453",
+"name": "Proximal phalanx of right ring finger",
+"group": "skeletal",
+"mesh": "FJ3326",
+"members": [
+"FJ3326"
+],
+"vol": 2.2799,
+"nf": 376,
+"b": [
+-253.824,
+-161.977,
+689.968,
+-240.591,
+-135.658,
+728.932
+]
+},
+{
+"fma": "FMA24447",
+"name": "Left capitate",
+"group": "skeletal",
+"mesh": "FJ3257",
+"members": [
+"FJ3257"
+],
+"vol": 2.2593,
+"nf": 402,
+"b": [
+248.61,
+-127.351,
+782.164,
+264.288,
+-110.573,
+804.588
+]
+},
+{
+"fma": "FMA14339",
+"name": "Left hepatic vein",
+"group": "cardiovascular",
+"mesh": "FJ2415",
+"members": [
+"FJ2415"
+],
+"vol": 2.2529,
+"nf": 1386,
+"b": [
+-12.046,
+-171.8143,
+1126.3831,
+51.9228,
+-117.3422,
+1164.3707
+]
+},
+{
+"fma": "FMA37391",
+"name": "Left opponens pollicis",
+"group": "muscular",
+"mesh": "FJ1501M",
+"members": [
+"FJ1501M"
+],
+"vol": 2.2049,
+"nf": 956,
+"b": [
+258.041,
+-148.969,
+773.83,
+305.86,
+-130.379,
+806.003
+]
+},
+{
+"fma": "FMA68321",
+"name": "Right anterior basal segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2452",
+"members": [
+"FJ2452",
+"FJ2493",
+"FJ2494"
+],
+"vol": 2.6464000000000003,
+"nf": 2260,
+"b": [
+-116.54,
+-94.9009,
+1180.45,
+-35.0881,
+-54.1487,
+1237.57
+]
+},
+{
+"fma": "FMA18887",
+"name": "Right internal iliac vein",
+"group": "cardiovascular",
+"mesh": "FJ3570",
+"members": [
+"FJ3570",
+"FJ3607"
+],
+"vol": 3.2486,
+"nf": 310,
+"b": [
+-31.7356,
+-105.154,
+853.71,
+-18.9735,
+-36.5898,
+914.723
+]
+},
+{
+"fma": "FMA37387",
+"name": "Left abductor pollicis brevis",
+"group": "muscular",
+"mesh": "FJ1483M",
+"members": [
+"FJ1483M"
+],
+"vol": 2.1386,
+"nf": 744,
+"b": [
+263.352,
+-152.743,
+769.911,
+302.539,
+-123.023,
+808.087
+]
+},
+{
+"fma": "FMA3941",
+"name": "Right common carotid artery",
+"group": "cardiovascular",
+"mesh": "FJ3564",
+"members": [
+"FJ3564"
+],
+"vol": 2.1259,
+"nf": 884,
+"b": [
+-21.2579,
+-117.548,
+1329.42,
+-8.6144,
+-105.383,
+1373.38
+]
+},
+{
+"fma": "FMA68214",
+"name": "Medial segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2451",
+"members": [
+"FJ2451",
+"FJ2506",
+"FJ2507",
+"FJ2508"
+],
+"vol": 3.7962000000000002,
+"nf": 5346,
+"b": [
+-78.6789,
+-173.81,
+1180.26,
+-34.5695,
+-97.0311,
+1235.5
+]
+},
+{
+"fma": "FMA68213",
+"name": "Right posterior segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2458",
+"members": [
+"FJ2458",
+"FJ2515",
+"FJ2516",
+"FJ2517",
+"FJ2519",
+"FJ2518"
+],
+"vol": 3.2097,
+"nf": 4336,
+"b": [
+-99.6154,
+-87.1675,
+1275.0,
+-28.763,
+-39.6431,
+1323.49
+]
+},
+{
+"fma": "FMA68216",
+"name": "Right superior segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2459",
+"members": [
+"FJ2459",
+"FJ2496",
+"FJ2499",
+"FJ2495",
+"FJ2498",
+"FJ2501",
+"FJ2497",
+"FJ2502",
+"FJ2500"
+],
+"vol": 4.3729000000000005,
+"nf": 7716,
+"b": [
+-87.7648,
+-81.4858,
+1221.54,
+-21.2625,
+-24.1718,
+1293.17
+]
+},
+{
+"fma": "FMA71915",
+"name": "Proximal phalanx of left index finger",
+"group": "skeletal",
+"mesh": "FJ3313",
+"members": [
+"FJ3313"
+],
+"vol": 2.0562,
+"nf": 392,
+"b": [
+280.814,
+-157.057,
+685.721,
+302.81,
+-134.089,
+723.356
+]
+},
+{
+"fma": "FMA46288",
+"name": "Inferior oblique part of left longus colli",
+"group": "muscular",
+"mesh": "FJ1557",
+"members": [
+"FJ1557"
+],
+"vol": 2.0494,
+"nf": 1960,
+"b": [
+2.1827,
+-90.1774,
+1311.7755,
+23.696,
+-69.2168,
+1391.4171
+]
+},
+{
+"fma": "FMA10458",
+"name": "Intervertebral disk of first thoracic vertebra",
+"group": "skeletal",
+"mesh": "FJ3222",
+"members": [
+"FJ3222"
+],
+"vol": 2.047,
+"nf": 1232,
+"b": [
+-17.064,
+-83.7819,
+1341.9,
+15.5358,
+-63.9087,
+1354.75
+]
+},
+{
+"fma": "FMA14668",
+"name": "Common hepatic duct",
+"group": "digestive",
+"mesh": "FJ3079",
+"members": [
+"FJ3079"
+],
+"vol": 2.0402,
+"nf": 1364,
+"b": [
+-43.682,
+-144.508,
+1019.58,
+-17.863,
+-107.037,
+1103.87
+]
+},
+{
+"fma": "FMA37390",
+"name": "Right opponens pollicis",
+"group": "muscular",
+"mesh": "FJ1501",
+"members": [
+"FJ1501"
+],
+"vol": 2.0179,
+"nf": 956,
+"b": [
+-305.8598,
+-149.0451,
+773.8299,
+-258.0411,
+-130.3787,
+806.0035
+]
+},
+{
+"fma": "FMA50735",
+"name": "Hepatic portal vein",
+"group": "cardiovascular",
+"mesh": "FJ1853",
+"members": [
+"FJ1853"
+],
+"vol": 1.9966,
+"nf": 3582,
+"b": [
+-21.4596,
+-144.2211,
+1062.3177,
+-7.0758,
+-123.5871,
+1111.1254
+]
+},
+{
+"fma": "FMA22734",
+"name": "Left radial artery",
+"group": "cardiovascular",
+"mesh": "FJ2242",
+"members": [
+"FJ2242"
+],
+"vol": 1.9956,
+"nf": 7764,
+"b": [
+213.6079,
+-127.1305,
+791.18,
+279.5245,
+-83.1485,
+1024.4523
+]
+},
+{
+"fma": "FMA22733",
+"name": "Right radial artery",
+"group": "cardiovascular",
+"mesh": "FJ2294",
+"members": [
+"FJ2294"
+],
+"vol": 1.9948,
+"nf": 7472,
+"b": [
+-279.5193,
+-127.1265,
+791.1782,
+-213.6081,
+-83.1475,
+1024.4541
+]
+},
+{
+"fma": "FMA46284",
+"name": "Superior oblique part of left longus colli",
+"group": "muscular",
+"mesh": "FJ1600",
+"members": [
+"FJ1600"
+],
+"vol": 1.9529,
+"nf": 2200,
+"b": [
+-0.5602,
+-90.9446,
+1404.7574,
+24.7182,
+-73.9532,
+1471.9618
+]
+},
+{
+"fma": "FMA19387",
+"name": "Right seminal vesicle",
+"group": "reproductive",
+"mesh": "FJ3143",
+"members": [
+"FJ3143"
+],
+"vol": 1.9425,
+"nf": 360,
+"b": [
+-35.3238,
+-75.0521,
+788.881,
+-3.6315,
+-54.8706,
+818.284
+]
+},
+{
+"fma": "FMA49916",
+"name": "Left superior pulmonary vein",
+"group": "cardiovascular",
+"mesh": "FJ2933",
+"members": [
+"FJ2933",
+"FJ2925"
+],
+"vol": 3.1324,
+"nf": 886,
+"b": [
+33.6998,
+-110.848,
+1218.88,
+81.8161,
+-81.5478,
+1273.22
+]
+},
+{
+"fma": "FMA68228",
+"name": "Left superior segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2448",
+"members": [
+"FJ2448",
+"FJ2479",
+"FJ2484",
+"FJ2482",
+"FJ2480",
+"FJ2483",
+"FJ2485"
+],
+"vol": 3.451,
+"nf": 1144,
+"b": [
+35.9723,
+-71.3321,
+1227.59,
+90.9075,
+-33.6608,
+1294.14
+]
+},
+{
+"fma": "FMA19388",
+"name": "Left seminal vesicle",
+"group": "reproductive",
+"mesh": "FJ3137",
+"members": [
+"FJ3137"
+],
+"vol": 1.8825,
+"nf": 370,
+"b": [
+2.3585,
+-74.9583,
+788.843,
+34.014,
+-55.2228,
+818.317
+]
+},
+{
+"fma": "FMA22798",
+"name": "Left ulnar artery",
+"group": "cardiovascular",
+"mesh": "FJ2258",
+"members": [
+"FJ2258"
+],
+"vol": 1.8644,
+"nf": 7114,
+"b": [
+211.0475,
+-131.0764,
+794.6804,
+243.7317,
+-76.9814,
+1024.4484
+]
+},
+{
+"fma": "FMA22797",
+"name": "Right ulnar artery",
+"group": "cardiovascular",
+"mesh": "FJ2310",
+"members": [
+"FJ2310"
+],
+"vol": 1.8642,
+"nf": 6876,
+"b": [
+-243.7334,
+-131.0774,
+794.6754,
+-211.0454,
+-76.9818,
+1024.4547
+]
+},
+{
+"fma": "FMA46321",
+"name": "Right mylohyoid",
+"group": "muscular",
+"mesh": "FJ1583",
+"members": [
+"FJ1583"
+],
+"vol": 1.8601,
+"nf": 1956,
+"b": [
+-26.7491,
+-158.8396,
+1431.6697,
+-0.6329,
+-122.1951,
+1455.8788
+]
+},
+{
+"fma": "FMA18888",
+"name": "Left internal iliac vein",
+"group": "cardiovascular",
+"mesh": "FJ3469",
+"members": [
+"FJ3469"
+],
+"vol": 1.8557,
+"nf": 208,
+"b": [
+12.6147,
+-89.9084,
+855.922,
+24.0742,
+-29.8353,
+914.392
+]
+},
+{
+"fma": "FMA24448",
+"name": "Right hamate",
+"group": "skeletal",
+"mesh": "FJ3367",
+"members": [
+"FJ3367"
+],
+"vol": 1.8529,
+"nf": 522,
+"b": [
+-251.928,
+-133.931,
+781.293,
+-236.6,
+-111.406,
+800.653
+]
+},
+{
+"fma": "FMA46322",
+"name": "Left mylohyoid",
+"group": "muscular",
+"mesh": "FJ1562",
+"members": [
+"FJ1562"
+],
+"vol": 1.8516,
+"nf": 1938,
+"b": [
+-0.6578,
+-158.8284,
+1431.6226,
+25.4609,
+-122.1951,
+1455.8788
+]
+},
+{
+"fma": "FMA37386",
+"name": "Right abductor pollicis brevis",
+"group": "muscular",
+"mesh": "FJ1483",
+"members": [
+"FJ1483"
+],
+"vol": 1.8248,
+"nf": 744,
+"b": [
+-302.5393,
+-152.7434,
+769.9113,
+-263.3523,
+-123.0234,
+808.1639
+]
+},
+{
+"fma": "FMA24450",
+"name": "Proximal phalanx of right thumb",
+"group": "skeletal",
+"mesh": "FJ3327",
+"members": [
+"FJ3327"
+],
+"vol": 1.8086,
+"nf": 318,
+"b": [
+-318.809,
+-164.883,
+735.607,
+-298.649,
+-142.653,
+767.198
+]
+},
+{
+"fma": "FMA24449",
+"name": "Left hamate",
+"group": "skeletal",
+"mesh": "FJ3261",
+"members": [
+"FJ3261"
+],
+"vol": 1.7938,
+"nf": 452,
+"b": [
+236.597,
+-133.982,
+781.256,
+251.57,
+-111.322,
+800.631
+]
+},
+{
+"fma": "FMA37397",
+"name": "Abductor digiti minimi of left hand",
+"group": "muscular",
+"mesh": "FJ1466M",
+"members": [
+"FJ1466M"
+],
+"vol": 1.7923,
+"nf": 508,
+"b": [
+220.817,
+-148.906,
+729.636,
+238.181,
+-130.624,
+794.682
+]
+},
+{
+"fma": "FMA65470",
+"name": "Proximal phalanx of left thumb",
+"group": "skeletal",
+"mesh": "FJ3318",
+"members": [
+"FJ3318"
+],
+"vol": 1.7827,
+"nf": 346,
+"b": [
+298.694,
+-164.753,
+735.529,
+318.619,
+-142.629,
+767.168
+]
+},
+{
+"fma": "FMA37396",
+"name": "Abductor digiti minimi of right hand",
+"group": "muscular",
+"mesh": "FJ1466",
+"members": [
+"FJ1466"
+],
+"vol": 1.7766,
+"nf": 508,
+"b": [
+-238.1811,
+-149.0262,
+729.6359,
+-220.8173,
+-130.6242,
+794.6818
+]
+},
+{
+"fma": "FMA49911",
+"name": "Right inferior pulmonary vein",
+"group": "cardiovascular",
+"mesh": "FJ3040",
+"members": [
+"FJ3040"
+],
+"vol": 1.7762,
+"nf": 196,
+"b": [
+-33.8068,
+-89.0205,
+1211.28,
+-6.283,
+-76.0429,
+1228.89
+]
+},
+{
+"fma": "FMA68222",
+"name": "Left anterior segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2467",
+"members": [
+"FJ2467",
+"FJ2443",
+"FJ2469",
+"FJ2473",
+"FJ2468",
+"FJ2472",
+"FJ2474",
+"FJ2471"
+],
+"vol": 4.4433,
+"nf": 1626,
+"b": [
+31.516,
+-160.37,
+1245.92,
+92.2604,
+-84.4788,
+1294.65
+]
+},
+{
+"fma": "FMA32651",
+"name": "Distal phalanx of left big toe",
+"group": "skeletal",
+"mesh": "FJ3182",
+"members": [
+"FJ3182"
+],
+"vol": 1.7422,
+"nf": 378,
+"b": [
+102.504,
+-235.919,
+-70.0065,
+125.056,
+-210.725,
+-59.0411
+]
+},
+{
+"fma": "FMA4754",
+"name": "Right internal jugular vein",
+"group": "cardiovascular",
+"mesh": "FJ3585",
+"members": [
+"FJ3585"
+],
+"vol": 1.7124,
+"nf": 226,
+"b": [
+-31.14,
+-122.075,
+1340.48,
+-21.7121,
+-112.887,
+1381.74
+]
+},
+{
+"fma": "FMA32650",
+"name": "Distal phalanx of right big toe",
+"group": "skeletal",
+"mesh": "FJ3192",
+"members": [
+"FJ3192"
+],
+"vol": 1.7062,
+"nf": 440,
+"b": [
+-125.119,
+-236.044,
+-69.8979,
+-102.398,
+-210.782,
+-59.0054
+]
+},
+{
+"fma": "FMA59802",
+"name": "Right submandibular gland",
+"group": "digestive",
+"mesh": "FJ2768",
+"members": [
+"FJ2768"
+],
+"vol": 1.7004,
+"nf": 228,
+"b": [
+-31.5539,
+-141.35,
+1438.4399,
+-15.6831,
+-118.612,
+1460.83
+]
+},
+{
+"fma": "FMA59803",
+"name": "Left submandibular gland",
+"group": "digestive",
+"mesh": "FJ2766",
+"members": [
+"FJ2766"
+],
+"vol": 1.6754,
+"nf": 228,
+"b": [
+14.3972,
+-141.519,
+1438.4399,
+30.2661,
+-118.591,
+1460.8001
+]
+},
+{
+"fma": "FMA22550",
+"name": "Right fibularis tertius",
+"group": "muscular",
+"mesh": "FJ1411",
+"members": [
+"FJ1411"
+],
+"vol": 1.6601,
+"nf": 1416,
+"b": [
+-120.0372,
+-102.7728,
+-53.9719,
+-89.7975,
+-62.8372,
+78.8055
+]
+},
+{
+"fma": "FMA25058",
+"name": "Intervertebral disk of axis",
+"group": "skeletal",
+"mesh": "FJ3202",
+"members": [
+"FJ3202"
+],
+"vol": 1.6566,
+"nf": 3712,
+"b": [
+-13.4404,
+-87.2534,
+1441.45,
+11.684,
+-69.2213,
+1450.9399
+]
+},
+{
+"fma": "FMA52749",
+"name": "Hyoid bone",
+"group": "skeletal",
+"mesh": "FJ2772",
+"members": [
+"FJ2772"
+],
+"vol": 1.6538,
+"nf": 1196,
+"b": [
+-19.5242,
+-129.0,
+1422.37,
+18.2825,
+-94.4187,
+1440.86
+]
+},
+{
+"fma": "FMA68226",
+"name": "Superior lingular bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2540",
+"members": [
+"FJ2540",
+"FJ2476",
+"FJ2477",
+"FJ2478"
+],
+"vol": 2.0677,
+"nf": 664,
+"b": [
+73.2577,
+-131.062,
+1221.88,
+113.366,
+-79.9226,
+1257.03
+]
+},
+{
+"fma": "FMA5011",
+"name": "Accessory hemiazygos vein",
+"group": "cardiovascular",
+"mesh": "FJ1981",
+"members": [
+"FJ1981"
+],
+"vol": 1.617,
+"nf": 4532,
+"b": [
+-14.9129,
+-131.8239,
+1199.0421,
+31.9331,
+-42.8484,
+1327.7472
+]
+},
+{
+"fma": "FMA13899",
+"name": "Intervertebral disk of sixth cervical vertebra",
+"group": "skeletal",
+"mesh": "FJ3220",
+"members": [
+"FJ3220"
+],
+"vol": 1.6162,
+"nf": 892,
+"b": [
+-14.826,
+-90.3012,
+1377.1801,
+13.355,
+-73.5229,
+1386.75
+]
+},
+{
+"fma": "FMA24435",
+"name": "Right scaphoid",
+"group": "skeletal",
+"mesh": "FJ3383",
+"members": [
+"FJ3383"
+],
+"vol": 1.5987,
+"nf": 322,
+"b": [
+-273.06,
+-126.663,
+796.354,
+-249.332,
+-111.574,
+811.79
+]
+},
+{
+"fma": "FMA24436",
+"name": "Left scaphoid",
+"group": "skeletal",
+"mesh": "FJ3278",
+"members": [
+"FJ3278"
+],
+"vol": 1.5912,
+"nf": 312,
+"b": [
+249.452,
+-126.444,
+796.22,
+272.977,
+-111.527,
+811.682
+]
+},
+{
+"fma": "FMA22951",
+"name": "Right ulnar vein",
+"group": "cardiovascular",
+"mesh": "FJ2312",
+"members": [
+"FJ2312"
+],
+"vol": 1.5911,
+"nf": 6076,
+"b": [
+-250.1656,
+-134.2289,
+814.2362,
+-210.8402,
+-83.8588,
+1023.3781
+]
+},
+{
+"fma": "FMA22952",
+"name": "Left ulnar vein",
+"group": "cardiovascular",
+"mesh": "FJ2260",
+"members": [
+"FJ2260"
+],
+"vol": 1.5907,
+"nf": 5918,
+"b": [
+210.8427,
+-134.2273,
+814.2353,
+250.1624,
+-83.8574,
+1023.3766
+]
+},
+{
+"fma": "FMA32532",
+"name": "Right rectus capitis posterior minor",
+"group": "muscular",
+"mesh": "FJ1590",
+"members": [
+"FJ1590"
+],
+"vol": 1.5554,
+"nf": 886,
+"b": [
+-24.2783,
+-44.5604,
+1465.3087,
+-0.3786,
+-17.3135,
+1492.2013
+]
+},
+{
+"fma": "FMA13897",
+"name": "Intervertebral disk of fourth cervical vertebra",
+"group": "skeletal",
+"mesh": "FJ3218",
+"members": [
+"FJ3218"
+],
+"vol": 1.5551,
+"nf": 926,
+"b": [
+-13.3902,
+-91.2835,
+1408.71,
+12.0673,
+-74.2152,
+1419.33
+]
+},
+{
+"fma": "FMA49913",
+"name": "Left inferior pulmonary vein",
+"group": "cardiovascular",
+"mesh": "FJ2955",
+"members": [
+"FJ2955"
+],
+"vol": 1.5518,
+"nf": 556,
+"b": [
+32.8489,
+-91.3169,
+1214.12,
+72.9742,
+-70.9183,
+1236.36
+]
+},
+{
+"fma": "FMA68211",
+"name": "Right apical segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2454",
+"members": [
+"FJ2454",
+"FJ2520",
+"FJ2522",
+"FJ2521",
+"FJ2524",
+"FJ2523",
+"FJ2525",
+"FJ2526"
+],
+"vol": 2.6938,
+"nf": 4504,
+"b": [
+-47.6674,
+-117.639,
+1280.88,
+-25.2082,
+-60.3698,
+1347.85
+]
+},
+{
+"fma": "FMA13898",
+"name": "Intervertebral disk of fifth cervical vertebra",
+"group": "skeletal",
+"mesh": "FJ3219",
+"members": [
+"FJ3219"
+],
+"vol": 1.547,
+"nf": 956,
+"b": [
+-14.8096,
+-91.9798,
+1392.57,
+13.479,
+-75.5214,
+1403.33
+]
+},
+{
+"fma": "FMA32533",
+"name": "Left rectus capitis posterior minor",
+"group": "muscular",
+"mesh": "FJ1568",
+"members": [
+"FJ1568"
+],
+"vol": 1.529,
+"nf": 860,
+"b": [
+-0.0341,
+-43.0914,
+1465.37,
+24.1869,
+-17.3115,
+1492.2073
+]
+},
+{
+"fma": "FMA24443",
+"name": "Right trapezium",
+"group": "skeletal",
+"mesh": "FJ3388",
+"members": [
+"FJ3388"
+],
+"vol": 1.509,
+"nf": 434,
+"b": [
+-281.722,
+-134.576,
+785.805,
+-264.938,
+-117.73,
+805.733
+]
+},
+{
+"fma": "FMA66791",
+"name": "Proximal phalanx of left little finger",
+"group": "skeletal",
+"mesh": "FJ3314",
+"members": [
+"FJ3314"
+],
+"vol": 1.501,
+"nf": 274,
+"b": [
+222.227,
+-159.461,
+703.385,
+236.294,
+-138.668,
+735.79
+]
+},
+{
+"fma": "FMA24444",
+"name": "Left trapezium",
+"group": "skeletal",
+"mesh": "FJ3283",
+"members": [
+"FJ3283"
+],
+"vol": 1.4884,
+"nf": 356,
+"b": [
+264.781,
+-134.554,
+785.747,
+281.795,
+-117.71,
+805.793
+]
+},
+{
+"fma": "FMA49914",
+"name": "Right superior pulmonary vein",
+"group": "cardiovascular",
+"mesh": "FJ3020",
+"members": [
+"FJ3020"
+],
+"vol": 1.4855,
+"nf": 324,
+"b": [
+-37.1408,
+-106.536,
+1234.9301,
+-14.0164,
+-88.3313,
+1261.77
+]
+},
+{
+"fma": "FMA24454",
+"name": "Proximal phalanx of right little finger",
+"group": "skeletal",
+"mesh": "FJ3323",
+"members": [
+"FJ3323"
+],
+"vol": 1.483,
+"nf": 314,
+"b": [
+-236.329,
+-159.523,
+703.356,
+-222.152,
+-138.721,
+735.956
+]
+},
+{
+"fma": "FMA50737",
+"name": "Celiac artery",
+"group": "cardiovascular",
+"mesh": "FJ1846",
+"members": [
+"FJ1846"
+],
+"vol": 1.479,
+"nf": 238,
+"b": [
+1.0243,
+-130.8517,
+1077.536,
+12.3123,
+-107.5649,
+1089.8942
+]
+},
+{
+"fma": "FMA68212",
+"name": "Right anterior segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2453",
+"members": [
+"FJ2453",
+"FJ2509",
+"FJ2510",
+"FJ2513",
+"FJ2514",
+"FJ2512",
+"FJ2511"
+],
+"vol": 2.9206,
+"nf": 5608,
+"b": [
+-91.4663,
+-148.257,
+1258.17,
+-20.2847,
+-81.5367,
+1295.98
+]
+},
+{
+"fma": "FMA22551",
+"name": "Left fibularis tertius",
+"group": "muscular",
+"mesh": "FJ1411M",
+"members": [
+"FJ1411M"
+],
+"vol": 1.4739,
+"nf": 1416,
+"b": [
+89.9212,
+-102.773,
+-53.9719,
+119.982,
+-62.8728,
+78.8055
+]
+},
+{
+"fma": "FMA4068",
+"name": "Left internal thoracic artery",
+"group": "cardiovascular",
+"mesh": "FJ1972",
+"members": [
+"FJ1972"
+],
+"vol": 1.4737,
+"nf": 3642,
+"b": [
+12.207,
+-200.7967,
+1171.8,
+41.4745,
+-100.7503,
+1352.2375
+]
+},
+{
+"fma": "FMA3969",
+"name": "Right internal thoracic artery",
+"group": "cardiovascular",
+"mesh": "FJ1937",
+"members": [
+"FJ1937"
+],
+"vol": 1.4565,
+"nf": 3546,
+"b": [
+-40.5781,
+-200.8021,
+1171.7926,
+-12.2009,
+-100.5141,
+1349.3616
+]
+},
+{
+"fma": "FMA13896",
+"name": "Intervertebral disk of third cervical vertebra",
+"group": "skeletal",
+"mesh": "FJ3213",
+"members": [
+"FJ3213"
+],
+"vol": 1.456,
+"nf": 770,
+"b": [
+-11.9711,
+-88.691,
+1426.89,
+10.6614,
+-72.6619,
+1433.07
+]
+},
+{
+"fma": "FMA9615",
+"name": "Cricoid cartilage",
+"group": "respiratory",
+"mesh": "FJ2440",
+"members": [
+"FJ2440"
+],
+"vol": 1.4528,
+"nf": 1702,
+"b": [
+-12.1665,
+-111.469,
+1387.2,
+10.8605,
+-92.6165,
+1404.72
+]
+},
+{
+"fma": "FMA4706",
+"name": "Coronary sinus",
+"group": "cardiovascular",
+"mesh": "FJ2655",
+"members": [
+"FJ2655"
+],
+"vol": 1.3049,
+"nf": 624,
+"b": [
+-5.5224,
+-115.565,
+1197.5,
+43.2693,
+-81.1083,
+1216.6801
+]
+},
+{
+"fma": "FMA81753",
+"name": "Left cervical rotator",
+"group": "muscular",
+"mesh": "FJ1524M",
+"members": [
+"FJ1524M"
+],
+"vol": 1.2983,
+"nf": 3534,
+"b": [
+-0.3893,
+-67.0748,
+1359.25,
+28.5178,
+-42.9894,
+1470.54
+]
+},
+{
+"fma": "FMA32535",
+"name": "Left obliquus capitis superior",
+"group": "muscular",
+"mesh": "FJ1564",
+"members": [
+"FJ1564"
+],
+"vol": 1.2786,
+"nf": 1418,
+"b": [
+29.0698,
+-70.8103,
+1467.0028,
+42.8122,
+-20.4868,
+1491.5907
+]
+},
+{
+"fma": "FMA14773",
+"name": "Splenic artery",
+"group": "cardiovascular",
+"mesh": "FJ3640",
+"members": [
+"FJ3640",
+"FJ2562"
+],
+"vol": 2.0855,
+"nf": 3416,
+"b": [
+1.9408,
+-137.581,
+1068.83,
+100.456,
+-80.4181,
+1094.57
+]
+},
+{
+"fma": "FMA32534",
+"name": "Right obliquus capitis superior",
+"group": "muscular",
+"mesh": "FJ1585",
+"members": [
+"FJ1585"
+],
+"vol": 1.261,
+"nf": 1410,
+"b": [
+-43.0503,
+-71.2873,
+1468.6713,
+-29.1242,
+-20.4818,
+1491.608
+]
+},
+{
+"fma": "FMA77179",
+"name": "Spinalis",
+"group": "muscular",
+"mesh": "FJ1543",
+"members": [
+"FJ1543",
+"FJ1543M"
+],
+"vol": 2.4711,
+"nf": 2384,
+"b": [
+-8.004,
+-43.4525,
+1329.2065,
+7.9614,
+-12.2537,
+1435.42
+]
+},
+{
+"fma": "FMA4758",
+"name": "Right internal thoracic vein",
+"group": "cardiovascular",
+"mesh": "FJ1993",
+"members": [
+"FJ1993"
+],
+"vol": 1.2248,
+"nf": 3038,
+"b": [
+-26.5475,
+-198.4787,
+1183.8733,
+-9.1521,
+-119.3266,
+1330.0526
+]
+},
+{
+"fma": "FMA37471",
+"name": "Flexor digiti minimi brevis of right foot",
+"group": "muscular",
+"mesh": "FJ1391",
+"members": [
+"FJ1391"
+],
+"vol": 1.2173,
+"nf": 786,
+"b": [
+-155.7607,
+-159.9468,
+-71.0547,
+-109.2076,
+-98.1942,
+-53.2491
+]
+},
+{
+"fma": "FMA24438",
+"name": "Left lunate",
+"group": "skeletal",
+"mesh": "FJ3268",
+"members": [
+"FJ3268"
+],
+"vol": 1.2045,
+"nf": 314,
+"b": [
+236.339,
+-127.131,
+797.222,
+252.883,
+-110.628,
+809.888
+]
+},
+{
+"fma": "FMA24437",
+"name": "Right lunate",
+"group": "skeletal",
+"mesh": "FJ3374",
+"members": [
+"FJ3374"
+],
+"vol": 1.1982,
+"nf": 332,
+"b": [
+-252.724,
+-126.924,
+797.461,
+-236.202,
+-110.635,
+809.82
+]
+},
+{
+"fma": "FMA32635",
+"name": "Proximal phalanx of left second toe",
+"group": "skeletal",
+"mesh": "FJ3328",
+"members": [
+"FJ3328"
+],
+"vol": 1.1962,
+"nf": 380,
+"b": [
+111.449,
+-211.624,
+-66.8401,
+133.493,
+-183.485,
+-54.4701
+]
+},
+{
+"fma": "FMA46121",
+"name": "Oblique head of right adductor pollicis",
+"group": "muscular",
+"mesh": "FJ1481",
+"members": [
+"FJ1481"
+],
+"vol": 1.1869,
+"nf": 658,
+"b": [
+-299.3356,
+-147.0701,
+759.749,
+-256.534,
+-123.1617,
+789.7845
+]
+},
+{
+"fma": "FMA37472",
+"name": "Flexor digiti minimi brevis of left foot",
+"group": "muscular",
+"mesh": "FJ1391M",
+"members": [
+"FJ1391M"
+],
+"vol": 1.1825,
+"nf": 786,
+"b": [
+109.225,
+-159.947,
+-71.0547,
+155.761,
+-98.1942,
+-53.2491
+]
+},
+{
+"fma": "FMA18810",
+"name": "Left internal iliac artery",
+"group": "cardiovascular",
+"mesh": "FJ3468",
+"members": [
+"FJ3468"
+],
+"vol": 1.1817,
+"nf": 270,
+"b": [
+22.2715,
+-101.452,
+845.338,
+33.5388,
+-11.7198,
+909.866
+]
+},
+{
+"fma": "FMA18257",
+"name": "Left epididymis",
+"group": "reproductive",
+"mesh": "FJ3136",
+"members": [
+"FJ3136"
+],
+"vol": 1.1787,
+"nf": 238,
+"b": [
+12.9962,
+-159.58,
+699.268,
+23.8831,
+-139.33,
+724.972
+]
+},
+{
+"fma": "FMA32634",
+"name": "Proximal phalanx of right second toe",
+"group": "skeletal",
+"mesh": "FJ3319",
+"members": [
+"FJ3319"
+],
+"vol": 1.1776,
+"nf": 414,
+"b": [
+-133.565,
+-211.68,
+-66.8736,
+-111.346,
+-183.555,
+-54.5464
+]
+},
+{
+"fma": "FMA24456",
+"name": "Middle phalanx of right middle finger",
+"group": "skeletal",
+"mesh": "FJ3306",
+"members": [
+"FJ3306"
+],
+"vol": 1.17,
+"nf": 342,
+"b": [
+-280.202,
+-180.934,
+662.457,
+-266.588,
+-157.799,
+687.807
+]
+},
+{
+"fma": "FMA68231",
+"name": "Left anterior basal segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2535",
+"members": [
+"FJ2535",
+"FJ2536",
+"FJ2538"
+],
+"vol": 2.3762,
+"nf": 732,
+"b": [
+75.1797,
+-141.727,
+1134.99,
+120.672,
+-75.5809,
+1215.23
+]
+},
+{
+"fma": "FMA22948",
+"name": "Right radial vein",
+"group": "cardiovascular",
+"mesh": "FJ2296",
+"members": [
+"FJ2296"
+],
+"vol": 1.1655,
+"nf": 5282,
+"b": [
+-266.9103,
+-125.8291,
+819.8116,
+-213.6975,
+-85.5004,
+1025.8556
+]
+},
+{
+"fma": "FMA22949",
+"name": "Left radial vein",
+"group": "cardiovascular",
+"mesh": "FJ2244",
+"members": [
+"FJ2244"
+],
+"vol": 1.1648,
+"nf": 4932,
+"b": [
+213.701,
+-125.8234,
+819.8338,
+266.9049,
+-85.5006,
+1025.8545
+]
+},
+{
+"fma": "FMA37388",
+"name": "Right flexor pollicis brevis",
+"group": "muscular",
+"mesh": "FJ1469M",
+"members": [
+"FJ1469M"
+],
+"vol": 1.1486,
+"nf": 714,
+"b": [
+256.014,
+-153.121,
+766.555,
+301.25,
+-125.253,
+794.053
+]
+},
+{
+"fma": "FMA23940",
+"name": "Middle phalanx of left middle finger",
+"group": "skeletal",
+"mesh": "FJ3299",
+"members": [
+"FJ3299"
+],
+"vol": 1.1427,
+"nf": 384,
+"b": [
+266.517,
+-180.876,
+662.409,
+280.205,
+-157.858,
+687.767
+]
+},
+{
+"fma": "FMA15391",
+"name": "Inferior mesenteric vein",
+"group": "cardiovascular",
+"mesh": "FJ3443",
+"members": [
+"FJ3443"
+],
+"vol": 1.1388,
+"nf": 1108,
+"b": [
+5.3907,
+-131.082,
+900.429,
+27.0602,
+-111.191,
+1069.5501
+]
+},
+{
+"fma": "FMA3949",
+"name": "Right internal carotid artery",
+"group": "cardiovascular",
+"mesh": "FJ1682",
+"members": [
+"FJ1682"
+],
+"vol": 1.1294,
+"nf": 1272,
+"b": [
+-37.4836,
+-114.5742,
+1434.5039,
+-9.8133,
+-94.0055,
+1537.7415
+]
+},
+{
+"fma": "FMA37401",
+"name": "Opponens digiti minimi of left hand",
+"group": "muscular",
+"mesh": "FJ1482M",
+"members": [
+"FJ1482M"
+],
+"vol": 1.1233,
+"nf": 484,
+"b": [
+227.464,
+-142.573,
+743.63,
+245.419,
+-127.635,
+790.442
+]
+},
+{
+"fma": "FMA4062",
+"name": "Left internal carotid artery",
+"group": "cardiovascular",
+"mesh": "FJ1682M",
+"members": [
+"FJ1682M"
+],
+"vol": 1.107,
+"nf": 1272,
+"b": [
+9.8425,
+-114.555,
+1434.54,
+37.4652,
+-94.0398,
+1537.72
+]
+},
+{
+"fma": "FMA46122",
+"name": "Oblique head of left adductor pollicis",
+"group": "muscular",
+"mesh": "FJ1481M",
+"members": [
+"FJ1481M"
+],
+"vol": 1.0948,
+"nf": 658,
+"b": [
+256.534,
+-147.07,
+759.749,
+299.336,
+-123.162,
+789.784
+]
+},
+{
+"fma": "FMA22968",
+"name": "Right median antebrachial vein",
+"group": "cardiovascular",
+"mesh": "FJ2286",
+"members": [
+"FJ2286"
+],
+"vol": 1.0858,
+"nf": 5386,
+"b": [
+-262.4572,
+-134.5372,
+814.7111,
+-176.2795,
+-72.8594,
+1013.651
+]
+},
+{
+"fma": "FMA22969",
+"name": "Left median antebrachial vein",
+"group": "cardiovascular",
+"mesh": "FJ2234",
+"members": [
+"FJ2234"
+],
+"vol": 1.0846,
+"nf": 5314,
+"b": [
+176.278,
+-134.5416,
+814.7158,
+262.4613,
+-72.8571,
+1013.6502
+]
+},
+{
+"fma": "FMA53646",
+"name": "Left lacrimal bone",
+"group": "skeletal",
+"mesh": "FJ3265",
+"members": [
+"FJ3265"
+],
+"vol": 1.0725,
+"nf": 640,
+"b": [
+7.3194,
+-164.732,
+1497.87,
+17.9311,
+-150.764,
+1526.88
+]
+},
+{
+"fma": "FMA37717",
+"name": "First lumbrical of right foot",
+"group": "muscular",
+"mesh": "FJ1383",
+"members": [
+"FJ1383"
+],
+"vol": 1.0209,
+"nf": 646,
+"b": [
+-113.1083,
+-191.5234,
+-67.1167,
+-77.6868,
+-106.1347,
+-47.4342
+]
+},
+{
+"fma": "FMA68225",
+"name": "Left posterior segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2447",
+"members": [
+"FJ2447",
+"FJ2465",
+"FJ2466"
+],
+"vol": 1.2852,
+"nf": 440,
+"b": [
+62.134,
+-92.2738,
+1286.9301,
+84.0565,
+-54.3488,
+1322.0501
+]
+},
+{
+"fma": "FMA14335",
+"name": "Right renal vein",
+"group": "cardiovascular",
+"mesh": "FJ3577",
+"members": [
+"FJ3577"
+],
+"vol": 1.0111,
+"nf": 332,
+"b": [
+-31.3539,
+-117.223,
+1021.09,
+-8.9889,
+-92.2295,
+1033.2
+]
+},
+{
+"fma": "FMA18256",
+"name": "Right epididymis",
+"group": "reproductive",
+"mesh": "FJ3141",
+"members": [
+"FJ3141"
+],
+"vol": 1.0054,
+"nf": 76,
+"b": [
+-26.0834,
+-159.387,
+700.684,
+-16.7162,
+-140.176,
+724.878
+]
+},
+{
+"fma": "FMA54738",
+"name": "Left inferior nasal concha",
+"group": "skeletal",
+"mesh": "FJ3263",
+"members": [
+"FJ3263"
+],
+"vol": 1.0023,
+"nf": 738,
+"b": [
+4.5912,
+-169.48,
+1482.66,
+15.9399,
+-133.951,
+1498.0501
+]
+},
+{
+"fma": "FMA18809",
+"name": "Right internal iliac artery",
+"group": "cardiovascular",
+"mesh": "FJ3569",
+"members": [
+"FJ3569"
+],
+"vol": 1.0012,
+"nf": 276,
+"b": [
+-36.0307,
+-112.467,
+850.365,
+-27.2349,
+-27.4522,
+910.766
+]
+},
+{
+"fma": "FMA23942",
+"name": "Middle phalanx of left ring finger",
+"group": "skeletal",
+"mesh": "FJ3291",
+"members": [
+"FJ3291"
+],
+"vol": 0.998,
+"nf": 340,
+"b": [
+242.782,
+-180.547,
+669.821,
+254.532,
+-156.794,
+693.684
+]
+},
+{
+"fma": "FMA32636",
+"name": "Proximal phalanx of right third toe",
+"group": "skeletal",
+"mesh": "FJ3320",
+"members": [
+"FJ3320"
+],
+"vol": 0.9944,
+"nf": 422,
+"b": [
+-145.902,
+-202.841,
+-67.645,
+-125.076,
+-174.436,
+-56.2044
+]
+},
+{
+"fma": "FMA24440",
+"name": "Left triquetral",
+"group": "skeletal",
+"mesh": "FJ3285",
+"members": [
+"FJ3285"
+],
+"vol": 0.9936,
+"nf": 304,
+"b": [
+231.821,
+-129.807,
+788.949,
+242.731,
+-114.425,
+802.52
+]
+},
+{
+"fma": "FMA32637",
+"name": "Proximal phalanx of left third toe",
+"group": "skeletal",
+"mesh": "FJ3311",
+"members": [
+"FJ3311"
+],
+"vol": 0.9924,
+"nf": 408,
+"b": [
+125.132,
+-202.834,
+-67.6983,
+145.808,
+-174.617,
+-55.9134
+]
+},
+{
+"fma": "FMA32640",
+"name": "Proximal phalanx of right little toe",
+"group": "skeletal",
+"mesh": "FJ3324",
+"members": [
+"FJ3324"
+],
+"vol": 0.9899,
+"nf": 406,
+"b": [
+-164.837,
+-174.084,
+-69.8932,
+-142.885,
+-148.711,
+-60.0473
+]
+},
+{
+"fma": "FMA24457",
+"name": "Middle phalanx of right ring finger",
+"group": "skeletal",
+"mesh": "FJ3292",
+"members": [
+"FJ3292"
+],
+"vol": 0.965,
+"nf": 316,
+"b": [
+-254.293,
+-180.567,
+669.704,
+-242.763,
+-156.536,
+693.604
+]
+},
+{
+"fma": "FMA53645",
+"name": "Right lacrimal bone",
+"group": "skeletal",
+"mesh": "FJ3371",
+"members": [
+"FJ3371"
+],
+"vol": 0.9579,
+"nf": 702,
+"b": [
+-18.0419,
+-165.51,
+1501.88,
+-7.4865,
+-150.947,
+1527.35
+]
+},
+{
+"fma": "FMA32641",
+"name": "Proximal phalanx of left little toe",
+"group": "skeletal",
+"mesh": "FJ3315",
+"members": [
+"FJ3315"
+],
+"vol": 0.9503,
+"nf": 396,
+"b": [
+142.938,
+-174.019,
+-69.8092,
+164.79,
+-148.775,
+-59.9871
+]
+},
+{
+"fma": "FMA24439",
+"name": "Right triquetral",
+"group": "skeletal",
+"mesh": "FJ3390",
+"members": [
+"FJ3390"
+],
+"vol": 0.9493,
+"nf": 170,
+"b": [
+-242.766,
+-129.736,
+788.769,
+-232.157,
+-114.631,
+802.59
+]
+},
+{
+"fma": "FMA14331",
+"name": "Splenic vein",
+"group": "cardiovascular",
+"mesh": "FJ3641",
+"members": [
+"FJ3641"
+],
+"vol": 0.9259,
+"nf": 1144,
+"b": [
+-12.0303,
+-124.083,
+1051.26,
+99.8501,
+-83.0722,
+1091.78
+]
+},
+{
+"fma": "FMA32638",
+"name": "Proximal phalanx of right fourth toe",
+"group": "skeletal",
+"mesh": "FJ3321",
+"members": [
+"FJ3321"
+],
+"vol": 0.8941,
+"nf": 438,
+"b": [
+-155.93,
+-188.428,
+-69.741,
+-134.339,
+-164.379,
+-56.4986
+]
+},
+{
+"fma": "FMA54737",
+"name": "Right inferior nasal concha",
+"group": "skeletal",
+"mesh": "FJ3369",
+"members": [
+"FJ3369"
+],
+"vol": 0.8803,
+"nf": 714,
+"b": [
+-16.5321,
+-166.327,
+1478.52,
+-6.6882,
+-129.961,
+1498.48
+]
+},
+{
+"fma": "FMA32639",
+"name": "Proximal phalanx of left fourth toe",
+"group": "skeletal",
+"mesh": "FJ3312",
+"members": [
+"FJ3312"
+],
+"vol": 0.867,
+"nf": 438,
+"b": [
+134.309,
+-188.425,
+-69.7053,
+155.9,
+-164.428,
+-56.5251
+]
+},
+{
+"fma": "FMA71442",
+"name": "Set of anterior cervical intertransversarii",
+"group": "muscular",
+"mesh": "FJ1549M",
+"members": [
+"FJ1549M",
+"FJ1549"
+],
+"vol": 1.654,
+"nf": 2304,
+"b": [
+-37.6019,
+-86.1111,
+1375.23,
+37.6019,
+-72.9545,
+1471.2112
+]
+},
+{
+"fma": "FMA3802",
+"name": "Trunk of right coronary artery",
+"group": "cardiovascular",
+"mesh": "FJ2723",
+"members": [
+"FJ2723"
+],
+"vol": 0.8494,
+"nf": 4502,
+"b": [
+-21.7476,
+-162.494,
+1187.9399,
+20.7385,
+-93.3042,
+1261.07
+]
+},
+{
+"fma": "FMA53648",
+"name": "Left nasal bone",
+"group": "skeletal",
+"mesh": "FJ3272",
+"members": [
+"FJ3272"
+],
+"vol": 0.8439,
+"nf": 438,
+"b": [
+-2.5224,
+-189.467,
+1501.85,
+7.1999,
+-169.29,
+1533.49
+]
+},
+{
+"fma": "FMA3958",
+"name": "Right vertebral artery",
+"group": "cardiovascular",
+"mesh": "FJ1725",
+"members": [
+"FJ1725"
+],
+"vol": 0.8418,
+"nf": 800,
+"b": [
+-33.7156,
+-86.9212,
+1398.3623,
+0.4188,
+-58.5337,
+1506.0717
+]
+},
+{
+"fma": "FMA24455",
+"name": "Middle phalanx of right index finger",
+"group": "skeletal",
+"mesh": "FJ3303",
+"members": [
+"FJ3303"
+],
+"vol": 0.8403,
+"nf": 264,
+"b": [
+-309.0,
+-172.083,
+671.006,
+-294.4,
+-151.309,
+691.476
+]
+},
+{
+"fma": "FMA23938",
+"name": "Middle phalanx of left index finger",
+"group": "skeletal",
+"mesh": "FJ3296",
+"members": [
+"FJ3296"
+],
+"vol": 0.8276,
+"nf": 306,
+"b": [
+294.389,
+-172.057,
+670.975,
+309.001,
+-151.256,
+691.453
+]
+},
+{
+"fma": "FMA14750",
+"name": "Inferior mesenteric artery",
+"group": "cardiovascular",
+"mesh": "FJ3442",
+"members": [
+"FJ3442"
+],
+"vol": 0.8189,
+"nf": 546,
+"b": [
+4.193,
+-136.719,
+899.05,
+18.4559,
+-113.273,
+986.232
+]
+},
+{
+"fma": "FMA24445",
+"name": "Left trapezoid",
+"group": "skeletal",
+"mesh": "FJ3284",
+"members": [
+"FJ3284"
+],
+"vol": 0.8086,
+"nf": 398,
+"b": [
+262.253,
+-128.45,
+782.722,
+273.289,
+-113.645,
+795.27
+]
+},
+{
+"fma": "FMA67936",
+"name": "Left optic tract",
+"group": "nervous",
+"mesh": "FJ1773",
+"members": [
+"FJ1773"
+],
+"vol": 0.7836,
+"nf": 2336,
+"b": [
+-0.0286,
+-107.453,
+1535.9835,
+24.773,
+-69.6032,
+1544.0144
+]
+},
+{
+"fma": "FMA62382",
+"name": "Right optic tract",
+"group": "nervous",
+"mesh": "FJ1820",
+"members": [
+"FJ1820"
+],
+"vol": 0.7832,
+"nf": 2332,
+"b": [
+-26.0833,
+-107.4555,
+1535.9688,
+-1.2707,
+-69.6185,
+1544.0125
+]
+},
+{
+"fma": "FMA23725",
+"name": "Right trapezoid",
+"group": "skeletal",
+"mesh": "FJ3389",
+"members": [
+"FJ3389"
+],
+"vol": 0.775,
+"nf": 360,
+"b": [
+-273.261,
+-128.388,
+782.865,
+-262.14,
+-113.527,
+795.311
+]
+},
+{
+"fma": "FMA24459",
+"name": "Distal phalanx of right thumb",
+"group": "skeletal",
+"mesh": "FJ3198",
+"members": [
+"FJ3198"
+],
+"vol": 0.7424,
+"nf": 240,
+"b": [
+-323.914,
+-173.358,
+719.139,
+-310.263,
+-157.135,
+742.166
+]
+},
+{
+"fma": "FMA53647",
+"name": "Right nasal bone",
+"group": "skeletal",
+"mesh": "FJ3378",
+"members": [
+"FJ3378"
+],
+"vol": 0.7378,
+"nf": 416,
+"b": [
+-9.1487,
+-190.833,
+1501.17,
+-0.7414,
+-169.585,
+1533.1899
+]
+},
+{
+"fma": "FMA50878",
+"name": "Left optic nerve",
+"group": "nervous",
+"mesh": "FJ1772",
+"members": [
+"FJ1772",
+"FJ1313"
+],
+"vol": 1.363,
+"nf": 4236,
+"b": [
+-0.0201,
+-151.7525,
+1518.2804,
+32.0019,
+-102.1313,
+1542.3142
+]
+},
+{
+"fma": "FMA50875",
+"name": "Right optic nerve",
+"group": "nervous",
+"mesh": "FJ1819",
+"members": [
+"FJ1819",
+"FJ1364"
+],
+"vol": 1.3631,
+"nf": 4236,
+"b": [
+-33.3124,
+-151.7525,
+1518.2788,
+-1.2871,
+-102.1279,
+1542.3142
+]
+},
+{
+"fma": "FMA23951",
+"name": "Distal phalanx of left thumb",
+"group": "skeletal",
+"mesh": "FJ3188",
+"members": [
+"FJ3188"
+],
+"vol": 0.7178,
+"nf": 270,
+"b": [
+310.838,
+-173.273,
+719.243,
+323.935,
+-157.241,
+742.231
+]
+},
+{
+"fma": "FMA74912",
+"name": "Trunk of anterior interventricular branch of left coronary artery",
+"group": "cardiovascular",
+"mesh": "FJ2631",
+"members": [
+"FJ2631"
+],
+"vol": 0.6848,
+"nf": 3032,
+"b": [
+33.2928,
+-168.008,
+1179.54,
+63.8413,
+-120.073,
+1257.62
+]
+},
+{
+"fma": "FMA13889",
+"name": "Pituitary gland",
+"group": "endocrine",
+"mesh": "FJ1796",
+"members": [
+"FJ1796"
+],
+"vol": 0.6214,
+"nf": 1164,
+"b": [
+-6.8151,
+-110.5812,
+1522.5519,
+5.5438,
+-101.0873,
+1535.5442
+]
+},
+{
+"fma": "FMA71443",
+"name": "Set of posterior cervical intertransversarii",
+"group": "muscular",
+"mesh": "FJ1553M",
+"members": [
+"FJ1553M",
+"FJ1553"
+],
+"vol": 1.2239,
+"nf": 2180,
+"b": [
+-39.7812,
+-79.6585,
+1381.66,
+39.7287,
+-68.1381,
+1468.3275
+]
+},
+{
+"fma": "FMA24458",
+"name": "Middle phalanx of right little finger",
+"group": "skeletal",
+"mesh": "FJ3304",
+"members": [
+"FJ3304"
+],
+"vol": 0.5985,
+"nf": 208,
+"b": [
+-230.545,
+-171.439,
+687.57,
+-218.935,
+-154.823,
+707.155
+]
+},
+{
+"fma": "FMA71309",
+"name": "Set of interspinales cervicis",
+"group": "muscular",
+"mesh": "FJ1552M",
+"members": [
+"FJ1552M",
+"FJ1552"
+],
+"vol": 1.1574,
+"nf": 2420,
+"b": [
+-7.1168,
+-47.7851,
+1372.9109,
+7.1168,
+-28.2871,
+1466.8914
+]
+},
+{
+"fma": "FMA71307",
+"name": "Set of interspinales lumborum",
+"group": "muscular",
+"mesh": "FJ1550M",
+"members": [
+"FJ1550M",
+"FJ1550"
+],
+"vol": 1.1322999999999999,
+"nf": 1548,
+"b": [
+-4.5816,
+-42.5855,
+934.944,
+4.5817,
+-32.8092,
+1026.3416
+]
+},
+{
+"fma": "FMA23944",
+"name": "Middle phalanx of left little finger",
+"group": "skeletal",
+"mesh": "FJ3297",
+"members": [
+"FJ3297"
+],
+"vol": 0.5497,
+"nf": 254,
+"b": [
+218.921,
+-171.479,
+687.466,
+230.299,
+-154.912,
+707.061
+]
+},
+{
+"fma": "FMA4707",
+"name": "Great cardiac vein",
+"group": "cardiovascular",
+"mesh": "FJ2656",
+"members": [
+"FJ2656"
+],
+"vol": 0.5411,
+"nf": 826,
+"b": [
+39.9088,
+-126.878,
+1213.78,
+48.5622,
+-81.9228,
+1253.46
+]
+},
+{
+"fma": "FMA32642",
+"name": "Middle phalanx of right second toe",
+"group": "skeletal",
+"mesh": "FJ3300",
+"members": [
+"FJ3300"
+],
+"vol": 0.4742,
+"nf": 264,
+"b": [
+-139.355,
+-224.688,
+-68.0103,
+-125.237,
+-207.648,
+-59.4039
+]
+},
+{
+"fma": "FMA32643",
+"name": "Middle phalanx of left second toe",
+"group": "skeletal",
+"mesh": "FJ3293",
+"members": [
+"FJ3293"
+],
+"vol": 0.4583,
+"nf": 324,
+"b": [
+125.127,
+-224.629,
+-67.9536,
+139.212,
+-207.529,
+-59.3413
+]
+},
+{
+"fma": "FMA54237",
+"name": "Eyebrow",
+"group": "integumentary",
+"mesh": "FJ2812",
+"members": [
+"FJ2812"
+],
+"vol": 0.4579,
+"nf": 7912,
+"b": [
+-56.8484,
+-183.498,
+1534.33,
+55.5629,
+-154.882,
+1545.87
+]
+},
+{
+"fma": "FMA24441",
+"name": "Right pisiform",
+"group": "skeletal",
+"mesh": "FJ3382",
+"members": [
+"FJ3382"
+],
+"vol": 0.4442,
+"nf": 190,
+"b": [
+-240.22,
+-137.658,
+789.675,
+-231.956,
+-127.249,
+801.325
+]
+},
+{
+"fma": "FMA24442",
+"name": "Left pisiform",
+"group": "skeletal",
+"mesh": "FJ3276",
+"members": [
+"FJ3276"
+],
+"vol": 0.4425,
+"nf": 210,
+"b": [
+231.838,
+-137.589,
+789.725,
+240.03,
+-127.031,
+801.277
+]
+},
+{
+"fma": "FMA32644",
+"name": "Middle phalanx of right third toe",
+"group": "skeletal",
+"mesh": "FJ3301",
+"members": [
+"FJ3301"
+],
+"vol": 0.4051,
+"nf": 292,
+"b": [
+-151.726,
+-215.745,
+-68.8311,
+-138.889,
+-198.867,
+-60.9144
+]
+},
+{
+"fma": "FMA32645",
+"name": "Middle phalanx of left third toe",
+"group": "skeletal",
+"mesh": "FJ3294",
+"members": [
+"FJ3294"
+],
+"vol": 0.3964,
+"nf": 294,
+"b": [
+138.915,
+-215.852,
+-68.9836,
+151.811,
+-198.911,
+-61.1089
+]
+},
+{
+"fma": "FMA24460",
+"name": "Distal phalanx of right index finger",
+"group": "skeletal",
+"mesh": "FJ3193",
+"members": [
+"FJ3193"
+],
+"vol": 0.3722,
+"nf": 210,
+"b": [
+-311.368,
+-186.73,
+661.846,
+-301.425,
+-169.647,
+675.689
+]
+},
+{
+"fma": "FMA68218",
+"name": "Right medial basal segmental bronchial tree",
+"group": "respiratory",
+"mesh": "FJ2456",
+"members": [
+"FJ2456",
+"FJ2488"
+],
+"vol": 0.4995,
+"nf": 902,
+"b": [
+-38.078,
+-98.9125,
+1198.17,
+-8.7445,
+-72.8107,
+1245.67
+]
+},
+{
+"fma": "FMA23953",
+"name": "Distal phalanx of left index finger",
+"group": "skeletal",
+"mesh": "FJ3183",
+"members": [
+"FJ3183"
+],
+"vol": 0.3666,
+"nf": 328,
+"b": [
+301.261,
+-186.711,
+661.851,
+311.254,
+-169.614,
+675.567
+]
+},
+{
+"fma": "FMA23955",
+"name": "Distal phalanx of left middle finger",
+"group": "skeletal",
+"mesh": "FJ3186",
+"members": [
+"FJ3186"
+],
+"vol": 0.3535,
+"nf": 266,
+"b": [
+271.361,
+-195.089,
+653.367,
+280.854,
+-178.084,
+666.371
+]
+},
+{
+"fma": "FMA19667",
+"name": "Urethra",
+"group": "urinary",
+"mesh": "FJ3148",
+"members": [
+"FJ3148"
+],
+"vol": 0.3524,
+"nf": 440,
+"b": [
+-1.6082,
+-184.174,
+708.569,
+0.3136,
+-79.9527,
+792.512
+]
+},
+{
+"fma": "FMA32646",
+"name": "Middle phalanx of right fourth toe",
+"group": "skeletal",
+"mesh": "FJ3302",
+"members": [
+"FJ3302"
+],
+"vol": 0.3412,
+"nf": 350,
+"b": [
+-161.342,
+-198.806,
+-69.8888,
+-149.071,
+-185.435,
+-61.9355
+]
+},
+{
+"fma": "FMA32647",
+"name": "Middle phalanx of left fourth toe",
+"group": "skeletal",
+"mesh": "FJ3295",
+"members": [
+"FJ3295"
+],
+"vol": 0.331,
+"nf": 284,
+"b": [
+149.044,
+-198.779,
+-69.7919,
+161.39,
+-185.433,
+-61.9695
+]
+},
+{
+"fma": "FMA62045",
+"name": "Optic chiasm",
+"group": "nervous",
+"mesh": "FJ1818",
+"members": [
+"FJ1818",
+"FJ1771"
+],
+"vol": 0.5972,
+"nf": 1788,
+"b": [
+-7.9873,
+-110.4396,
+1535.8861,
+6.6506,
+-100.0989,
+1544.0175
+]
+},
+{
+"fma": "FMA32653",
+"name": "Distal phalanx of left second toe",
+"group": "skeletal",
+"mesh": "FJ3179",
+"members": [
+"FJ3179"
+],
+"vol": 0.2944,
+"nf": 240,
+"b": [
+132.153,
+-234.017,
+-70.2268,
+143.397,
+-220.864,
+-63.0226
+]
+},
+{
+"fma": "FMA32652",
+"name": "Distal phalanx of right second toe",
+"group": "skeletal",
+"mesh": "FJ3189",
+"members": [
+"FJ3189"
+],
+"vol": 0.2868,
+"nf": 200,
+"b": [
+-143.346,
+-234.096,
+-70.2885,
+-132.348,
+-221.012,
+-63.0534
+]
+},
+{
+"fma": "FMA24461",
+"name": "Distal phalanx of right middle finger",
+"group": "skeletal",
+"mesh": "FJ3196",
+"members": [
+"FJ3196"
+],
+"vol": 0.2774,
+"nf": 174,
+"b": [
+-280.912,
+-195.428,
+653.067,
+-271.365,
+-178.205,
+666.531
+]
+},
+{
+"fma": "FMA55130",
+"name": "Epiglottis",
+"group": "respiratory",
+"mesh": "FJ2770",
+"members": [
+"FJ2770"
+],
+"vol": 0.2722,
+"nf": 3602,
+"b": [
+-8.592,
+-115.9,
+1408.73,
+7.2344,
+-108.189,
+1438.23
+]
+},
+{
+"fma": "FMA23957",
+"name": "Distal phalanx of left ring finger",
+"group": "skeletal",
+"mesh": "FJ3187",
+"members": [
+"FJ3187"
+],
+"vol": 0.2229,
+"nf": 196,
+"b": [
+245.3,
+-194.36,
+664.812,
+253.646,
+-178.756,
+673.899
+]
+},
+{
+"fma": "FMA23959",
+"name": "Distal phalanx of left little finger",
+"group": "skeletal",
+"mesh": "FJ3184",
+"members": [
+"FJ3184"
+],
+"vol": 0.2195,
+"nf": 198,
+"b": [
+218.894,
+-182.284,
+676.628,
+227.155,
+-168.42,
+689.309
+]
+},
+{
+"fma": "FMA24462",
+"name": "Distal phalanx of right ring finger",
+"group": "skeletal",
+"mesh": "FJ3197",
+"members": [
+"FJ3197"
+],
+"vol": 0.2179,
+"nf": 112,
+"b": [
+-253.614,
+-194.38,
+664.869,
+-245.281,
+-178.717,
+674.008
+]
+},
+{
+"fma": "FMA24463",
+"name": "Distal phalanx of right little finger",
+"group": "skeletal",
+"mesh": "FJ3194",
+"members": [
+"FJ3194"
+],
+"vol": 0.2148,
+"nf": 188,
+"b": [
+-227.203,
+-181.873,
+676.749,
+-218.895,
+-168.171,
+689.277
+]
+},
+{
+"fma": "FMA62033",
+"name": "Pineal body",
+"group": "endocrine",
+"mesh": "FJ1795",
+"members": [
+"FJ1795"
+],
+"vol": 0.2084,
+"nf": 580,
+"b": [
+-3.6621,
+-70.6067,
+1540.1664,
+2.6304,
+-59.1531,
+1547.9087
+]
+},
+{
+"fma": "FMA32656",
+"name": "Distal phalanx of right fourth toe",
+"group": "skeletal",
+"mesh": "FJ3191",
+"members": [
+"FJ3191"
+],
+"vol": 0.2043,
+"nf": 244,
+"b": [
+-164.127,
+-206.535,
+-70.3923,
+-155.335,
+-195.368,
+-63.396
+]
+},
+{
+"fma": "FMA32657",
+"name": "Distal phalanx of left fourth toe",
+"group": "skeletal",
+"mesh": "FJ3181",
+"members": [
+"FJ3181"
+],
+"vol": 0.2021,
+"nf": 226,
+"b": [
+155.212,
+-206.553,
+-70.3093,
+164.075,
+-195.431,
+-63.4546
+]
+},
+{
+"fma": "FMA32654",
+"name": "Distal phalanx of right third toe",
+"group": "skeletal",
+"mesh": "FJ3190",
+"members": [
+"FJ3190"
+],
+"vol": 0.186,
+"nf": 260,
+"b": [
+-154.825,
+-223.666,
+-70.1976,
+-145.891,
+-212.259,
+-64.3866
+]
+},
+{
+"fma": "FMA32655",
+"name": "Distal phalanx of left third toe",
+"group": "skeletal",
+"mesh": "FJ3180",
+"members": [
+"FJ3180"
+],
+"vol": 0.1825,
+"nf": 336,
+"b": [
+145.842,
+-223.651,
+-70.2613,
+154.841,
+-212.314,
+-64.3681
+]
+},
+{
+"fma": "FMA230986",
+"name": "Middle phalanx of right little toe",
+"group": "skeletal",
+"mesh": "FJ3305",
+"members": [
+"FJ3305"
+],
+"vol": 0.1714,
+"nf": 136,
+"b": [
+-166.69,
+-178.818,
+-70.0904,
+-158.08,
+-171.45,
+-63.7391
+]
+},
+{
+"fma": "FMA230988",
+"name": "Middle phalanx of left little toe",
+"group": "skeletal",
+"mesh": "FJ3298",
+"members": [
+"FJ3298"
+],
+"vol": 0.1681,
+"nf": 226,
+"b": [
+158.1,
+-178.954,
+-70.0543,
+166.674,
+-171.552,
+-63.7796
+]
+},
+{
+"fma": "FMA32659",
+"name": "Distal phalanx of left little toe",
+"group": "skeletal",
+"mesh": "FJ3185",
+"members": [
+"FJ3185"
+],
+"vol": 0.132,
+"nf": 220,
+"b": [
+161.261,
+-186.545,
+-70.4799,
+169.358,
+-176.16,
+-65.129
+]
+},
+{
+"fma": "FMA32658",
+"name": "Distal phalanx of right little toe",
+"group": "skeletal",
+"mesh": "FJ3195",
+"members": [
+"FJ3195"
+],
+"vol": 0.1246,
+"nf": 210,
+"b": [
+-169.327,
+-186.579,
+-70.3538,
+-161.169,
+-176.2,
+-65.1419
+]
+}
+]

@@ -1,0 +1,434 @@
+{
+ "subject": "neuron",
+ "parentLevel": "cortex",
+ "scale": "Cell body about 20 \u00b5m across; axon length shortened and not to scale",
+ "title": "Neuron",
+ "model": "/models/neuron.glb",
+ "units": "meters",
+ "up": "y",
+ "attribution": "Procedural model by Anatomica, based on OpenStax Anatomy and Physiology 2e (CC BY 4.0)",
+ "groups": [
+  {
+   "id": "cell-body",
+   "name": "Cell body",
+   "color": "#5ec8ff",
+   "description": "The soma, or cell body, contains the nucleus and most of the cell's organelles. It is shown cut open so the inside is visible."
+  },
+  {
+   "id": "nucleus",
+   "name": "Nucleus",
+   "color": "#9b7bff",
+   "description": "The nucleus holds the neuron's DNA and directs the cell's activities."
+  },
+  {
+   "id": "organelles",
+   "name": "Organelles",
+   "color": "#ffb02e",
+   "description": "Organelles in the cell body: rough endoplasmic reticulum (Nissl bodies), the Golgi apparatus and mitochondria."
+  },
+  {
+   "id": "dendrites",
+   "name": "Dendrites",
+   "color": "#38b6ff",
+   "description": "Branching extensions that receive signals from other neurons, and the small spines that carry many of the receiving synapses."
+  },
+  {
+   "id": "axon",
+   "name": "Axon",
+   "color": "#3fd6c0",
+   "description": "The single long process that carries signals away from the cell body, from the axon hillock to the axon terminals."
+  },
+  {
+   "id": "myelin",
+   "name": "Myelin and glia",
+   "color": "#ffe9a8",
+   "description": "Myelin sheath segments, the nodes of Ranvier between them, and the oligodendrocyte that makes myelin in the central nervous system."
+  }
+ ],
+ "parts": [
+  {
+   "id": "soma",
+   "mesh": "Soma (cell body)",
+   "name": "Soma (cell body)",
+   "group": "cell-body",
+   "parent": null,
+   "description": "The cell body of the neuron. It contains the nucleus and the organelles that keep the cell alive and make its proteins.",
+   "facts": [
+    "Also called the soma or perikaryon",
+    "Dendrites and the axon extend from it"
+   ],
+   "center": [
+    -0.49931,
+    0.58317,
+    0.01761
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.2333
+   ],
+   "layer": 3
+  },
+  {
+   "id": "nucleus",
+   "mesh": "Nucleus",
+   "name": "Nucleus",
+   "group": "nucleus",
+   "parent": null,
+   "description": "The nucleus stores the neuron's DNA. It is surrounded by a double-membrane nuclear envelope and is shown cut open.",
+   "facts": [
+    "Surrounded by a double-membrane nuclear envelope"
+   ],
+   "center": [
+    -0.51571,
+    0.58841,
+    -0.00484
+   ],
+   "explode": [
+    0.0,
+    -0.5333,
+    0.6
+   ],
+   "layer": 1
+  },
+  {
+   "id": "nucleolus",
+   "mesh": "Nucleolus",
+   "name": "Nucleolus",
+   "group": "nucleus",
+   "parent": "nucleus",
+   "description": "A dense region inside the nucleus where ribosomal RNA is made and ribosome parts are assembled.",
+   "facts": [
+    "Has no membrane around it"
+   ],
+   "center": [
+    -0.5325,
+    0.58342,
+    -0.03259
+   ],
+   "explode": [
+    0.0,
+    -0.5333,
+    0.9
+   ],
+   "layer": 0
+  },
+  {
+   "id": "nissl-bodies",
+   "mesh": "Nissl bodies (rough ER)",
+   "name": "Nissl bodies (rough ER)",
+   "group": "organelles",
+   "parent": null,
+   "description": "Clusters of rough endoplasmic reticulum, flattened membrane sacs studded with ribosomes. They make proteins for the neuron and stain darkly in tissue sections.",
+   "facts": [
+    "Rough ER is covered with ribosomes",
+    "Found in the cell body and the bases of dendrites"
+   ],
+   "center": [
+    -0.42732,
+    0.59318,
+    0.09397
+   ],
+   "explode": [
+    -0.5,
+    -0.4667,
+    0.6
+   ],
+   "layer": 2
+  },
+  {
+   "id": "golgi-apparatus",
+   "mesh": "Golgi apparatus",
+   "name": "Golgi apparatus",
+   "group": "organelles",
+   "parent": null,
+   "description": "A stack of flattened membrane sacs that modifies, sorts and packages proteins made in the rough ER before they are sent on in vesicles.",
+   "facts": [
+    "Works closely with the rough ER"
+   ],
+   "center": [
+    -0.39927,
+    0.51124,
+    0.11415
+   ],
+   "explode": [
+    0.5,
+    -0.5333,
+    0.6
+   ],
+   "layer": 2
+  },
+  {
+   "id": "mitochondria",
+   "mesh": "Mitochondria",
+   "name": "Mitochondria",
+   "group": "organelles",
+   "parent": null,
+   "description": "Organelles that release usable energy as ATP from nutrients. Neurons need a great deal of ATP, for example to restore ion gradients after signalling.",
+   "facts": [
+    "Often called the powerhouses of the cell"
+   ],
+   "center": [
+    -0.45455,
+    0.58541,
+    0.09777
+   ],
+   "explode": [
+    0.2,
+    0.6,
+    0.6
+   ],
+   "layer": 2
+  },
+  {
+   "id": "dendrites",
+   "mesh": "Dendrites",
+   "name": "Dendrites",
+   "group": "dendrites",
+   "parent": null,
+   "description": "Branching extensions of the neuron that receive signals from other neurons and carry them towards the cell body. More branches give more places to receive input.",
+   "facts": [
+    "Receive input; the axon sends output",
+    "Branch repeatedly"
+   ],
+   "center": [
+    -0.89266,
+    0.6412,
+    -0.0
+   ],
+   "explode": [
+    -0.6,
+    0.1,
+    -0.2
+   ],
+   "layer": 4
+  },
+  {
+   "id": "dendritic-spines",
+   "mesh": "Dendritic spines",
+   "name": "Dendritic spines",
+   "group": "dendrites",
+   "parent": "dendrites",
+   "description": "Tiny protrusions from the surface of a dendrite. Each spine commonly receives the signal from one incoming axon terminal at a synapse.",
+   "facts": [
+    "Found on many dendrites in the cortex"
+   ],
+   "center": [
+    -0.91021,
+    0.62295,
+    -0.00039
+   ],
+   "explode": [
+    -0.6,
+    0.1,
+    0.3
+   ],
+   "layer": 4
+  },
+  {
+   "id": "axon-hillock",
+   "mesh": "Axon hillock",
+   "name": "Axon hillock",
+   "group": "axon",
+   "parent": null,
+   "description": "The cone-shaped region of the cell body where the axon begins. Action potentials are normally initiated here, at the start of the axon.",
+   "facts": [
+    "Marks the transition from cell body to axon"
+   ],
+   "center": [
+    -0.25201,
+    0.58317,
+    0.01693
+   ],
+   "explode": [
+    0.0667,
+    0.2333,
+    -0.0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "axon",
+   "mesh": "Axon",
+   "name": "Axon",
+   "group": "axon",
+   "parent": null,
+   "description": "The long, thin process that carries action potentials away from the cell body towards other cells.",
+   "facts": [
+    "A neuron has one axon",
+    "Can be very long compared with the cell body"
+   ],
+   "center": [
+    0.38033,
+    0.58317,
+    0.01693
+   ],
+   "explode": [
+    0.0,
+    -0.0333,
+    -0.0
+   ],
+   "layer": 4
+  },
+  {
+   "id": "myelin-sheath-1",
+   "mesh": "Myelin sheath segment 1",
+   "name": "Myelin sheath segment 1",
+   "group": "myelin",
+   "parent": null,
+   "description": "A segment of the fatty myelin sheath wrapped around the axon. Myelin insulates the axon and makes signals travel faster.",
+   "facts": [
+    "In the central nervous system, myelin is made by oligodendrocytes",
+    "Gaps between segments are the nodes of Ranvier"
+   ],
+   "center": [
+    0.09451,
+    0.6045,
+    0.01693
+   ],
+   "explode": [
+    -0.08,
+    0.4333,
+    -0.0
+   ],
+   "layer": 5
+  },
+  {
+   "id": "myelin-sheath-2",
+   "mesh": "Myelin sheath segment 2",
+   "name": "Myelin sheath segment 2",
+   "group": "myelin",
+   "parent": null,
+   "description": "A segment of the fatty myelin sheath wrapped around the axon. Myelin insulates the axon and makes signals travel faster.",
+   "facts": [
+    "In the central nervous system, myelin is made by oligodendrocytes",
+    "Gaps between segments are the nodes of Ranvier"
+   ],
+   "center": [
+    0.31424,
+    0.59336,
+    0.01693
+   ],
+   "explode": [
+    -0.0133,
+    0.4333,
+    -0.0
+   ],
+   "layer": 5
+  },
+  {
+   "id": "myelin-sheath-3",
+   "mesh": "Myelin sheath segment 3",
+   "name": "Myelin sheath segment 3",
+   "group": "myelin",
+   "parent": null,
+   "description": "A segment of the fatty myelin sheath wrapped around the axon. Myelin insulates the axon and makes signals travel faster.",
+   "facts": [
+    "In the central nervous system, myelin is made by oligodendrocytes",
+    "Gaps between segments are the nodes of Ranvier"
+   ],
+   "center": [
+    0.53385,
+    0.57706,
+    0.01693
+   ],
+   "explode": [
+    0.0533,
+    0.4333,
+    -0.0
+   ],
+   "layer": 5
+  },
+  {
+   "id": "myelin-sheath-4",
+   "mesh": "Myelin sheath segment 4",
+   "name": "Myelin sheath segment 4",
+   "group": "myelin",
+   "parent": null,
+   "description": "A segment of the fatty myelin sheath wrapped around the axon. Myelin insulates the axon and makes signals travel faster.",
+   "facts": [
+    "In the central nervous system, myelin is made by oligodendrocytes",
+    "Gaps between segments are the nodes of Ranvier"
+   ],
+   "center": [
+    0.75354,
+    0.56386,
+    0.01693
+   ],
+   "explode": [
+    0.12,
+    0.4333,
+    -0.0
+   ],
+   "layer": 5
+  },
+  {
+   "id": "nodes-of-ranvier",
+   "mesh": "Nodes of Ranvier",
+   "name": "Nodes of Ranvier",
+   "group": "myelin",
+   "parent": null,
+   "description": "The short gaps between myelin segments where the axon membrane is exposed. Action potentials appear to jump from node to node, which speeds up conduction.",
+   "facts": [
+    "This jumping conduction is called saltatory conduction"
+   ],
+   "center": [
+    0.42412,
+    0.58482,
+    0.01693
+   ],
+   "explode": [
+    0.0,
+    0.2,
+    0.2667
+   ],
+   "layer": 5
+  },
+  {
+   "id": "oligodendrocyte",
+   "mesh": "Oligodendrocyte",
+   "name": "Oligodendrocyte",
+   "group": "myelin",
+   "parent": null,
+   "description": "A glial cell of the central nervous system that makes myelin. Its flattened process wraps around a stretch of axon, and one cell can myelinate segments of several axons.",
+   "facts": [
+    "Schwann cells do this job in the peripheral nervous system"
+   ],
+   "center": [
+    0.31146,
+    0.42758,
+    -0.04264
+   ],
+   "explode": [
+    0.0,
+    -0.5,
+    -0.3333
+   ],
+   "layer": 6
+  },
+  {
+   "id": "axon-terminal",
+   "mesh": "Axon terminal",
+   "name": "Axon terminal",
+   "group": "axon",
+   "parent": null,
+   "description": "The branched end of the axon, swollen into terminal boutons. Each bouton can release neurotransmitter onto another cell at a synapse.",
+   "facts": [
+    "Also called a synaptic terminal",
+    "Contains vesicles filled with neurotransmitter"
+   ],
+   "center": [
+    1.07353,
+    0.56035,
+    0.00739
+   ],
+   "explode": [
+    0.4,
+    0.2,
+    -0.0
+   ],
+   "layer": 4,
+   "drill": "synapse"
+  }
+ ]
+}

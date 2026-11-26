@@ -1,0 +1,291 @@
+{
+ "subject": "heartwall",
+ "parentLevel": "heart",
+ "scale": "Heart wall, about 1 cm thick",
+ "title": "Heart wall",
+ "model": "/models/heartwall.glb",
+ "units": "meters",
+ "up": "y",
+ "attribution": "Procedural model by Anatomica, based on OpenStax Anatomy and Physiology 2e (CC BY 4.0)",
+ "groups": [
+  {
+   "id": "pericardium",
+   "name": "Pericardium",
+   "color": "#f2d08a",
+   "description": "The double-walled sac around the heart: the tough fibrous pericardium, the parietal layer of the serous pericardium, and the pericardial cavity between the parietal and visceral layers."
+  },
+  {
+   "id": "epicardium",
+   "name": "Epicardium",
+   "color": "#ff8fb8",
+   "description": "The visceral layer of the serous pericardium, which covers the surface of the heart. Fat and the coronary vessels lie in and beneath it."
+  },
+  {
+   "id": "myocardium",
+   "name": "Myocardium",
+   "color": "#e0264b",
+   "description": "The thick, muscular middle layer of the heart wall, made of cardiac muscle tissue arranged in bundles that wrap around the heart."
+  },
+  {
+   "id": "endocardium",
+   "name": "Endocardium and conduction fibres",
+   "color": "#3fe0c5",
+   "description": "The smooth inner lining of the heart chambers and the Purkinje fibres of the conduction system that lie beneath it."
+  }
+ ],
+ "parts": [
+  {
+   "id": "endocardium",
+   "mesh": "endocardium",
+   "name": "Endocardium",
+   "group": "endocardium",
+   "parent": null,
+   "description": "The smooth inner lining of the heart chambers, made of endothelium resting on a thin layer of connective tissue. It is continuous with the endothelium of the blood vessels attached to the heart.",
+   "facts": [
+    "Faces the blood in the chamber",
+    "Innermost layer of the heart wall"
+   ],
+   "center": [
+    0.05971,
+    0.02776,
+    0.03415
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "purkinje-fibres",
+   "mesh": "purkinje-fibres",
+   "name": "Purkinje fibres",
+   "group": "endocardium",
+   "parent": null,
+   "description": "Specialised conducting fibres of the heart that run beneath the endocardium and spread the electrical signal through the walls of the ventricles. They help the ventricles contract in a coordinated way.",
+   "facts": [
+    "Part of the cardiac conduction system",
+    "Found in the ventricular walls"
+   ],
+   "center": [
+    0.05879,
+    0.07734,
+    0.03392
+   ],
+   "explode": [
+    0.0397,
+    0.1983,
+    0.0694
+   ],
+   "layer": 1
+  },
+  {
+   "id": "myocardium",
+   "mesh": "myocardium",
+   "name": "Myocardium",
+   "group": "myocardium",
+   "parent": null,
+   "description": "The thick middle layer of the heart wall, made of cardiac muscle tissue. Its bundles of cardiac muscle cells wrap around the heart in spiralling and circular patterns and squeeze blood out of the chambers when they contract.",
+   "facts": [
+    "Thickest layer of the heart wall",
+    "Responsible for the pumping action of the heart"
+   ],
+   "center": [
+    -0.11548,
+    0.39662,
+    -0.11333
+   ],
+   "explode": [
+    0.0793,
+    0.4165,
+    0.1388
+   ],
+   "layer": 2
+  },
+  {
+   "id": "cardiac-muscle-cell",
+   "mesh": "cardiac-muscle-cell",
+   "name": "Cardiac muscle cell",
+   "group": "myocardium",
+   "parent": "myocardium",
+   "description": "A single cardiac muscle cell, one of the many that make up the myocardium. It is short, striated and branched, and usually has one nucleus. It is joined end to end to its neighbours by intercalated discs.",
+   "facts": [
+    "Striated like skeletal muscle but branched",
+    "Contracts without conscious control"
+   ],
+   "center": [
+    -0.05754,
+    0.6465,
+    0.39993
+   ],
+   "explode": [
+    0.2479,
+    0.7734,
+    0.4958
+   ],
+   "layer": 2,
+   "drill": "myocyte"
+  },
+  {
+   "id": "epicardium",
+   "mesh": "epicardium",
+   "name": "Epicardium",
+   "group": "epicardium",
+   "parent": null,
+   "description": "The visceral layer of the serous pericardium. It is a thin membrane that covers the outer surface of the heart and is firmly attached to the myocardium.",
+   "facts": [
+    "Also called the visceral pericardium",
+    "Often contains fat"
+   ],
+   "center": [
+    -0.23776,
+    0.71888,
+    -0.26332
+   ],
+   "explode": [
+    0.119,
+    0.6544,
+    0.2082
+   ],
+   "layer": 3
+  },
+  {
+   "id": "epicardial-fat",
+   "mesh": "epicardial-fat",
+   "name": "Epicardial fat",
+   "group": "epicardium",
+   "parent": "epicardium",
+   "description": "Adipose tissue that is often found in the epicardium. The coronary arteries and veins run through it on the surface of the heart.",
+   "facts": [
+    "Lies on the surface of the myocardium"
+   ],
+   "center": [
+    -0.23776,
+    0.82235,
+    -0.26332
+   ],
+   "explode": [
+    0.119,
+    0.7932,
+    0.2082
+   ],
+   "layer": 3
+  },
+  {
+   "id": "coronary-artery",
+   "mesh": "coronary-artery",
+   "name": "Coronary artery",
+   "group": "epicardium",
+   "parent": "epicardium",
+   "description": "A coronary artery runs along the surface of the heart and supplies the myocardium with oxygen-rich blood. The coronary arteries branch from the base of the aorta.",
+   "facts": [
+    "Supplies the heart muscle itself",
+    "Arises from the aorta"
+   ],
+   "center": [
+    -0.23778,
+    0.84782,
+    0.18287
+   ],
+   "explode": [
+    0.119,
+    0.9717,
+    0.2082
+   ],
+   "layer": 3
+  },
+  {
+   "id": "coronary-vein",
+   "mesh": "coronary-vein",
+   "name": "Coronary vein",
+   "group": "epicardium",
+   "parent": "epicardium",
+   "description": "A cardiac vein carries oxygen-poor blood away from the myocardium. Most cardiac veins drain into the coronary sinus, which empties into the right atrium.",
+   "facts": [
+    "Runs alongside the coronary arteries",
+    "Drains into the right atrium through the coronary sinus"
+   ],
+   "center": [
+    -0.23874,
+    0.84779,
+    0.0442
+   ],
+   "explode": [
+    0.119,
+    0.9717,
+    0.2082
+   ],
+   "layer": 3
+  },
+  {
+   "id": "pericardial-cavity",
+   "mesh": "pericardial-cavity",
+   "name": "Pericardial cavity",
+   "group": "pericardium",
+   "parent": null,
+   "description": "The thin space between the parietal and visceral layers of the serous pericardium. It holds a small amount of serous fluid that reduces friction as the heart beats.",
+   "facts": [
+    "Filled with a thin layer of serous fluid",
+    "Lets the heart move within the sac"
+   ],
+   "center": [
+    -0.39641,
+    0.92215,
+    -0.42197
+   ],
+   "explode": [
+    0.1586,
+    1.1899,
+    0.2776
+   ],
+   "layer": 4
+  },
+  {
+   "id": "parietal-serous-pericardium",
+   "mesh": "parietal-serous-pericardium",
+   "name": "Parietal serous pericardium",
+   "group": "pericardium",
+   "parent": null,
+   "description": "The parietal layer of the serous pericardium. It lines the inner surface of the fibrous pericardium and faces the pericardial cavity.",
+   "facts": [
+    "Part of the serous pericardium",
+    "Fused to the inside of the fibrous pericardium"
+   ],
+   "center": [
+    -0.42615,
+    0.99652,
+    -0.45172
+   ],
+   "explode": [
+    0.1983,
+    1.4873,
+    0.347
+   ],
+   "layer": 5
+  },
+  {
+   "id": "fibrous-pericardium",
+   "mesh": "fibrous-pericardium",
+   "name": "Fibrous pericardium",
+   "group": "pericardium",
+   "parent": null,
+   "description": "The tough outer layer of the pericardium, made of dense connective tissue. It protects the heart and anchors it in the chest.",
+   "facts": [
+    "Outermost layer of the pericardial sac",
+    "Made of dense connective tissue"
+   ],
+   "center": [
+    -0.4559,
+    1.09418,
+    -0.48146
+   ],
+   "explode": [
+    0.238,
+    1.8344,
+    0.4165
+   ],
+   "layer": 6
+  }
+ ]
+}

@@ -1,0 +1,1547 @@
+{
+ "subject": "solar",
+ "title": "Solar system",
+ "model": "/models/solar.glb",
+ "units": "meters",
+ "up": "y",
+ "attribution": "Procedural model built for this app. Sizes and distances not to scale.",
+ "groups": [
+  {
+   "id": "sun",
+   "name": "Sun",
+   "color": "#ffb020",
+   "description": "The Sun, drawn as a cutaway with its six layers from the core to the corona. Sizes and distances are not to scale."
+  },
+  {
+   "id": "inner-planets",
+   "name": "Inner planets",
+   "color": "#ff6b4a",
+   "description": "Mercury, Venus, Earth and Mars, the four rocky planets. Each opens into crust, mantle and core. Sizes and distances are not to scale."
+  },
+  {
+   "id": "outer-planets",
+   "name": "Outer planets",
+   "color": "#5aa9ff",
+   "description": "Jupiter, Saturn, Uranus and Neptune, the giant planets, with Saturn's rings. Each opens into its deep layers. Sizes and distances are not to scale."
+  },
+  {
+   "id": "moons",
+   "name": "Moons",
+   "color": "#d8dde8",
+   "description": "A selection of well-known moons: Earth's Moon, the four large moons of Jupiter, Saturn's Titan and Neptune's Triton. Sizes and distances are not to scale."
+  },
+  {
+   "id": "small-bodies",
+   "name": "Small bodies",
+   "color": "#c9a27a",
+   "description": "The asteroid belt, Ceres, the Kuiper belt and a comet. The belts are drawn as a sparse sample of rocks. Sizes and distances are not to scale."
+  },
+  {
+   "id": "orbits",
+   "name": "Orbits",
+   "color": "#4fe0c4",
+   "description": "The paths of the eight planets around the Sun, drawn as thin rings. Real orbits are slightly oval. Sizes and distances are not to scale."
+  }
+ ],
+ "parts": [
+  {
+   "id": "sun-core",
+   "mesh": "Sun - core",
+   "name": "Sun - core",
+   "group": "sun",
+   "parent": "sun",
+   "description": "The core is where the Sun makes its energy. Hydrogen nuclei fuse into helium here, releasing the energy that eventually reaches the surface.",
+   "facts": [
+    "Temperature is about 15 million degrees Celsius.",
+    "Fusion happens only in the inner quarter or so of the Sun's radius."
+   ],
+   "center": [
+    0.0,
+    0.1888,
+    -0.00714
+   ],
+   "explode": [
+    -1.35,
+    -0.1888,
+    -0.1888
+   ],
+   "layer": 0
+  },
+  {
+   "id": "sun-radiative-zone",
+   "mesh": "Sun - radiative zone",
+   "name": "Sun - radiative zone",
+   "group": "sun",
+   "parent": "sun",
+   "description": "In the radiative zone, energy moves outward as light that is absorbed and re-emitted again and again by dense plasma. This slow random walk means energy takes a very long time to leave the interior.",
+   "facts": [
+    "It extends to about 70% of the Sun's radius.",
+    "It cools from about 7 million to about 2 million degrees Celsius going outward."
+   ],
+   "center": [
+    0.0,
+    0.1888,
+    -0.02
+   ],
+   "explode": [
+    -1.35,
+    -0.0048,
+    -0.1888
+   ],
+   "layer": 1
+  },
+  {
+   "id": "sun-convective-zone",
+   "mesh": "Sun - convective zone",
+   "name": "Sun - convective zone",
+   "group": "sun",
+   "parent": "sun",
+   "description": "In the convective zone, hot plasma rises, cools near the top and sinks again, like water boiling in a pot. These currents carry energy up to the surface.",
+   "facts": [
+    "It is the outer layer of the Sun's interior.",
+    "Convection cells appear on the surface as granulation."
+   ],
+   "center": [
+    0.0,
+    0.1888,
+    -0.02715
+   ],
+   "explode": [
+    -1.35,
+    0.1792,
+    -0.1888
+   ],
+   "layer": 2
+  },
+  {
+   "id": "sun-photosphere",
+   "mesh": "Sun - photosphere",
+   "name": "Sun - photosphere",
+   "group": "sun",
+   "parent": "sun",
+   "description": "The photosphere is the visible surface of the Sun, where light escapes into space. It looks mottled because of rising convection cells, and sunspots show up as cooler, darker patches.",
+   "facts": [
+    "Its temperature is about 5,500 degrees Celsius.",
+    "Sunspots are cooler because strong magnetic fields slow the flow of heat."
+   ],
+   "center": [
+    0.0,
+    0.1888,
+    -0.02858
+   ],
+   "explode": [
+    -1.35,
+    0.3632,
+    -0.1888
+   ],
+   "layer": 3
+  },
+  {
+   "id": "sun-chromosphere",
+   "mesh": "Sun - chromosphere",
+   "name": "Sun - chromosphere",
+   "group": "sun",
+   "parent": "sun",
+   "description": "The chromosphere is a thin, reddish layer above the photosphere. It is normally drowned out by the bright surface but glows red at the edge of the Sun during a total solar eclipse.",
+   "facts": [
+    "Jets of gas called spicules rise through it.",
+    "Its temperature rises with height."
+   ],
+   "center": [
+    0.0,
+    0.1888,
+    -0.02986
+   ],
+   "explode": [
+    -1.35,
+    0.5472,
+    -0.1888
+   ],
+   "layer": 4
+  },
+  {
+   "id": "sun-corona",
+   "mesh": "Sun - corona",
+   "name": "Sun - corona",
+   "group": "sun",
+   "parent": "sun",
+   "description": "The corona is the Sun's outer atmosphere, a faint halo of extremely hot gas. It is visible during a total solar eclipse and is the source of the solar wind.",
+   "facts": [
+    "It is hotter than the surface, over a million degrees Celsius."
+   ],
+   "center": [
+    0.0,
+    0.1888,
+    -0.03372
+   ],
+   "explode": [
+    -1.35,
+    0.7312,
+    -0.1888
+   ],
+   "layer": 5
+  },
+  {
+   "id": "mercury-core",
+   "mesh": "Mercury - core",
+   "name": "Mercury - core",
+   "group": "inner-planets",
+   "parent": "mercury",
+   "description": "Mercury has a very large metallic core made mostly of iron, taking up a big share of the planet's radius. At least part of it is molten, and it helps produce a weak magnetic field.",
+   "facts": [
+    "Its core is proportionally larger than any other planet's."
+   ],
+   "center": [
+    0.18385,
+    0.1888,
+    -0.15787
+   ],
+   "explode": [
+    -1.18385,
+    -0.1888,
+    -0.03453
+   ],
+   "layer": 0
+  },
+  {
+   "id": "mercury-mantle",
+   "mesh": "Mercury - mantle",
+   "name": "Mercury - mantle",
+   "group": "inner-planets",
+   "parent": "mercury",
+   "description": "A rocky silicate mantle wraps around the core. It is thin compared with the mantles of Earth and Mars.",
+   "facts": [],
+   "center": [
+    0.18385,
+    0.1888,
+    -0.15892
+   ],
+   "explode": [
+    -1.18385,
+    -0.13952,
+    -0.03453
+   ],
+   "layer": 1
+  },
+  {
+   "id": "mercury-crust",
+   "mesh": "Mercury - crust",
+   "name": "Mercury - crust",
+   "group": "inner-planets",
+   "parent": "mercury",
+   "description": "Mercury's crust is a thin rocky shell covered in craters from billions of years of impacts. With almost no atmosphere or weather, the scars have barely been erased.",
+   "facts": [
+    "The Caloris Basin is one of the largest impact basins in the solar system."
+   ],
+   "center": [
+    0.18385,
+    0.1888,
+    -0.15927
+   ],
+   "explode": [
+    -1.18385,
+    -0.09024,
+    -0.03453
+   ],
+   "layer": 2
+  },
+  {
+   "id": "venus-core",
+   "mesh": "Venus - core",
+   "name": "Venus - core",
+   "group": "inner-planets",
+   "parent": "venus",
+   "description": "Venus is thought to have a metallic core of iron and nickel, like Earth. Scientists are not sure whether it is liquid or solid.",
+   "facts": [],
+   "center": [
+    0.26847,
+    0.1888,
+    0.15089
+   ],
+   "explode": [
+    -1.02847,
+    -0.1888,
+    -0.3438
+   ],
+   "layer": 0
+  },
+  {
+   "id": "venus-mantle",
+   "mesh": "Venus - mantle",
+   "name": "Venus - mantle",
+   "group": "inner-planets",
+   "parent": "venus",
+   "description": "Beneath the crust lies a thick rocky mantle. Heat rising through it may help drive volcanism on the surface.",
+   "facts": [],
+   "center": [
+    0.26847,
+    0.1888,
+    0.14736
+   ],
+   "explode": [
+    -1.02847,
+    -0.1152,
+    -0.3438
+   ],
+   "layer": 1
+  },
+  {
+   "id": "venus-crust",
+   "mesh": "Venus - crust",
+   "name": "Venus - crust",
+   "group": "inner-planets",
+   "parent": "venus",
+   "description": "Venus has a crust of volcanic rock, with broad lava plains and thousands of volcanoes. Spacecraft radar has mapped it through the clouds.",
+   "facts": [
+    "NASA's Magellan probe mapped most of the surface with radar in the 1990s."
+   ],
+   "center": [
+    0.26847,
+    0.1888,
+    0.14678
+   ],
+   "explode": [
+    -1.02847,
+    -0.0416,
+    -0.3438
+   ],
+   "layer": 2
+  },
+  {
+   "id": "venus-atmosphere",
+   "mesh": "Venus - atmosphere",
+   "name": "Venus - atmosphere",
+   "group": "inner-planets",
+   "parent": "venus",
+   "description": "The atmosphere of Venus is extremely thick and mostly carbon dioxide, with clouds of sulfuric acid. It traps heat in a runaway greenhouse effect.",
+   "facts": [
+    "Surface air pressure is about 90 times Earth's.",
+    "It is the hottest planet, around 465 degrees Celsius at the surface."
+   ],
+   "center": [
+    0.26847,
+    0.1888,
+    0.14621
+   ],
+   "explode": [
+    -1.02847,
+    0.032,
+    -0.3438
+   ],
+   "layer": 3
+  },
+  {
+   "id": "earth-inner-core",
+   "mesh": "Earth - inner core",
+   "name": "Earth - inner core",
+   "group": "inner-planets",
+   "parent": "earth",
+   "description": "Earth's inner core is a solid ball of mostly iron and nickel. Immense pressure keeps it solid even though it is extremely hot.",
+   "facts": [
+    "Its radius is about 1,220 km."
+   ],
+   "center": [
+    -0.10094,
+    0.1888,
+    0.37505
+   ],
+   "explode": [
+    -0.39906,
+    -0.1888,
+    -0.56551
+   ],
+   "layer": 0
+  },
+  {
+   "id": "earth-outer-core",
+   "mesh": "Earth - outer core",
+   "name": "Earth - outer core",
+   "group": "inner-planets",
+   "parent": "earth",
+   "description": "The outer core is a layer of liquid iron and nickel. Its slow churning generates Earth's magnetic field, which helps shield the planet from the solar wind.",
+   "facts": [
+    "It is about 2,200 km thick."
+   ],
+   "center": [
+    -0.10094,
+    0.1888,
+    0.3719
+   ],
+   "explode": [
+    -0.39906,
+    -0.1104,
+    -0.56551
+   ],
+   "layer": 1
+  },
+  {
+   "id": "earth-mantle",
+   "mesh": "Earth - mantle",
+   "name": "Earth - mantle",
+   "group": "inner-planets",
+   "parent": "earth",
+   "description": "The mantle is a thick layer of hot rock that flows very slowly. Convection currents in it help move the tectonic plates above.",
+   "facts": [
+    "It makes up most of Earth's volume, about 84%.",
+    "It is roughly 2,900 km thick."
+   ],
+   "center": [
+    -0.10094,
+    0.1888,
+    0.36857
+   ],
+   "explode": [
+    -0.39906,
+    -0.032,
+    -0.56551
+   ],
+   "layer": 2
+  },
+  {
+   "id": "earth-crust",
+   "mesh": "Earth - crust and oceans",
+   "name": "Earth - crust and oceans",
+   "group": "inner-planets",
+   "parent": "earth",
+   "description": "The crust is Earth's thin rocky outer skin, forming the continents and the ocean floor. It is broken into tectonic plates.",
+   "facts": [
+    "It is only about 5 km thick under oceans, and up to around 70 km under big mountain ranges."
+   ],
+   "center": [
+    -0.10094,
+    0.1888,
+    0.36796
+   ],
+   "explode": [
+    -0.39906,
+    0.0464,
+    -0.56551
+   ],
+   "layer": 3
+  },
+  {
+   "id": "earth-atmosphere",
+   "mesh": "Earth - atmosphere",
+   "name": "Earth - atmosphere",
+   "group": "inner-planets",
+   "parent": "earth",
+   "description": "Earth's atmosphere is a thin blanket of gas that keeps the surface warm, shields it from harmful radiation and provides the air we breathe.",
+   "facts": [
+    "It is about 78% nitrogen and 21% oxygen.",
+    "Most weather happens in its lowest layer, the troposphere."
+   ],
+   "center": [
+    -0.10094,
+    0.1888,
+    0.36743
+   ],
+   "explode": [
+    -0.39906,
+    0.1248,
+    -0.56551
+   ],
+   "layer": 4
+  },
+  {
+   "id": "mars-core",
+   "mesh": "Mars - core",
+   "name": "Mars - core",
+   "group": "inner-planets",
+   "parent": "mars",
+   "description": "Mars has a dense metallic core rich in iron. Seismic data from NASA's InSight lander showed that the core is at least partly liquid.",
+   "facts": [
+    "Mars has no global magnetic field today."
+   ],
+   "center": [
+    -0.42596,
+    0.1888,
+    0.19542
+   ],
+   "explode": [
+    0.17596,
+    -0.1888,
+    -0.38743
+   ],
+   "layer": 0
+  },
+  {
+   "id": "mars-mantle",
+   "mesh": "Mars - mantle",
+   "name": "Mars - mantle",
+   "group": "inner-planets",
+   "parent": "mars",
+   "description": "The rocky mantle of Mars lies between the core and the crust. The planet has lost much of its internal heat, so its mantle is far less active than Earth's.",
+   "facts": [],
+   "center": [
+    -0.42596,
+    0.1888,
+    0.19272
+   ],
+   "explode": [
+    0.17596,
+    -0.1312,
+    -0.38743
+   ],
+   "layer": 1
+  },
+  {
+   "id": "mars-crust",
+   "mesh": "Mars - crust",
+   "name": "Mars - crust",
+   "group": "inner-planets",
+   "parent": "mars",
+   "description": "The crust of Mars is mostly volcanic rock. Its surface is red because iron in the dust has rusted, and white caps of ice sit at the poles.",
+   "facts": [
+    "Olympus Mons is about two and a half times as tall as Mount Everest."
+   ],
+   "center": [
+    -0.42596,
+    0.1888,
+    0.1922
+   ],
+   "explode": [
+    0.17596,
+    -0.0736,
+    -0.38743
+   ],
+   "layer": 2
+  },
+  {
+   "id": "jupiter-core",
+   "mesh": "Jupiter - core",
+   "name": "Jupiter - core",
+   "group": "outer-planets",
+   "parent": "jupiter",
+   "description": "At the centre may be a dense core of heavy elements. Its size, and whether it is solid, are still debated, and data from NASA's Juno mission suggest it may be diffuse.",
+   "facts": [],
+   "center": [
+    0.4015,
+    0.1888,
+    0.56955
+   ],
+   "explode": [
+    -0.3215,
+    -0.1888,
+    -0.76221
+   ],
+   "layer": 0
+  },
+  {
+   "id": "jupiter-metallic-hydrogen",
+   "mesh": "Jupiter - metallic hydrogen layer",
+   "name": "Jupiter - metallic hydrogen layer",
+   "group": "outer-planets",
+   "parent": "jupiter",
+   "description": "Under enormous pressure, hydrogen behaves like a liquid metal that conducts electricity. Motion in this layer is thought to generate Jupiter's powerful magnetic field.",
+   "facts": [
+    "Jupiter has the strongest magnetic field of any planet."
+   ],
+   "center": [
+    0.4015,
+    0.1888,
+    0.55836
+   ],
+   "explode": [
+    -0.3215,
+    -0.03328,
+    -0.76221
+   ],
+   "layer": 1
+  },
+  {
+   "id": "jupiter-molecular-hydrogen",
+   "mesh": "Jupiter - molecular hydrogen layer",
+   "name": "Jupiter - molecular hydrogen layer",
+   "group": "outer-planets",
+   "parent": "jupiter",
+   "description": "Above the metallic layer, hydrogen exists as molecules, shifting from dense fluid at depth to gas higher up. Jupiter has no solid surface.",
+   "facts": [],
+   "center": [
+    0.4015,
+    0.1888,
+    0.55508
+   ],
+   "explode": [
+    -0.3215,
+    0.12224,
+    -0.76221
+   ],
+   "layer": 2
+  },
+  {
+   "id": "jupiter-atmosphere",
+   "mesh": "Jupiter - cloud-top atmosphere",
+   "name": "Jupiter - cloud-top atmosphere",
+   "group": "outer-planets",
+   "parent": "jupiter",
+   "description": "Jupiter's visible cloud tops form coloured bands, shaped by fast winds and the planet's rapid spin. Dark belts and bright zones run parallel to the equator.",
+   "facts": [
+    "Jupiter spins once in about 10 hours, faster than any other planet.",
+    "The Great Red Spot is an enormous long-lived storm."
+   ],
+   "center": [
+    0.4015,
+    0.1888,
+    0.55412
+   ],
+   "explode": [
+    -0.3215,
+    0.27776,
+    -0.76221
+   ],
+   "layer": 3
+  },
+  {
+   "id": "saturn-core",
+   "mesh": "Saturn - core",
+   "name": "Saturn - core",
+   "group": "outer-planets",
+   "parent": "saturn",
+   "description": "Saturn probably has a dense core of rock and ice at its centre, but its exact size and makeup are not well known.",
+   "facts": [],
+   "center": [
+    -0.56569,
+    0.1888,
+    0.5624
+   ],
+   "explode": [
+    1.13569,
+    -0.1888,
+    -0.75449
+   ],
+   "layer": 0
+  },
+  {
+   "id": "saturn-metallic-hydrogen",
+   "mesh": "Saturn - metallic hydrogen layer",
+   "name": "Saturn - metallic hydrogen layer",
+   "group": "outer-planets",
+   "parent": "saturn",
+   "description": "Deep inside, hydrogen is squeezed into a liquid-metal state that conducts electricity and helps power Saturn's magnetic field.",
+   "facts": [],
+   "center": [
+    -0.56569,
+    0.1888,
+    0.55583
+   ],
+   "explode": [
+    1.13569,
+    -0.04896,
+    -0.75449
+   ],
+   "layer": 1
+  },
+  {
+   "id": "saturn-molecular-hydrogen",
+   "mesh": "Saturn - molecular hydrogen layer",
+   "name": "Saturn - molecular hydrogen layer",
+   "group": "outer-planets",
+   "parent": "saturn",
+   "description": "A thick layer of hydrogen and helium surrounds the deeper interior. Like Jupiter, Saturn has no solid surface.",
+   "facts": [],
+   "center": [
+    -0.56569,
+    0.1888,
+    0.55024
+   ],
+   "explode": [
+    1.13569,
+    0.09088,
+    -0.75449
+   ],
+   "layer": 2
+  },
+  {
+   "id": "saturn-atmosphere",
+   "mesh": "Saturn - cloud-top atmosphere",
+   "name": "Saturn - cloud-top atmosphere",
+   "group": "outer-planets",
+   "parent": "saturn",
+   "description": "Saturn's cloud tops are pale gold, mostly hydrogen and helium with ammonia clouds, swept by fast winds. The bands are fainter than Jupiter's.",
+   "facts": [
+    "A hexagon-shaped jet stream circles its north pole."
+   ],
+   "center": [
+    -0.56569,
+    0.1888,
+    0.54925
+   ],
+   "explode": [
+    1.13569,
+    0.23072,
+    -0.75449
+   ],
+   "layer": 3
+  },
+  {
+   "id": "uranus-core",
+   "mesh": "Uranus - rocky core",
+   "name": "Uranus - rocky core",
+   "group": "outer-planets",
+   "parent": "uranus",
+   "description": "Uranus has a small rocky core at its centre. It gives off surprisingly little internal heat compared with the other giant planets.",
+   "facts": [],
+   "center": [
+    0.82693,
+    0.1888,
+    -0.30375
+   ],
+   "explode": [
+    0.14307,
+    -0.1888,
+    0.11218
+   ],
+   "layer": 0
+  },
+  {
+   "id": "uranus-icy-mantle",
+   "mesh": "Uranus - icy mantle",
+   "name": "Uranus - icy mantle",
+   "group": "outer-planets",
+   "parent": "uranus",
+   "description": "Around the core lies a hot, dense mantle of water, ammonia and methane, making up most of the planet's mass. Planetary scientists call these materials \"ices\".",
+   "facts": [],
+   "center": [
+    0.82693,
+    0.1888,
+    -0.30984
+   ],
+   "explode": [
+    0.14307,
+    -0.0896,
+    0.11218
+   ],
+   "layer": 1
+  },
+  {
+   "id": "uranus-atmosphere",
+   "mesh": "Uranus - atmosphere",
+   "name": "Uranus - atmosphere",
+   "group": "outer-planets",
+   "parent": "uranus",
+   "description": "The atmosphere is mostly hydrogen and helium with some methane. Methane absorbs red light, which gives Uranus its pale cyan colour.",
+   "facts": [
+    "It has the coldest planetary atmosphere measured, about minus 224 degrees Celsius."
+   ],
+   "center": [
+    0.82693,
+    0.1888,
+    -0.31205
+   ],
+   "explode": [
+    0.14307,
+    0.0096,
+    0.11218
+   ],
+   "layer": 2
+  },
+  {
+   "id": "neptune-core",
+   "mesh": "Neptune - rocky core",
+   "name": "Neptune - rocky core",
+   "group": "outer-planets",
+   "parent": "neptune",
+   "description": "Neptune is thought to have a small rocky core at its centre, surrounded by much more icy material.",
+   "facts": [],
+   "center": [
+    0.1641,
+    0.1888,
+    0.92819
+   ],
+   "explode": [
+    1.1359,
+    -0.1888,
+    -1.11944
+   ],
+   "layer": 0
+  },
+  {
+   "id": "neptune-icy-mantle",
+   "mesh": "Neptune - icy mantle",
+   "name": "Neptune - icy mantle",
+   "group": "outer-planets",
+   "parent": "neptune",
+   "description": "Around the core lies a hot, dense mantle of water, ammonia and methane, making up most of the planet's mass. Planetary scientists call these materials \"ices\".",
+   "facts": [],
+   "center": [
+    0.1641,
+    0.1888,
+    0.92278
+   ],
+   "explode": [
+    1.1359,
+    -0.1008,
+    -1.11944
+   ],
+   "layer": 1
+  },
+  {
+   "id": "neptune-atmosphere",
+   "mesh": "Neptune - atmosphere",
+   "name": "Neptune - atmosphere",
+   "group": "outer-planets",
+   "parent": "neptune",
+   "description": "Neptune's atmosphere is mostly hydrogen and helium with some methane, which gives it a deep blue colour. Bright high clouds and dark storms mark its surface.",
+   "facts": [
+    "Winds can exceed 2,000 km/h.",
+    "Voyager 2 saw the Great Dark Spot storm in 1989."
+   ],
+   "center": [
+    0.1641,
+    0.1888,
+    0.92082
+   ],
+   "explode": [
+    1.1359,
+    -0.0128,
+    -1.11944
+   ],
+   "layer": 2
+  },
+  {
+   "id": "saturn-c-ring",
+   "mesh": "Saturn - C ring",
+   "name": "Saturn - C ring",
+   "group": "outer-planets",
+   "parent": "saturn",
+   "description": "The C ring is a faint, translucent ring lying inside the bright B ring.",
+   "facts": [
+    "Saturn's rings are made of countless pieces of mostly water ice."
+   ],
+   "center": [
+    -0.56569,
+    0.1888,
+    0.56569
+   ],
+   "explode": [
+    1.13569,
+    -0.1888,
+    -0.75449
+   ],
+   "layer": 6
+  },
+  {
+   "id": "saturn-b-ring",
+   "mesh": "Saturn - B ring",
+   "name": "Saturn - B ring",
+   "group": "outer-planets",
+   "parent": "saturn",
+   "description": "The B ring is the brightest and densest of Saturn's main rings.",
+   "facts": [
+    "It is made of chunks of water ice ranging from tiny grains to boulders.",
+    "The Cassini Division separates it from the A ring."
+   ],
+   "center": [
+    -0.56569,
+    0.1888,
+    0.56569
+   ],
+   "explode": [
+    1.13569,
+    -0.1888,
+    -0.75449
+   ],
+   "layer": 6
+  },
+  {
+   "id": "saturn-a-ring",
+   "mesh": "Saturn - A ring",
+   "name": "Saturn - A ring",
+   "group": "outer-planets",
+   "parent": "saturn",
+   "description": "The A ring is the outermost of Saturn's three main bright rings. The Encke Gap lies near its outer edge.",
+   "facts": [
+    "The Cassini Division separates it from the B ring."
+   ],
+   "center": [
+    -0.56569,
+    0.1888,
+    0.56569
+   ],
+   "explode": [
+    1.13569,
+    -0.1888,
+    -0.75449
+   ],
+   "layer": 6
+  },
+  {
+   "id": "moon",
+   "mesh": "Moon",
+   "name": "Moon",
+   "group": "moons",
+   "parent": "earth",
+   "description": "The Moon is Earth's only natural satellite. Its grey surface is covered in craters and in dark plains of ancient lava called maria.",
+   "facts": [
+    "It always shows the same face to Earth.",
+    "It is thought to have formed from debris after a giant impact early in Earth's history."
+   ],
+   "center": [
+    -0.01167,
+    0.1888,
+    0.34422
+   ],
+   "explode": [
+    -0.48833,
+    0.0,
+    -0.17422
+   ],
+   "layer": 3
+  },
+  {
+   "id": "io",
+   "mesh": "Io",
+   "name": "Io",
+   "group": "moons",
+   "parent": "jupiter",
+   "description": "Io is the most volcanically active body in the solar system. Tidal heating from Jupiter and its neighbouring moons keeps its volcanoes erupting.",
+   "facts": [
+    "It is one of Jupiter's four Galilean moons, discovered by Galileo in 1610."
+   ],
+   "center": [
+    0.45281,
+    0.1888,
+    0.43245
+   ],
+   "explode": [
+    -0.57281,
+    0.0,
+    -0.16245
+   ],
+   "layer": 3
+  },
+  {
+   "id": "europa",
+   "mesh": "Europa",
+   "name": "Europa",
+   "group": "moons",
+   "parent": "jupiter",
+   "description": "Europa has an icy shell that covers a global salty ocean of liquid water. It is a prime target in the search for life beyond Earth.",
+   "facts": [
+    "It is one of Jupiter's four Galilean moons, discovered by Galileo in 1610."
+   ],
+   "center": [
+    0.26362,
+    0.1888,
+    0.4577
+   ],
+   "explode": [
+    -0.25362,
+    0.0,
+    -0.1877
+   ],
+   "layer": 3
+  },
+  {
+   "id": "ganymede",
+   "mesh": "Ganymede",
+   "name": "Ganymede",
+   "group": "moons",
+   "parent": "jupiter",
+   "description": "Ganymede is the largest moon in the solar system, bigger than the planet Mercury. It is the only moon known to have its own magnetic field.",
+   "facts": [
+    "It is one of Jupiter's four Galilean moons."
+   ],
+   "center": [
+    0.22129,
+    0.1888,
+    0.69959
+   ],
+   "explode": [
+    -0.07129,
+    0.0,
+    -0.42959
+   ],
+   "layer": 3
+  },
+  {
+   "id": "callisto",
+   "mesh": "Callisto",
+   "name": "Callisto",
+   "group": "moons",
+   "parent": "jupiter",
+   "description": "Callisto has one of the oldest and most heavily cratered surfaces in the solar system, showing that little has changed there for billions of years.",
+   "facts": [
+    "It is the outermost of Jupiter's four Galilean moons."
+   ],
+   "center": [
+    0.5315,
+    0.1888,
+    0.79857
+   ],
+   "explode": [
+    -0.2515,
+    0.0,
+    -0.52857
+   ],
+   "layer": 3
+  },
+  {
+   "id": "titan",
+   "mesh": "Titan",
+   "name": "Titan",
+   "group": "moons",
+   "parent": "saturn",
+   "description": "Titan is Saturn's largest moon and the only moon with a thick atmosphere. Methane and ethane form clouds, rain and lakes on its surface.",
+   "facts": [
+    "Its atmosphere is mostly nitrogen."
+   ],
+   "center": [
+    -0.52314,
+    0.1888,
+    0.32441
+   ],
+   "explode": [
+    1.09314,
+    0.0,
+    -0.05441
+   ],
+   "layer": 3
+  },
+  {
+   "id": "triton",
+   "mesh": "Triton",
+   "name": "Triton",
+   "group": "moons",
+   "parent": "neptune",
+   "description": "Triton is Neptune's largest moon. It orbits in the opposite direction to Neptune's spin, which suggests it was captured rather than formed there.",
+   "facts": [
+    "Voyager 2 saw nitrogen geysers erupting on Triton in 1989."
+   ],
+   "center": [
+    0.13161,
+    0.1888,
+    0.84137
+   ],
+   "explode": [
+    1.16839,
+    0.0,
+    -0.64137
+   ],
+   "layer": 3
+  },
+  {
+   "id": "mercury-orbit",
+   "mesh": "Mercury orbit",
+   "name": "Mercury orbit",
+   "group": "orbits",
+   "parent": null,
+   "description": "The path Mercury follows around the Sun. Planetary orbits are slightly oval and all lie close to the same flat plane.",
+   "facts": [
+    "It is the smallest orbit of the eight planets and the most elongated.",
+    "One orbit takes about 88 Earth days.",
+    "Mercury moves faster than any other planet."
+   ],
+   "center": [
+    0.0,
+    0.1888,
+    0.0
+   ],
+   "explode": [
+    0.0,
+    0.12,
+    -1.15
+   ],
+   "layer": 7
+  },
+  {
+   "id": "venus-orbit",
+   "mesh": "Venus orbit",
+   "name": "Venus orbit",
+   "group": "orbits",
+   "parent": null,
+   "description": "The path Venus follows around the Sun. Planetary orbits are slightly oval and all lie close to the same flat plane.",
+   "facts": [
+    "Its orbit is the closest to a perfect circle of any planet.",
+    "One orbit takes about 225 Earth days."
+   ],
+   "center": [
+    0.0,
+    0.1888,
+    0.0
+   ],
+   "explode": [
+    0.0,
+    0.185,
+    -1.15
+   ],
+   "layer": 7
+  },
+  {
+   "id": "earth-orbit",
+   "mesh": "Earth orbit",
+   "name": "Earth orbit",
+   "group": "orbits",
+   "parent": null,
+   "description": "The path Earth follows around the Sun. Planetary orbits are slightly oval and all lie close to the same flat plane.",
+   "facts": [
+    "It lies on average about 150 million km from the Sun, a distance defined as one astronomical unit.",
+    "One orbit takes about 365 days."
+   ],
+   "center": [
+    0.0,
+    0.1888,
+    0.0
+   ],
+   "explode": [
+    0.0,
+    0.25,
+    -1.15
+   ],
+   "layer": 7
+  },
+  {
+   "id": "mars-orbit",
+   "mesh": "Mars orbit",
+   "name": "Mars orbit",
+   "group": "orbits",
+   "parent": null,
+   "description": "The path Mars follows around the Sun. Planetary orbits are slightly oval and all lie close to the same flat plane.",
+   "facts": [
+    "Its orbit is noticeably elliptical.",
+    "One orbit takes about 687 Earth days."
+   ],
+   "center": [
+    0.0,
+    0.1888,
+    0.0
+   ],
+   "explode": [
+    0.0,
+    0.315,
+    -1.15
+   ],
+   "layer": 7
+  },
+  {
+   "id": "jupiter-orbit",
+   "mesh": "Jupiter orbit",
+   "name": "Jupiter orbit",
+   "group": "orbits",
+   "parent": null,
+   "description": "The path Jupiter follows around the Sun. Planetary orbits are slightly oval and all lie close to the same flat plane.",
+   "facts": [
+    "Jupiter's gravity shapes the asteroid belt just inside its orbit.",
+    "One orbit takes about 12 Earth years."
+   ],
+   "center": [
+    0.0,
+    0.1888,
+    0.0
+   ],
+   "explode": [
+    0.0,
+    0.445,
+    -1.15
+   ],
+   "layer": 7
+  },
+  {
+   "id": "saturn-orbit",
+   "mesh": "Saturn orbit",
+   "name": "Saturn orbit",
+   "group": "orbits",
+   "parent": null,
+   "description": "The path Saturn follows around the Sun. Planetary orbits are slightly oval and all lie close to the same flat plane.",
+   "facts": [
+    "It lies about 9.5 times as far from the Sun as Earth does.",
+    "One orbit takes about 29 Earth years."
+   ],
+   "center": [
+    0.0,
+    0.1888,
+    0.0
+   ],
+   "explode": [
+    0.0,
+    0.51,
+    -1.15
+   ],
+   "layer": 7
+  },
+  {
+   "id": "uranus-orbit",
+   "mesh": "Uranus orbit",
+   "name": "Uranus orbit",
+   "group": "orbits",
+   "parent": null,
+   "description": "The path Uranus follows around the Sun. Planetary orbits are slightly oval and all lie close to the same flat plane.",
+   "facts": [
+    "It lies about 19 times as far from the Sun as Earth does.",
+    "One orbit takes about 84 Earth years."
+   ],
+   "center": [
+    0.0,
+    0.1888,
+    0.0
+   ],
+   "explode": [
+    0.0,
+    0.575,
+    -1.15
+   ],
+   "layer": 7
+  },
+  {
+   "id": "neptune-orbit",
+   "mesh": "Neptune orbit",
+   "name": "Neptune orbit",
+   "group": "orbits",
+   "parent": null,
+   "description": "The path Neptune follows around the Sun. Planetary orbits are slightly oval and all lie close to the same flat plane.",
+   "facts": [
+    "It lies about 30 times as far from the Sun as Earth does.",
+    "One orbit takes about 165 Earth years."
+   ],
+   "center": [
+    0.0,
+    0.1888,
+    0.0
+   ],
+   "explode": [
+    0.0,
+    0.64,
+    -1.15
+   ],
+   "layer": 7
+  },
+  {
+   "id": "asteroid-belt",
+   "mesh": "Asteroid belt",
+   "name": "Asteroid belt",
+   "group": "small-bodies",
+   "parent": null,
+   "description": "The main asteroid belt lies between the orbits of Mars and Jupiter. It holds millions of rocky leftovers from the formation of the solar system that never merged into a planet.",
+   "facts": [
+    "Its total mass is far less than that of Earth's Moon.",
+    "The rocks are spread so far apart that spacecraft cross it safely."
+   ],
+   "center": [
+    0.00014,
+    0.18874,
+    -0.00075
+   ],
+   "explode": [
+    0.0,
+    0.38,
+    -1.15
+   ],
+   "layer": 5
+  },
+  {
+   "id": "kuiper-belt",
+   "mesh": "Kuiper belt",
+   "name": "Kuiper belt",
+   "group": "small-bodies",
+   "parent": null,
+   "description": "The Kuiper belt is a wide ring of icy bodies beyond the orbit of Neptune. It is home to dwarf planets such as Pluto and is a source of short-period comets.",
+   "facts": [
+    "It begins at roughly 30 times Earth's distance from the Sun."
+   ],
+   "center": [
+    -0.00023,
+    0.18696,
+    -0.00043
+   ],
+   "explode": [
+    0.0,
+    0.705,
+    -1.15
+   ],
+   "layer": 5
+  },
+  {
+   "id": "ceres",
+   "mesh": "Ceres",
+   "name": "Ceres",
+   "group": "small-bodies",
+   "parent": null,
+   "description": "Ceres is the largest object in the asteroid belt and the only dwarf planet in the inner solar system. It is a rocky, icy world with bright patches of salt deposits.",
+   "facts": [
+    "NASA's Dawn spacecraft orbited it from 2015."
+   ],
+   "center": [
+    0.275,
+    0.1888,
+    -0.48497
+   ],
+   "explode": [
+    -0.445,
+    0.0,
+    0.78497
+   ],
+   "layer": 4
+  },
+  {
+   "id": "comet-nucleus",
+   "mesh": "Comet - nucleus",
+   "name": "Comet - nucleus",
+   "group": "small-bodies",
+   "parent": null,
+   "description": "A comet's nucleus is a small, solid lump of ice, dust and rock, sometimes called a dirty snowball.",
+   "facts": [
+    "Many are only a few kilometres across."
+   ],
+   "center": [
+    -0.62319,
+    0.21883,
+    -0.35972
+   ],
+   "explode": [
+    0.00354,
+    -0.03,
+    0.66
+   ],
+   "layer": 3
+  },
+  {
+   "id": "comet-coma",
+   "mesh": "Comet - coma",
+   "name": "Comet - coma",
+   "group": "small-bodies",
+   "parent": null,
+   "description": "As a comet nears the Sun, its ice turns to gas and forms a glowing cloud of gas and dust, the coma, around the nucleus.",
+   "facts": [],
+   "center": [
+    -0.62354,
+    0.2188,
+    -0.36
+   ],
+   "explode": [
+    0.00354,
+    -0.03,
+    0.66
+   ],
+   "layer": 4
+  },
+  {
+   "id": "comet-tail",
+   "mesh": "Comet - tail",
+   "name": "Comet - tail",
+   "group": "small-bodies",
+   "parent": null,
+   "description": "A comet's tail is gas and dust pushed off the nucleus by sunlight and the solar wind. It always points away from the Sun.",
+   "facts": [
+    "Comets often have two tails: a straight ion tail and a curved dust tail."
+   ],
+   "center": [
+    -0.73712,
+    0.2188,
+    -0.40075
+   ],
+   "explode": [
+    0.00354,
+    -0.03,
+    0.66
+   ],
+   "layer": 5
+  },
+  {
+   "id": "sun",
+   "mesh": "",
+   "name": "Sun",
+   "group": "sun",
+   "parent": null,
+   "description": "The Sun is the star at the centre of the solar system. Its gravity holds every planet in orbit, and it contains about 99.8% of the system's mass.",
+   "facts": [
+    "Sunlight takes about 8 minutes to reach Earth.",
+    "It is about 4.6 billion years old."
+   ],
+   "center": [
+    0.0,
+    0.1888,
+    -0.0
+   ],
+   "explode": [
+    -1.35,
+    -0.1888,
+    -0.1888
+   ],
+   "layer": 0
+  },
+  {
+   "id": "mercury",
+   "mesh": "",
+   "name": "Mercury",
+   "group": "inner-planets",
+   "parent": null,
+   "description": "Mercury is the smallest planet and the closest to the Sun. It has almost no atmosphere, so its cratered surface swings between extreme heat and cold.",
+   "facts": [
+    "One orbit of the Sun takes about 88 Earth days.",
+    "Mercury has no moons."
+   ],
+   "center": [
+    0.18385,
+    0.1888,
+    -0.15427
+   ],
+   "explode": [
+    -1.18385,
+    -0.1888,
+    -0.03453
+   ],
+   "layer": 0
+  },
+  {
+   "id": "venus",
+   "mesh": "",
+   "name": "Venus",
+   "group": "inner-planets",
+   "parent": null,
+   "description": "Venus is close to Earth in size, but it has a crushing atmosphere and a surface hot enough to melt lead.",
+   "facts": [
+    "It rotates backwards compared with most planets.",
+    "One day on Venus is longer than its year."
+   ],
+   "center": [
+    0.26847,
+    0.1888,
+    0.155
+   ],
+   "explode": [
+    -1.02847,
+    -0.1888,
+    -0.3438
+   ],
+   "layer": 0
+  },
+  {
+   "id": "earth",
+   "mesh": "",
+   "name": "Earth",
+   "group": "inner-planets",
+   "parent": null,
+   "description": "Earth is the third planet from the Sun and the only place known to have life. About 71% of its surface is covered by liquid water.",
+   "facts": [
+    "One orbit of the Sun takes about 365 days.",
+    "Earth has one natural satellite, the Moon."
+   ],
+   "center": [
+    -0.10094,
+    0.1888,
+    0.37671
+   ],
+   "explode": [
+    -0.39906,
+    -0.1888,
+    -0.56551
+   ],
+   "layer": 0
+  },
+  {
+   "id": "mars",
+   "mesh": "",
+   "name": "Mars",
+   "group": "inner-planets",
+   "parent": null,
+   "description": "Mars is a cold, dry, rust-coloured planet. It has the tallest volcano in the solar system and one of its largest canyons.",
+   "facts": [
+    "It has two small moons, Phobos and Deimos.",
+    "A Mars year lasts about 687 Earth days."
+   ],
+   "center": [
+    -0.42596,
+    0.1888,
+    0.19863
+   ],
+   "explode": [
+    0.17596,
+    -0.1888,
+    -0.38743
+   ],
+   "layer": 0
+  },
+  {
+   "id": "jupiter",
+   "mesh": "",
+   "name": "Jupiter",
+   "group": "outer-planets",
+   "parent": null,
+   "description": "Jupiter is the largest planet, a gas giant made mostly of hydrogen and helium. More than 1,300 Earths would fit inside it.",
+   "facts": [
+    "A Jupiter year lasts about 12 Earth years.",
+    "Its Great Red Spot is a storm wider than Earth."
+   ],
+   "center": [
+    0.4015,
+    0.1888,
+    0.57341
+   ],
+   "explode": [
+    -0.3215,
+    -0.1888,
+    -0.76221
+   ],
+   "layer": 0
+  },
+  {
+   "id": "saturn",
+   "mesh": "",
+   "name": "Saturn",
+   "group": "outer-planets",
+   "parent": null,
+   "description": "Saturn is a gas giant best known for its bright ring system. It is the least dense planet, less dense than water.",
+   "facts": [
+    "A Saturn year lasts about 29 Earth years.",
+    "Its rings are made mostly of water ice."
+   ],
+   "center": [
+    -0.56569,
+    0.1888,
+    0.56569
+   ],
+   "explode": [
+    1.13569,
+    -0.1888,
+    -0.75449
+   ],
+   "layer": 0
+  },
+  {
+   "id": "uranus",
+   "mesh": "",
+   "name": "Uranus",
+   "group": "outer-planets",
+   "parent": null,
+   "description": "Uranus is an ice giant that spins tilted on its side, with its axis about 98 degrees from upright.",
+   "facts": [
+    "One orbit of the Sun takes about 84 Earth years.",
+    "Methane in its air gives it a blue-green colour."
+   ],
+   "center": [
+    0.82693,
+    0.1888,
+    -0.30098
+   ],
+   "explode": [
+    0.14307,
+    -0.1888,
+    0.11218
+   ],
+   "layer": 0
+  },
+  {
+   "id": "neptune",
+   "mesh": "",
+   "name": "Neptune",
+   "group": "outer-planets",
+   "parent": null,
+   "description": "Neptune is the farthest planet from the Sun, a deep-blue ice giant with the fastest winds in the solar system.",
+   "facts": [
+    "One orbit of the Sun takes about 165 Earth years.",
+    "It was found in 1846 after its position was predicted from maths."
+   ],
+   "center": [
+    0.1641,
+    0.1888,
+    0.93064
+   ],
+   "explode": [
+    1.1359,
+    -0.1888,
+    -1.11944
+   ],
+   "layer": 0
+  }
+ ]
+}

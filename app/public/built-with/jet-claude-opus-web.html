@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Exploded Explorer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+<style>
+:root { --bg:#eef1f6; --panel:#ffffff; --ink:#172033; --muted:#6b7487; --line:#e3e7ef; --accent:#5b9bff; --stage:#0d1328; }
+* { box-sizing: border-box; }
+html, body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:14px/1.45 Inter, system-ui, sans-serif; }
+.app { display:grid; grid-template-columns:260px 1fr 300px; grid-template-rows:56px 1fr; gap:12px; height:100%; padding:12px; }
+.top { grid-column:1/4; display:flex; align-items:center; gap:12px; background:var(--panel); border-radius:14px; padding:0 14px; box-shadow:0 1px 2px #0001; }
+.top h1 { font-size:15px; margin:0; font-weight:700; }
+.top input { margin-left:auto; width:260px; max-width:40vw; border:1px solid var(--line); border-radius:10px; padding:8px 12px; font:inherit; background:#f6f8fb; }
+.panel { background:var(--panel); border-radius:14px; padding:14px; overflow:auto; box-shadow:0 1px 2px #0001; }
+.panel h2 { font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:0 0 10px; }
+.layer { display:flex; align-items:center; gap:8px; padding:6px 4px; border-radius:8px; cursor:pointer; }
+.layer:hover { background:#f3f5f9; }
+.layer .dot { width:10px; height:10px; border-radius:50%; flex:none; }
+.layer .n { margin-left:auto; color:var(--muted); font-size:12px; }
+.layer.off { opacity:.4; }
+.part { padding:5px 8px 5px 22px; border-radius:8px; cursor:pointer; display:flex; gap:6px; align-items:center; }
+.part:hover { background:#f3f5f9; } .part.sel { background:#e8f0ff; color:#2457c5; font-weight:600; }
+.badge { margin-left:auto; font-size:10px; color:#2457c5; background:#e8f0ff; border-radius:6px; padding:1px 6px; }
+.stage { position:relative; border-radius:18px; overflow:hidden; background:var(--stage); }
+.stage canvas { display:block; width:100%; height:100%; touch-action:none; }
+.hud { position:absolute; left:12px; right:12px; top:12px; display:flex; flex-direction:column; align-items:flex-start; gap:6px; pointer-events:none; }
+.hud > * { pointer-events:auto; }
+.crumbs { display:flex; flex-wrap:wrap; gap:4px; background:#ffffffe6; border-radius:12px; padding:6px 10px; font-weight:500; }
+.crumbs span { color:var(--muted); cursor:pointer; } .crumbs span:last-child { color:var(--ink); font-weight:600; cursor:default; }
+.crumbs i { color:#a0a7b5; font-style:normal; }
+.scale { background:#0d1328cc; color:#dfe6ff; border:1px solid #ffffff22; border-radius:10px; padding:3px 10px; font-size:12px; }
+.controls { position:absolute; left:50%; bottom:14px; transform:translateX(-50%); width:min(460px, calc(100% - 24px)); background:#ffffffe6; border-radius:14px; padding:10px 14px; display:grid; grid-template-columns:auto 1fr auto; gap:6px 10px; align-items:center; font-size:12px; color:var(--muted); }
+.controls input { width:100%; accent-color:var(--accent); }
+.fade { position:absolute; inset:0; background:var(--stage); opacity:0; pointer-events:none; transition:opacity .35s; }
+.fade.on { opacity:1; }
+.hover { position:absolute; pointer-events:none; background:#fff; border-radius:8px; padding:3px 8px; font-size:12px; font-weight:600; box-shadow:0 2px 8px #0003; display:none; }
+.details h3 { font-size:20px; margin:4px 0 6px; } .details .grp { font-size:12px; color:var(--muted); }
+.details p { color:#3a4458; } .details ul { padding-left:18px; color:#3a4458; }
+.btn { display:block; width:100%; border:0; border-radius:10px; padding:10px; font:600 13px Inter, sans-serif; cursor:pointer; margin-top:8px; background:#f1f4f9; color:var(--ink); }
+.btn.primary { background:var(--accent); color:#fff; }
+.empty { color:var(--muted); }
+@media (max-width: 900px) {
+  .app { grid-template-columns:1fr; grid-template-rows:auto 58vh auto auto; height:auto; }
+  .stage { grid-row:2; }
+  .top { grid-column:1; flex-wrap:wrap; padding:10px; } .top input { width:100%; max-width:none; margin:0; }
+  .panel { max-height:40vh; }
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top"><h1 id="title"></h1><input id="search" placeholder="Search parts" /></header>
+  <aside class="panel" id="left"></aside>
+  <main class="stage" id="stage">
+    <div class="hud"><div class="crumbs" id="crumbs"></div><div class="scale" id="scale"></div></div>
+    <div class="controls">
+      <span>Assembled</span><input id="explode" type="range" min="0" max="1" step="0.001" value="0" /><span>Exploded</span>
+      <span>Peel</span><input id="peel" type="range" min="0" max="0" step="1" value="0" /><span id="peelLabel">All layers</span>
+    </div>
+    <div class="hover" id="hover"></div>
+    <div class="fade" id="fade"></div>
+  </main>
+  <aside class="panel details" id="right"></aside>
+</div>
+<script type="module">
+import * as THREE from 'three'
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js'
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js'
+
+/* ==== SUBJECT DATA: replace APP_TITLE, ROOT and LEVELS for a new subject ==== */
+const APP_TITLE = 'Jet engine explorer'
+const ROOT = 'engine'
+
+// Helpers. Engine axis runs along x, air enters at +x (front) and leaves at -x.
+const AX = [0, 0, -90]        // turns a y-standing shape so it lies along +x
+const AXR = [0, 0, 90]        // lies along -x (cones point rearward)
+const D = Math.PI / 180
+// Rotate a point [x, y, 0] about the engine axis by angle th (degrees, 0 = top)
+const aroundX = (p, th) => [p[0], p[1] * Math.cos(th * D), p[1] * Math.sin(th * D)]
+// One fuel injector at angle th around the combustor (used at level 2)
+const injectorShapes = (th, c) => [
+  { type: 'box', size: [0.12, 0.03, 0.12], at: aroundX([0.45, 1.0, 0], th), rot: [th, 0, 0], color: c, metal: true },
+  { type: 'cylinder', r: 0.018, height: 0.08, at: aroundX([0.45, 1.05, 0], th), rot: [th, 0, 0], color: c },
+  { type: 'cylinder', r: 0.022, height: 0.3, at: aroundX([0.45, 0.83, 0], th), rot: [th, 0, 0], color: c, metal: true },
+  { type: 'sphere', r: 0.03, at: aroundX([0.45, 0.66, 0], th), color: c },
+  { type: 'cylinder', r: 0.035, height: 0.11, at: aroundX([0.39, 0.65, 0], th), rot: [th, 0, 90], color: c },
+]
+
+const LEVELS = {
+  /* ---------------- Level 1: the whole engine ---------------- */
+  engine: {
+    title: 'Turbofan engine', parent: null, scale: 'Large airliner turbofan: roughly 3 m across the fan',
+    groups: [
+      { id: 'casing', name: 'Nacelle & casings', color: '#6fa8ff' },
+      { id: 'cold', name: 'Fan & compressors', color: '#3fe0c5' },
+      { id: 'hot', name: 'Combustor & turbines', color: '#ff7a45' },
+      { id: 'shafts', name: 'Shafts & accessories', color: '#c18cff' },
+    ],
+    parts: [
+      { id: 'nacelle', name: 'Nacelle', group: 'casing', layer: 3, explode: [0, 1.25, 0], opacity: 0.2,
+        description: 'The streamlined outer housing. Its inlet lip guides air smoothly into the fan, and it encloses the bypass duct.',
+        facts: ['Often contains the thrust reverser'],
+        shapes: [
+          { type: 'lathe', rot: AX, at: [-0.2, 0, 0], points: [[0.74, 0], [0.82, 0.4], [0.86, 1.0], [0.85, 1.4], [0.8, 1.52], [0.74, 1.56]] },
+          { type: 'torus', r: 0.77, tube: 0.035, rot: [0, 90, 0], at: [1.36, 0, 0] },
+        ] },
+      { id: 'fan-case', name: 'Fan case', group: 'casing', layer: 2, explode: [0.85, 0, 0], opacity: 0.32,
+        description: 'A strong ring around the fan. It is built to contain a broken fan blade so it cannot escape the engine.',
+        facts: ['Must pass a blade-off containment test for certification'],
+        shapes: [
+          { type: 'cylinder', r: 0.76, height: 0.45, open: true, rot: AX, at: [1.05, 0, 0] },
+          { type: 'torus', r: 0.76, tube: 0.02, rot: [0, 90, 0], at: [1.27, 0, 0], opacity: 0.8 },
+          { type: 'torus', r: 0.76, tube: 0.02, rot: [0, 90, 0], at: [0.83, 0, 0], opacity: 0.8 },
+        ] },
+      { id: 'spinner', name: 'Spinner', group: 'cold', layer: 1, explode: [1.15, 0, 0], color: '#dfe8ff',
+        description: 'The pointed nose cone at the centre of the fan. It smooths airflow into the fan roots and sheds ice.',
+        facts: [],
+        shapes: [{ type: 'cone', r: 0.17, height: 0.3, rot: AX, at: [1.32, 0, 0], metal: true }] },
+      { id: 'fan', name: 'Fan', group: 'cold', layer: 1, explode: [0.5, 0, 0],
+        description: 'Large twisted blades at the front. In a high-bypass turbofan most of the air the fan moves goes around the core, and this bypass air makes most of the thrust.',
+        facts: ['Driven by the low-pressure turbine through the LP shaft'],
+        shapes: [
+          { type: 'cylinder', r: 0.17, height: 0.14, rot: AX, at: [1.12, 0, 0], metal: true },
+          { type: 'ring', count: 22, radius: 0.45, rot: AX, at: [1.12, 0, 0],
+            shape: { type: 'box', size: [0.56, 0.022, 0.17], rot: [35, 0, 0], radius: 0.008 } },
+        ] },
+      { id: 'lpc', name: 'Low-pressure compressor', group: 'cold', layer: 1, explode: [0.45, 0, 0], color: '#5fe8a8',
+        description: 'Also called the booster. A few rows of blades just behind the fan give the core air its first squeeze.',
+        facts: ['Spins with the fan on the LP shaft'],
+        shapes: [
+          { type: 'cylinder', r: 0.28, height: 0.3, rot: AX, at: [0.82, 0, 0], metal: true },
+          { type: 'stack', count: 3, gap: 0.09, axis: 'y', rot: AX, at: [0.82, 0, 0],
+            shape: { type: 'ring', count: 24, radius: 0.35, shape: { type: 'box', size: [0.14, 0.014, 0.05], rot: [30, 0, 0] } } },
+        ] },
+      { id: 'hpc', name: 'High-pressure compressor', group: 'cold', layer: 1, explode: [0.2, -0.6, 0], color: '#3fd0e0',
+        description: 'Many stages of small blades that squeeze the core air hard before it reaches the combustor. Each stage raises the pressure a little more.',
+        facts: ['Driven by the high-pressure turbine', 'Blades get shorter toward the rear as the air is compressed'],
+        shapes: [
+          { type: 'lathe', rot: AX, at: [0.12, 0, 0], points: [[0.2, 0], [0.22, 0.25], [0.24, 0.5]] },
+          { type: 'stack', count: 6, gap: 0.08, axis: 'y', rot: AX, at: [0.37, 0, 0],
+            shape: { type: 'ring', count: 28, radius: 0.27, shape: { type: 'box', size: [0.09, 0.012, 0.04], rot: [30, 0, 0] } } },
+        ] },
+      { id: 'combustor', name: 'Combustor', group: 'hot', layer: 1, explode: [0, 0, 0.8], drill: 'combustor', color: '#ffb02e', glow: true,
+        description: 'A ring-shaped chamber where fuel is sprayed into the compressed air and burned continuously. The hot gas then drives the turbines.',
+        facts: ['Open it to see the fuel injectors'],
+        shapes: [
+          { type: 'lathe', rot: AX, at: [-0.2, 0, 0], points: [[0.2, 0], [0.33, 0], [0.35, 0.1], [0.33, 0.28], [0.24, 0.28], [0.2, 0.1], [0.2, 0]] },
+          { type: 'ring', count: 18, radius: 0.37, rot: AX, at: [0.07, 0, 0], shape: { type: 'cylinder', r: 0.012, height: 0.05, color: '#ffe08a' } },
+        ] },
+      { id: 'hpt', name: 'High-pressure turbine', group: 'hot', layer: 1, explode: [-0.15, -0.6, 0], color: '#ff5a5a',
+        description: 'The first turbine after the combustor. Hot gas spins its blades, which turn the high-pressure compressor.',
+        facts: ['Its blades are air-cooled because the gas is hotter than the metal could otherwise stand'],
+        shapes: [
+          { type: 'cylinder', r: 0.2, height: 0.12, rot: AX, at: [-0.32, 0, 0], metal: true },
+          { type: 'stack', count: 2, gap: 0.07, axis: 'y', rot: AX, at: [-0.32, 0, 0],
+            shape: { type: 'ring', count: 30, radius: 0.26, shape: { type: 'box', size: [0.1, 0.014, 0.05], rot: [-35, 0, 0] } } },
+        ] },
+      { id: 'lpt', name: 'Low-pressure turbine', group: 'hot', layer: 1, explode: [-0.35, 0, 0], color: '#ff8f5a',
+        description: 'Several stages of larger turbine blades that take more energy from the gas to drive the fan and booster.',
+        facts: [],
+        shapes: [
+          { type: 'cylinder', r: 0.24, height: 0.32, rot: AX, at: [-0.62, 0, 0], metal: true },
+          { type: 'stack', count: 4, gap: 0.08, axis: 'y', rot: AX, at: [-0.62, 0, 0],
+            shape: { type: 'ring', count: 26, radius: 0.32, shape: { type: 'box', size: [0.15, 0.014, 0.05], rot: [-35, 0, 0] } } },
+        ] },
+      { id: 'exhaust', name: 'Exhaust nozzle & plug', group: 'hot', layer: 1, explode: [-0.8, 0, 0], color: '#ffa07a',
+        description: 'The core nozzle and centre plug shape the hot exhaust stream as it leaves the engine.',
+        facts: [],
+        shapes: [
+          { type: 'lathe', rot: AX, at: [-1.15, 0, 0], points: [[0.3, 0], [0.34, 0.2], [0.37, 0.37]], opacity: 0.45 },
+          { type: 'cone', r: 0.2, height: 0.42, rot: AXR, at: [-1.0, 0, 0], metal: true },
+        ] },
+      { id: 'core-cowl', name: 'Core cowl', group: 'casing', layer: 2, explode: [0, 0, -1.2], opacity: 0.2,
+        description: 'The smooth casing around the engine core. The bypass air flows between it and the nacelle.',
+        facts: [],
+        shapes: [{ type: 'lathe', rot: AX, at: [-0.85, 0, 0], points: [[0.36, 0], [0.42, 0.6], [0.43, 1.3], [0.38, 1.83]] }] },
+      { id: 'lp-shaft', name: 'Low-pressure shaft', group: 'shafts', layer: 0, explode: [0, 0, 1.3],
+        description: 'The long inner shaft. It links the low-pressure turbine at the back to the fan and booster at the front.',
+        facts: ['Runs inside the hollow high-pressure spool'],
+        shapes: [{ type: 'cylinder', r: 0.035, height: 2.15, rot: AX, at: [0.1, 0, 0], metal: true }] },
+      { id: 'hp-spool', name: 'High-pressure spool', group: 'shafts', layer: 0, explode: [0, 0, 0.45], color: '#9f7bff',
+        description: 'A shorter hollow shaft that joins the high-pressure turbine to the high-pressure compressor. It spins faster than the LP shaft.',
+        facts: [],
+        shapes: [{ type: 'cylinder', r: 0.075, height: 0.98, rot: AX, at: [0.14, 0, 0], metal: true }] },
+      { id: 'gearbox', name: 'Accessory gearbox', group: 'shafts', layer: 2, explode: [0, -0.6, 0.6],
+        description: 'Driven off the core through a radial shaft. It powers the fuel pump, oil pumps, generators and hydraulic pumps.',
+        facts: [],
+        shapes: [
+          { type: 'box', size: [0.42, 0.12, 0.26], radius: 0.03, at: [0.75, -0.86, 0] },
+          { type: 'tube', r: 0.02, points: [[0.55, -0.1, 0], [0.62, -0.5, 0], [0.7, -0.8, 0]] },
+          { type: 'ring', count: 4, radius: 0.09, at: [0.75, -0.95, 0], shape: { type: 'cylinder', r: 0.035, height: 0.07, color: '#e0c8ff' } },
+        ] },
+    ],
+  },
+
+  /* ---------------- Level 2: the annular combustor ---------------- */
+  combustor: {
+    title: 'Combustor', parent: 'engine', scale: 'Roughly 1 m across on a large engine',
+    groups: [
+      { id: 'casing', name: 'Casings', color: '#6fa8ff' },
+      { id: 'liner', name: 'Liners & airflow', color: '#3fe0c5' },
+      { id: 'fuel', name: 'Fuel system', color: '#ffb02e' },
+      { id: 'fire', name: 'Flame & ignition', color: '#ff5a7a' },
+    ],
+    parts: [
+      { id: 'outer-case', name: 'Outer combustor case', group: 'casing', layer: 3, explode: [0, 0, 1.25], opacity: 0.2,
+        description: 'The pressure-tight outer shell. The fuel injectors and igniters are bolted through it.',
+        facts: [],
+        shapes: [{ type: 'cylinder', r: 0.95, height: 1.2, open: true, rot: AX }] },
+      { id: 'inner-case', name: 'Inner combustor case', group: 'casing', layer: 0, explode: [0, -1.3, 0], opacity: 0.35,
+        description: 'The inner wall of the casing, sitting around the shafts. Together with the outer case it forms the pressure vessel.',
+        facts: [],
+        shapes: [{ type: 'cylinder', r: 0.42, height: 1.2, open: true, rot: AX }] },
+      { id: 'diffuser', name: 'Diffuser', group: 'liner', layer: 1, explode: [0.85, 0, 0],
+        description: 'A widening passage at the compressor exit. It slows the fast air down so the flame can stay lit.',
+        facts: [],
+        shapes: [
+          { type: 'lathe', rot: AX, at: [0.35, 0, 0], points: [[0.78, 0], [0.72, 0.25]], opacity: 0.7 },
+          { type: 'lathe', rot: AX, at: [0.35, 0, 0], points: [[0.52, 0], [0.57, 0.25]], opacity: 0.7 },
+          { type: 'ring', count: 24, radius: 0.645, rot: AX, at: [0.5, 0, 0], shape: { type: 'box', size: [0.14, 0.08, 0.01] } },
+        ] },
+      { id: 'dome', name: 'Dome & swirlers', group: 'liner', layer: 1, explode: [0.5, 0, 0], color: '#5fe8a8',
+        description: 'The front wall of the burning zone. Each injector sits in a swirler that spins incoming air to mix it with the fuel and hold the flame steady.',
+        facts: [],
+        shapes: [
+          { type: 'lathe', rot: AX, at: [0.32, 0, 0], points: [[0.52, 0], [0.78, 0.0001]] },
+          { type: 'ring', count: 18, radius: 0.65, rot: AX, at: [0.33, 0, 0], shape: { type: 'torus', r: 0.06, tube: 0.016, rot: [90, 0, 0], color: '#a8ffd8' } },
+        ] },
+      { id: 'outer-liner', name: 'Outer liner', group: 'liner', layer: 2, explode: [0, 0, -1.15], opacity: 0.4,
+        description: 'The outer wall of the flame zone. Rows of holes let in cooling air and dilution air to protect the metal and cool the gas.',
+        facts: ['Often coated with a thermal barrier ceramic'],
+        shapes: [
+          { type: 'cylinder', r: 0.78, height: 0.75, open: true, rot: AX, at: [-0.05, 0, 0] },
+          { type: 'stack', count: 2, gap: 0.3, axis: 'y', rot: AX, at: [-0.05, 0, 0],
+            shape: { type: 'ring', count: 20, radius: 0.785, shape: { type: 'sphere', r: 0.025, color: '#1f8f8a' } } },
+        ] },
+      { id: 'inner-liner', name: 'Inner liner', group: 'liner', layer: 1, explode: [-0.3, 0, 0], opacity: 0.55,
+        description: 'The inner wall of the flame zone, also cooled by air flowing through small holes.',
+        facts: [],
+        shapes: [{ type: 'cylinder', r: 0.52, height: 0.75, open: true, rot: AX, at: [-0.05, 0, 0] }] },
+      { id: 'flame', name: 'Combustion zone', group: 'fire', layer: 0, explode: [0, 0, 0], glow: true, opacity: 0.55, color: '#ff6a3d',
+        description: 'The annulus between the liners where fuel and air burn. The flame is strongest just behind the dome, then dilution air cools the gas.',
+        facts: ['Burns continuously while the engine runs'],
+        shapes: [{ type: 'lathe', rot: AX, at: [-0.4, 0, 0], points: [[0.6, 0], [0.56, 0.3], [0.58, 0.6], [0.65, 0.7], [0.72, 0.6], [0.72, 0.3], [0.69, 0]] }] },
+      { id: 'injector', name: 'Fuel injector', group: 'fuel', layer: 2, explode: [0.25, 0.9, 0], drill: 'injector', color: '#ffd84a', glow: true,
+        description: 'Bolted to the outer case, it carries fuel through its stem and sprays it as a fine mist into the swirler. This is one of a ring of identical injectors.',
+        facts: ['Open it to see how fuel is atomised'],
+        shapes: injectorShapes(0) },
+      { id: 'other-injectors', name: 'Other fuel injectors', group: 'fuel', layer: 2, explode: [0.25, 0, 0], color: '#e0902a',
+        description: 'The rest of the ring of injectors, spaced evenly so the flame burns uniformly all the way round.',
+        facts: [],
+        shapes: Array.from({ length: 17 }, (_, k) => injectorShapes((k + 1) * 20)).flat() },
+      { id: 'manifold', name: 'Fuel manifold', group: 'fuel', layer: 3, explode: [0.95, 0, 0], color: '#ffc46b',
+        description: 'A ring of pipe around the outside of the case that shares out fuel from the pump to every injector.',
+        facts: [],
+        shapes: [{ type: 'torus', r: 1.03, tube: 0.025, rot: [0, 90, 0], at: [0.55, 0, 0], metal: true }] },
+      { id: 'igniters', name: 'Igniters', group: 'fire', layer: 2, explode: [-0.2, -0.35, 0], color: '#ff8fd0',
+        description: 'Spark plugs that light the fuel when the engine starts. Once lit, the flame keeps itself going.',
+        facts: ['Also used to relight the engine in flight if needed'],
+        shapes: [90, 270].flatMap((th) => [
+          { type: 'cylinder', r: 0.025, height: 0.26, at: aroundX([0.1, 0.88, 0], th), rot: [th, 0, 0] },
+          { type: 'cylinder', r: 0.04, height: 0.06, at: aroundX([0.1, 1.02, 0], th), rot: [th, 0, 0] },
+        ]) },
+      { id: 'ngv', name: 'Nozzle guide vanes', group: 'liner', layer: 1, explode: [-0.75, 0, 0], color: '#ff9a6b',
+        description: 'Fixed vanes at the combustor exit. They speed up and turn the hot gas so it hits the first turbine blades at the right angle.',
+        facts: ['Strictly part of the high-pressure turbine'],
+        shapes: [{ type: 'ring', count: 32, radius: 0.65, rot: AX, at: [-0.5, 0, 0], shape: { type: 'box', size: [0.26, 0.09, 0.02], rot: [0, 30, 0] } }] },
+    ],
+  },
+
+  /* ---------------- Level 3: one fuel injector ---------------- */
+  injector: {
+    title: 'Fuel injector', parent: 'combustor', scale: 'Hand-sized; drawn enlarged',
+    groups: [
+      { id: 'body', name: 'Body & mounting', color: '#8fb4ff' },
+      { id: 'fuel', name: 'Fuel passages', color: '#ffb02e' },
+      { id: 'shield', name: 'Heat shields', color: '#7fe0ff' },
+      { id: 'tip', name: 'Nozzle tip', color: '#ff5fa2' },
+    ],
+    parts: [
+      { id: 'inlet', name: 'Fuel inlet fitting', group: 'fuel', layer: 1, explode: [0, 0.55, 0],
+        description: 'Where the fuel line from the manifold connects. Fuel enters the injector here under pressure.',
+        facts: [],
+        shapes: [
+          { type: 'cylinder', r: 0.07, height: 0.22, at: [0, 2.06, 0], metal: true },
+          { type: 'cylinder', r: 0.1, height: 0.06, at: [0, 1.98, 0], color: '#ffd27a' },
+        ] },
+      { id: 'valve-housing', name: 'Valve housing', group: 'body', layer: 2, explode: [0, 0.25, -0.8], opacity: 0.3,
+        description: 'The block above the mounting flange that holds the valve and splits fuel into its passages.',
+        facts: [],
+        shapes: [{ type: 'box', size: [0.42, 0.28, 0.36], radius: 0.05, at: [0, 1.8, 0] }] },
+      { id: 'valve', name: 'Flow-dividing valve', group: 'fuel', layer: 0, explode: [0, 0.3, 0.85], color: '#ffd84a',
+        description: 'A spring-loaded valve. At low fuel flow it sends fuel only to the primary passage; as pressure rises it opens to feed the secondary passage too.',
+        facts: ['Keeps the spray fine at both idle and full power'],
+        shapes: [
+          { type: 'cylinder', r: 0.055, height: 0.16, rot: [0, 0, 90], at: [-0.06, 1.8, 0], metal: true },
+          { type: 'helix', r: 0.045, length: 0.14, turns: 6, tube: 0.008, rot: [0, 0, 90], at: [0.1, 1.8, 0], color: '#c9d6ff' },
+        ] },
+      { id: 'flange', name: 'Mounting flange', group: 'body', layer: 1, explode: [0.8, 0.15, 0], metal: true,
+        description: 'Bolts the injector to the outside of the combustor case and seals the hole the stem passes through.',
+        facts: [],
+        shapes: [
+          { type: 'box', size: [0.6, 0.05, 0.5], radius: 0.02, at: [0, 1.63, 0], metal: true },
+          { type: 'ring', count: 4, radius: 0.24, at: [0, 1.63, 0], shape: { type: 'cylinder', r: 0.03, height: 0.08, rot: [0, 45, 0], color: '#dfe8ff', metal: true } },
+        ] },
+      { id: 'stem', name: 'Stem', group: 'body', layer: 1, explode: [0, 0, 0],
+        description: 'The arm that reaches from the case into the airflow and carries the fuel passages down to the tip.',
+        facts: [],
+        shapes: [
+          { type: 'cylinder', r: 0.09, height: 1.3, at: [0, 0.95, 0], metal: true },
+          { type: 'sphere', r: 0.11, at: [0, 0.27, 0], metal: true },
+        ] },
+      { id: 'stem-shield', name: 'Stem heat shield', group: 'shield', layer: 2, explode: [-0.75, 0, 0], opacity: 0.28,
+        description: 'A thin sleeve with an air gap around the stem. It stops the very hot compressor air from heating the fuel inside.',
+        facts: ['Prevents fuel from breaking down into carbon deposits (coking)'],
+        shapes: [{ type: 'cylinder', r: 0.14, height: 1.25, open: true, at: [0, 0.95, 0] }] },
+      { id: 'primary-tube', name: 'Primary fuel passage', group: 'fuel', layer: 0, explode: [0, 0, 0.65],
+        description: 'The small passage that always carries fuel. It feeds the pilot spray at the centre of the tip.',
+        facts: [],
+        shapes: [{ type: 'tube', r: 0.018, points: [[0.03, 1.74, 0.03], [0.03, 1.0, 0.03], [0.03, 0.4, 0.03], [0.1, 0.22, 0.03], [0.3, 0.2, 0.03]] }] },
+      { id: 'secondary-tube', name: 'Secondary fuel passage', group: 'fuel', layer: 0, explode: [0, 0, -0.65], color: '#ff9a3d',
+        description: 'The larger passage that opens at higher power. It feeds the main spray around the pilot.',
+        facts: [],
+        shapes: [{ type: 'tube', r: 0.024, points: [[-0.03, 1.74, -0.03], [-0.03, 1.0, -0.03], [-0.03, 0.4, -0.03], [0.06, 0.16, -0.03], [0.3, 0.16, -0.03]] }] },
+      { id: 'tip', name: 'Nozzle tip', group: 'tip', layer: 1, explode: [0.65, -0.35, 0], drill: 'tip', glow: true,
+        description: 'The business end. It turns liquid fuel into a fine, swirling cone of droplets using fuel pressure and fast-moving air.',
+        facts: ['Open it to see the atomiser inside'],
+        shapes: [
+          { type: 'cylinder', r: 0.17, height: 0.5, rot: AX, at: [0.35, 0.2, 0], metal: true },
+          { type: 'ring', count: 12, radius: 0.15, rot: AX, at: [0.62, 0.2, 0], shape: { type: 'box', size: [0.05, 0.05, 0.012], rot: [0, 40, 0], color: '#ffc0dc' } },
+          { type: 'cone', r: 0.06, height: 0.08, rot: AX, at: [0.64, 0.2, 0], color: '#ffd84a' },
+        ] },
+      { id: 'tip-shield', name: 'Tip heat shield', group: 'shield', layer: 2, explode: [-0.2, -0.6, 0], opacity: 0.3,
+        description: 'A shroud that protects the tip from flame radiation and hot gas coming back off the swirler.',
+        facts: [],
+        shapes: [{ type: 'lathe', rot: AX, at: [0.06, 0.2, 0], points: [[0.21, 0], [0.22, 0.42], [0.2, 0.6]] }] },
+    ],
+  },
+
+  /* ---------------- Level 4: the nozzle tip (atomiser) ---------------- */
+  tip: {
+    title: 'Nozzle tip', parent: 'injector', scale: 'A few centimetres across. Drawn enlarged, not to scale',
+    groups: [
+      { id: 'body', name: 'Tip body', color: '#8fb4ff' },
+      { id: 'air', name: 'Air swirlers', color: '#3fe0c5' },
+      { id: 'fuel', name: 'Fuel circuits', color: '#ffb02e' },
+      { id: 'spray', name: 'Spray', color: '#ff5fa2' },
+    ],
+    parts: [
+      { id: 'shroud', name: 'Outer shroud', group: 'body', layer: 3, explode: [0, 1.15, 0], opacity: 0.22,
+        description: 'The outer casing of the tip. It shapes the outer air stream and shields the parts inside from heat.',
+        facts: [],
+        shapes: [{ type: 'lathe', rot: AX, at: [-0.8, 0, 0], points: [[0.72, 0], [0.75, 0.9], [0.7, 1.35], [0.62, 1.5]] }] },
+      { id: 'outer-swirler', name: 'Outer air swirler', group: 'air', layer: 2, explode: [0, -1.15, 0],
+        description: 'Angled vanes that spin the outer stream of air. It shears the fuel film from the outside as it leaves the lip.',
+        facts: [],
+        shapes: [
+          { type: 'ring', count: 16, radius: 0.6, rot: AX, at: [0.2, 0, 0], shape: { type: 'box', size: [0.2, 0.25, 0.03], rot: [0, 40, 0] } },
+          { type: 'cylinder', r: 0.5, height: 0.28, open: true, rot: AX, at: [0.2, 0, 0], opacity: 0.6 },
+        ] },
+      { id: 'prefilmer', name: 'Prefilmer', group: 'body', layer: 1, explode: [0, 0, 1.1], color: '#b7c9ff',
+        description: 'A smooth converging surface. Main fuel spreads over it as a thin sheet, which the air streams then tear into tiny droplets at the lip.',
+        facts: ['This is the "airblast" part of the atomiser'],
+        shapes: [{ type: 'lathe', rot: AX, at: [-0.4, 0, 0], points: [[0.48, 0], [0.48, 0.4], [0.44, 0.75], [0.4, 0.95]], metal: true }] },
+      { id: 'main-fuel', name: 'Main fuel gallery & spin slots', group: 'fuel', layer: 1, explode: [0, 0, -1.1],
+        description: 'A ring channel fed by the secondary passage. Small angled slots let fuel out with a swirl onto the prefilmer.',
+        facts: [],
+        shapes: [
+          { type: 'torus', r: 0.44, tube: 0.035, rot: [0, 90, 0], at: [-0.15, 0, 0] },
+          { type: 'ring', count: 12, radius: 0.44, rot: AX, at: [0.05, 0, 0], shape: { type: 'box', size: [0.04, 0.1, 0.03], rot: [0, 35, 0], color: '#ffd27a' } },
+        ] },
+      { id: 'inner-swirler', name: 'Inner air swirler', group: 'air', layer: 1, explode: [-1.1, 0, 0], color: '#5fe8a8',
+        description: 'A second set of vanes closer to the centre. Its swirling air strips the fuel sheet from the inside.',
+        facts: [],
+        shapes: [{ type: 'ring', count: 10, radius: 0.31, rot: AX, at: [0.1, 0, 0], shape: { type: 'box', size: [0.12, 0.16, 0.025], rot: [0, -40, 0] } }] },
+      { id: 'pilot', name: 'Pilot atomiser body', group: 'body', layer: 0, explode: [0, 0, 0], metal: true,
+        description: 'The central barrel fed by the primary passage. It holds a small pressure-swirl atomiser that works even at low fuel flow, such as starting and idle.',
+        facts: [],
+        shapes: [{ type: 'cylinder', r: 0.18, height: 1.25, rot: AX, at: [-0.18, 0, 0], metal: true }] },
+      { id: 'pilot-orifice', name: 'Pilot swirl chamber & orifice', group: 'fuel', layer: 0, explode: [0.55, 0, 0], glow: true, color: '#ffd84a',
+        description: 'Fuel is forced through angled ports into a tiny chamber, where it spins and leaves the orifice as a hollow cone of spray.',
+        facts: [],
+        shapes: [
+          { type: 'cone', r: 0.12, height: 0.14, rot: AX, at: [0.52, 0, 0] },
+          { type: 'cylinder', r: 0.02, height: 0.06, rot: AX, at: [0.61, 0, 0], color: '#ffffff' },
+        ] },
+      { id: 'spray', name: 'Fuel spray', group: 'spray', layer: 0, explode: [0.85, 0, 0], glow: true, opacity: 0.3,
+        description: 'The result: a swirling cone of fine droplets that evaporate fast and mix with air, so the fuel burns quickly and cleanly.',
+        facts: ['Smaller droplets evaporate and burn faster'],
+        shapes: [
+          { type: 'cone', r: 0.7, height: 0.9, rot: AXR, at: [1.1, 0, 0] },
+          { type: 'scatter', count: 60, region: [0.7, 0.9, 0.9], seed: 5, at: [1.2, 0, 0], shape: { type: 'sphere', r: 0.018, opacity: 1, color: '#ffc0dc' } },
+        ] },
+    ],
+  },
+}
+// Keep the deeper levels' exploded views inside the frame
+for (const id of ['combustor', 'injector', 'tip']) LEVELS[id].parts.forEach((p) => { p.explode = p.explode.map((v) => v * 0.75) })
+/* ==== END SUBJECT DATA ==== */
+
+const $ = (id) => document.getElementById(id)
+const stage = $('stage')
+const renderer = new THREE.WebGLRenderer({ antialias: true })
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2))
+renderer.toneMapping = THREE.NeutralToneMapping
+renderer.outputColorSpace = THREE.SRGBColorSpace
+stage.prepend(renderer.domElement)
+const scene = new THREE.Scene()
+scene.background = new THREE.Color('#0d1328')
+scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture
+scene.environmentIntensity = 0.55
+const key = new THREE.DirectionalLight('#ffffff', 2.2); key.position.set(3, 5, 4); scene.add(key)
+scene.add(new THREE.HemisphereLight('#bcd2ff', '#1a1430', 0.9))
+const camera = new THREE.PerspectiveCamera(32, 1, 0.01, 500)
+const controls = new OrbitControls(camera, renderer.domElement)
+controls.enableDamping = true; controls.screenSpacePanning = true
+
+function rng(seed) { let s = seed >>> 0 || 1; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296) }
+const DEG = Math.PI / 180
+
+function geometryFor(s) {
+  switch (s.type) {
+    case 'box': return new RoundedBoxGeometry(...(s.size ?? [1, 1, 1]), 4, s.radius ?? 0.02)
+    case 'sphere': return new THREE.SphereGeometry(s.r ?? 0.5, 48, 32, s.cut ? Math.PI * 0.25 : 0, s.cut ? Math.PI * 1.5 : Math.PI * 2)
+    case 'ellipsoid': { const g = new THREE.SphereGeometry(1, 40, 24); g.scale(...(s.r ?? [0.5, 0.3, 0.3])); return g }
+    case 'capsule': return new THREE.CapsuleGeometry(s.r ?? 0.1, s.length ?? 0.4, 8, 24)
+    case 'cylinder': return new THREE.CylinderGeometry(s.rTop ?? s.r ?? 0.2, s.rBottom ?? s.r ?? 0.2, s.height ?? 1, 40, 1, !!s.open)
+    case 'cone': return new THREE.ConeGeometry(s.r ?? 0.3, s.height ?? 0.6, 40)
+    case 'torus': return new THREE.TorusGeometry(s.r ?? 0.5, s.tube ?? 0.05, 16, 64, s.arc ?? Math.PI * 2)
+    case 'lathe': return new THREE.LatheGeometry((s.points ?? [[0.3, 0], [0.3, 1]]).map(([r, y]) => new THREE.Vector2(r, y)), 48)
+    case 'tube': {
+      const curve = new THREE.CatmullRomCurve3((s.points ?? [[0, 0, 0], [0, 1, 0]]).map((p) => new THREE.Vector3(...p)))
+      return new THREE.TubeGeometry(curve, Math.max(16, (s.points?.length ?? 2) * 12), s.r ?? 0.03, 12, false)
+    }
+    case 'helix': {
+      const pts = [], turns = s.turns ?? 4, n = Math.round(turns * 32)
+      for (let i = 0; i <= n; i++) { const a = (i / n) * turns * Math.PI * 2; pts.push(new THREE.Vector3(Math.cos(a) * (s.r ?? 0.1), (i / n) * (s.length ?? 1) - (s.length ?? 1) / 2, Math.sin(a) * (s.r ?? 0.1))) }
+      return new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), n, s.tube ?? 0.02, 8, false)
+    }
+    case 'extrude': {
+      const shape = new THREE.Shape((s.outline ?? [[0, 0], [1, 0], [1, 1]]).map(([x, y]) => new THREE.Vector2(x, y)))
+      const g = new THREE.ExtrudeGeometry(shape, { depth: s.depth ?? 0.1, bevelEnabled: true, bevelSize: 0.01, bevelThickness: 0.01, bevelSegments: 2 })
+      g.center(); return g
+    }
+    default: return null
+  }
+}
+
+function place(obj, s) {
+  if (s.at) obj.position.set(...s.at)
+  if (s.rot) obj.rotation.set(s.rot[0] * DEG, s.rot[1] * DEG, s.rot[2] * DEG)
+  if (s.scale) Array.isArray(s.scale) ? obj.scale.set(...s.scale) : obj.scale.setScalar(s.scale)
+  return obj
+}
+
+function material(color, part, s) {
+  const opacity = s.opacity ?? part.opacity ?? 1
+  return new THREE.MeshPhysicalMaterial({
+    color, roughness: 0.42, metalness: s.metal ? 0.8 : 0.02, clearcoat: 0.35, clearcoatRoughness: 0.4,
+    emissive: s.glow || part.glow ? color : '#000000', emissiveIntensity: s.glow || part.glow ? 0.6 : 0,
+    transparent: opacity < 1, opacity, depthWrite: opacity >= 1, side: opacity < 1 || s.cut || s.type === 'lathe' || s.open ? THREE.DoubleSide : THREE.FrontSide,
+  })
+}
+
+function buildShape(s, part, color) {
+  const c = s.color ?? color
+  if (s.type === 'stack' || s.type === 'scatter' || s.type === 'ring' || s.type === 'grid') {
+    const g = new THREE.Group(), r = rng(s.seed ?? 7), n = s.count ?? 6
+    for (let i = 0; i < n; i++) {
+      const child = buildShape(s.shape, part, c)
+      if (s.type === 'stack') { const off = (i - (n - 1) / 2) * (s.gap ?? 0.1); child.position[s.axis ?? 'y'] += off }
+      else if (s.type === 'ring') { const a = (i / n) * Math.PI * 2, slot = new THREE.Group(); slot.add(child); slot.position.set(Math.cos(a) * (s.radius ?? 0.5), 0, Math.sin(a) * (s.radius ?? 0.5)); slot.rotation.y = -a; g.add(slot); continue }
+      else if (s.type === 'grid') { const cols = s.cols ?? Math.ceil(Math.sqrt(n)), sp = s.gap ?? 0.2; child.position.x += (i % cols - (cols - 1) / 2) * sp; child.position.z += (Math.floor(i / cols) - (Math.ceil(n / cols) - 1) / 2) * sp }
+      else { const [w, h, d] = s.region ?? [1, 1, 1]; child.position.add(new THREE.Vector3((r() - 0.5) * w, (r() - 0.5) * h, (r() - 0.5) * d)); child.rotation.set(r() * 6.28, r() * 6.28, r() * 6.28) }
+      g.add(child)
+    }
+    return place(g, s)
+  }
+  if (s.type === 'branch') {
+    const r = rng(s.seed ?? 11), geos = []
+    const grow = (from, dir, len, rad, depth) => {
+      const to = from.clone().addScaledVector(dir, len)
+      const mid = from.clone().lerp(to, 0.5).add(new THREE.Vector3((r() - 0.5) * len * 0.3, (r() - 0.5) * len * 0.3, (r() - 0.5) * len * 0.3))
+      geos.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([from, mid, to]), 8, rad, 8, false))
+      if (depth <= 0) return
+      for (let k = 0; k < (s.fork ?? 2); k++) {
+        const nd = dir.clone().add(new THREE.Vector3((r() - 0.5) * (s.spread ?? 1.2), (r() - 0.5) * (s.spread ?? 1.2), (r() - 0.5) * (s.spread ?? 1.2))).normalize()
+        grow(to, nd, len * 0.7, rad * 0.65, depth - 1)
+      }
+    }
+    for (let k = 0; k < (s.roots ?? 1); k++) grow(new THREE.Vector3(), new THREE.Vector3(...(s.dir ?? [0, 1, 0])).add(new THREE.Vector3((r() - 0.5) * 0.6 * k, 0, (r() - 0.5) * 0.6 * k)).normalize(), s.length ?? 0.4, s.r ?? 0.03, s.depth ?? 3)
+    return place(new THREE.Mesh(mergeGeometries(geos), material(c, part, s)), s)
+  }
+  const geo = geometryFor(s)
+  if (!geo) return new THREE.Group()
+  return place(new THREE.Mesh(geo, material(c, part, s)), s)
+}
+
+const state = { path: [ROOT], level: null, rig: null, selected: null, hidden: new Set(), plucks: {}, explode: 0, peel: 0, busy: false }
+
+function buildLevel(id) {
+  const L = LEVELS[id], root = new THREE.Group(), colors = Object.fromEntries(L.groups.map((g) => [g.id, g.color]))
+  const parts = []
+  for (const p of L.parts) {
+    const node = new THREE.Group()
+    for (const s of p.shapes ?? []) node.add(buildShape(s, p, p.color ?? colors[p.group] ?? '#9fb3d9'))
+    if (p.at) node.position.set(...p.at)
+    root.add(node)
+    const meshes = []
+    node.traverse((o) => { if (o.isMesh) { meshes.push(o); o.userData.part = p.id; o.userData.base = o.material } })
+    parts.push({ p, node, meshes, origin: node.position.clone(), explode: new THREE.Vector3(...(p.explode ?? [0, 0, 0])) })
+  }
+  const box = new THREE.Box3().setFromObject(root), c = box.getCenter(new THREE.Vector3())
+  root.position.set(-c.x, -box.min.y, -c.z)
+  return { L, root, parts, byId: new Map(parts.map((x) => [x.p.id, x])) }
+}
+
+const ghostCache = new WeakMap()
+function ghost(m) { let g = ghostCache.get(m); if (!g) { g = m.clone(); g.transparent = true; g.opacity = 0.12; g.depthWrite = false; g.emissiveIntensity = 0; ghostCache.set(m, g) } return g }
+const selCache = new WeakMap()
+function highlight(m) { let g = selCache.get(m); if (!g) { g = m.clone(); g.emissive = m.color.clone(); g.emissiveIntensity = 0.35; g.opacity = Math.max(m.opacity, 0.6); selCache.set(m, g) } return g }
+
+function maxLayer() { return Math.max(0, ...state.level.L.parts.map((p) => p.layer ?? 0)) }
+function visible(p) { return !state.hidden.has(p.group) && (p.layer ?? 0) <= maxLayer() - state.peel }
+
+function applyLook() {
+  for (const x of state.rig.parts) {
+    const on = visible(x.p)
+    for (const m of x.meshes) {
+      m.visible = on
+      m.material = state.selected ? (x.p.id === state.selected ? highlight(m.userData.base) : ghost(m.userData.base)) : m.userData.base
+    }
+  }
+}
+
+function applyExplode() {
+  for (const x of state.rig.parts) {
+    x.node.position.copy(x.origin).addScaledVector(x.explode, state.explode)
+    const pl = state.plucks[x.p.id]; if (pl) x.node.position.add(pl)
+  }
+}
+
+let tween = null
+function flyTo(box, instant, margin = 1.25) {
+  const sphere = box.getBoundingSphere(new THREE.Sphere())
+  const dist = (sphere.radius / Math.sin((camera.fov * DEG) / 2)) * margin / Math.min(1, camera.aspect)
+  const dir = camera.position.clone().sub(controls.target)
+  if (dir.lengthSq() < 1e-6 || instant) dir.set(0.55, 0.3, 1)
+  dir.normalize()
+  const to = sphere.center.clone().addScaledVector(dir, Math.max(dist, 0.05))
+  camera.near = Math.max(dist / 200, 0.001); camera.far = dist * 50; camera.updateProjectionMatrix()
+  controls.maxDistance = dist * 6
+  tween?.done()
+  if (instant) { camera.position.copy(to); controls.target.copy(sphere.center); tween = null; return Promise.resolve() }
+  return new Promise((done) => { tween = { fp: camera.position.clone(), tp: to, ft: controls.target.clone(), tt: sphere.center.clone(), t: 0, done } })
+}
+function partBox(id) { const x = state.rig.byId.get(id); return x ? new THREE.Box3().setFromObject(x.node) : null }
+function homeBox() { return new THREE.Box3().setFromObject(state.rig.root) }
+
+async function openLevel(id, { from, via } = {}) {
+  if (!LEVELS[id]) return
+  if (state.rig) { scene.remove(state.rig.root) }
+  state.rig = buildLevel(id); state.level = state.rig; scene.add(state.rig.root)
+  Object.assign(state, { selected: null, hidden: new Set(), plucks: {}, explode: 0, peel: 0 })
+  $('explode').value = 0; $('peel').value = 0; $('peel').max = maxLayer()
+  applyExplode(); applyLook(); renderUI()
+  const home = homeBox()
+  if (from === 'inside') { const s = home.getBoundingSphere(new THREE.Sphere()); flyTo(new THREE.Box3().setFromCenterAndSize(s.center, new THREE.Vector3().setScalar(s.radius * 0.25)), true); await flyTo(home) }
+  else await flyTo(home, true)
+  if (via) select(via)
+}
+
+async function enter(partId) {
+  const p = state.rig.byId.get(partId)?.p
+  if (!p?.drill || !LEVELS[p.drill] || state.busy) return
+  state.busy = true
+  await flyTo(partBox(partId), false, 0.6)
+  $('fade').classList.add('on'); await new Promise((r) => setTimeout(r, 350))
+  state.path.push(p.drill)
+  await Promise.all([openLevel(p.drill, { from: 'inside' }), new Promise((r) => setTimeout(r, 50)).then(() => $('fade').classList.remove('on'))])
+  state.busy = false
+}
+
+async function goTo(index) {
+  if (index >= state.path.length - 1 || state.busy) return
+  state.busy = true
+  const child = state.path[index + 1]
+  state.path = state.path.slice(0, index + 1)
+  $('fade').classList.add('on'); await new Promise((r) => setTimeout(r, 300))
+  const target = state.path[state.path.length - 1]
+  const via = LEVELS[target].parts.find((p) => p.drill === child)?.id
+  await openLevel(target, { via }); $('fade').classList.remove('on')
+  state.busy = false
+}
+
+function select(id, focus) {
+  state.selected = id; applyLook(); renderUI()
+  if (id && focus) flyTo(partBox(id))
+}
+
+function renderUI() {
+  const L = state.level.L
+  $('title').textContent = APP_TITLE
+  $('scale').textContent = L.scale ?? ''
+  $('crumbs').innerHTML = state.path.map((id, i) => `<span data-i="${i}">${LEVELS[id].title}</span>`).join('<i>›</i>')
+  $('crumbs').querySelectorAll('span').forEach((el) => (el.onclick = () => goTo(+el.dataset.i)))
+  const q = $('search').value.trim().toLowerCase()
+  $('left').innerHTML = '<h2>Layers</h2>' + L.groups.map((g) => {
+    const items = L.parts.filter((p) => p.group === g.id && (!q || p.name.toLowerCase().includes(q)))
+    return `<div class="layer ${state.hidden.has(g.id) ? 'off' : ''}" data-g="${g.id}"><span class="dot" style="background:${g.color}"></span>${g.name}<span class="n">${L.parts.filter((p) => p.group === g.id).length}</span></div>` +
+      items.map((p) => `<div class="part ${state.selected === p.id ? 'sel' : ''}" data-p="${p.id}">${p.name}${p.drill && LEVELS[p.drill] ? '<span class="badge">inside</span>' : ''}</div>`).join('')
+  }).join('')
+  $('left').querySelectorAll('.layer').forEach((el) => (el.onclick = () => { const g = el.dataset.g; state.hidden.has(g) ? state.hidden.delete(g) : state.hidden.add(g); applyLook(); renderUI() }))
+  $('left').querySelectorAll('.part').forEach((el) => (el.onclick = () => select(el.dataset.p, true)))
+  const p = L.parts.find((x) => x.id === state.selected)
+  if (!p) { $('right').innerHTML = `<h2>Details</h2><p class="empty">Click a part to read about it. Drag to rotate, scroll to zoom, double-click to fly to a part or go inside it. Drag a selected part to pull it out.</p>`; return }
+  const g = L.groups.find((x) => x.id === p.group)
+  $('right').innerHTML = `<h2>Details</h2><div class="grp">${g?.name ?? ''}</div><h3>${p.name}</h3><p>${p.description ?? ''}</p>${p.facts?.length ? `<ul>${p.facts.map((f) => `<li>${f}</li>`).join('')}</ul>` : ''}` +
+    (p.drill && LEVELS[p.drill] ? `<button class="btn primary" id="go">Go inside ${LEVELS[p.drill].title}</button>` : '') +
+    (state.plucks[p.id] ? '<button class="btn" id="back">Put back</button>' : '') + '<button class="btn" id="clear">Clear selection</button>'
+  $('go') && ($('go').onclick = () => enter(p.id))
+  $('back') && ($('back').onclick = () => { delete state.plucks[p.id]; applyExplode(); renderUI() })
+  $('clear').onclick = () => select(null)
+}
+
+$('explode').oninput = (e) => { state.explode = +e.target.value; applyExplode() }
+$('peel').oninput = (e) => { state.peel = +e.target.value; $('peelLabel').textContent = state.peel ? `Peeled ${state.peel}` : 'All layers'; applyLook() }
+$('search').oninput = () => renderUI()
+
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2()
+function hit(e) {
+  const r = renderer.domElement.getBoundingClientRect()
+  ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1)
+  ray.setFromCamera(ndc, camera)
+  const hits = ray.intersectObject(state.rig.root, true).filter((h) => h.object.visible && h.object.userData.part)
+  return hits.find((h) => h.object.userData.part === state.selected) ?? hits[0] ?? null
+}
+let drag = null, down = null
+renderer.domElement.addEventListener('pointerdown', (e) => {
+  down = { x: e.clientX, y: e.clientY }
+  const h = hit(e)
+  if (h && h.object.userData.part === state.selected) {
+    controls.enabled = false
+    const plane = new THREE.Plane().setFromNormalAndCoplanarPoint(camera.getWorldDirection(new THREE.Vector3()).negate(), h.point)
+    drag = { id: state.selected, plane, start: h.point.clone(), base: (state.plucks[state.selected] ?? new THREE.Vector3()).clone() }
+    renderer.domElement.setPointerCapture(e.pointerId)
+  }
+})
+renderer.domElement.addEventListener('pointermove', (e) => {
+  if (drag) {
+    const r = renderer.domElement.getBoundingClientRect()
+    ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1)
+    ray.setFromCamera(ndc, camera)
+    const p = new THREE.Vector3()
+    if (ray.ray.intersectPlane(drag.plane, p)) { state.plucks[drag.id] = drag.base.clone().add(p.sub(drag.start).divide(state.rig.root.scale)); applyExplode() }
+    return
+  }
+  const h = hit(e), tip = $('hover')
+  if (h) { const p = state.rig.byId.get(h.object.userData.part).p; const r = stage.getBoundingClientRect(); tip.style.display = 'block'; tip.textContent = p.name; tip.style.left = `${e.clientX - r.left + 12}px`; tip.style.top = `${e.clientY - r.top + 12}px` }
+  else tip.style.display = 'none'
+  renderer.domElement.style.cursor = h ? 'pointer' : ''
+})
+renderer.domElement.addEventListener('pointerup', (e) => {
+  const moved = down && Math.hypot(e.clientX - down.x, e.clientY - down.y) > 4
+  if (drag) { drag = null; controls.enabled = true; renderUI(); if (moved) return }
+  if (!moved) { const h = hit(e); select(h ? h.object.userData.part : null) }
+})
+renderer.domElement.addEventListener('dblclick', (e) => {
+  const h = hit(e); if (!h) return
+  const p = state.rig.byId.get(h.object.userData.part).p
+  p.drill && LEVELS[p.drill] ? enter(p.id) : select(p.id, true)
+})
+
+function resize() { const r = stage.getBoundingClientRect(); renderer.setSize(r.width, r.height, false); camera.aspect = r.width / r.height; camera.updateProjectionMatrix() }
+new ResizeObserver(resize).observe(stage)
+const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2)
+let last = performance.now()
+renderer.setAnimationLoop((now) => {
+  const dt = Math.min(0.05, (now - last) / 1000); last = now
+  if (tween) {
+    tween.t = Math.min(1, tween.t + dt / 0.85); const k = ease(tween.t)
+    camera.position.lerpVectors(tween.fp, tween.tp, k); controls.target.lerpVectors(tween.ft, tween.tt, k)
+    if (tween.t >= 1) { const d = tween.done; tween = null; d() }
+  }
+  controls.update(); renderer.render(scene, camera)
+})
+resize()
+openLevel(ROOT)
+</script>
+</body>
+</html>

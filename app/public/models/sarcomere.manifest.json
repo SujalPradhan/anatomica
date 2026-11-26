@@ -1,0 +1,318 @@
+{
+ "subject": "sarcomere",
+ "parentLevel": "myocyte",
+ "scale": "Sarcomere, about 2 \u00b5m long",
+ "title": "Sarcomere",
+ "model": "/models/sarcomere.glb",
+ "units": "meters",
+ "up": "y",
+ "attribution": "Procedural model by Anatomica, based on OpenStax Anatomy and Physiology 2e (CC BY 4.0)",
+ "groups": [
+  {
+   "id": "zdisc",
+   "name": "Z-discs",
+   "color": "#ff4fa3",
+   "description": "The dense protein discs at each end of a sarcomere. They anchor the thin filaments and mark the boundary between one sarcomere and the next."
+  },
+  {
+   "id": "thin",
+   "name": "Thin filament",
+   "color": "#3d9bff",
+   "description": "Actin, with tropomyosin and troponin on it. Thin filaments are anchored to the Z-discs and extend toward the centre of the sarcomere."
+  },
+  {
+   "id": "thick",
+   "name": "Thick filament",
+   "color": "#ff5a4a",
+   "description": "Bundles of myosin molecules. Their tails form the shaft and their heads stick out and bind to actin. The thick filaments are held together at the M-line."
+  },
+  {
+   "id": "titin",
+   "name": "Titin",
+   "color": "#9dff3d",
+   "description": "A giant elastic protein that runs from the Z-disc to the M-line and helps keep the thick filaments centred in the sarcomere."
+  },
+  {
+   "id": "bands",
+   "name": "Bands and zones",
+   "color": "#ffb02e",
+   "description": "Faint markers for the regions seen in a striated muscle: the A band, the I band and the H zone."
+  }
+ ],
+ "parts": [
+  {
+   "id": "z-disc-left",
+   "mesh": "z-disc-left",
+   "name": "Z-disc (left)",
+   "group": "zdisc",
+   "parent": null,
+   "description": "The Z-disc at the left end of the sarcomere. Thin filaments are anchored to it, and it separates this sarcomere from its neighbour.",
+   "facts": [
+    "Marks the boundary of the sarcomere",
+    "Anchors the thin filaments"
+   ],
+   "center": [
+    -1.16505,
+    0.72233,
+    -0.0
+   ],
+   "explode": [
+    -0.466,
+    0.0,
+    -0.0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "z-disc-right",
+   "mesh": "z-disc-right",
+   "name": "Z-disc (right)",
+   "group": "zdisc",
+   "parent": null,
+   "description": "The Z-disc at the right end of the sarcomere. Thin filaments are anchored to it, and it separates this sarcomere from its neighbour.",
+   "facts": [
+    "Marks the boundary of the sarcomere",
+    "Anchors the thin filaments"
+   ],
+   "center": [
+    1.16505,
+    0.72233,
+    -0.0
+   ],
+   "explode": [
+    0.466,
+    0.0,
+    -0.0
+   ],
+   "layer": 3
+  },
+  {
+   "id": "thick-filaments",
+   "mesh": "thick-filaments",
+   "name": "Thick filaments (myosin tails)",
+   "group": "thick",
+   "parent": null,
+   "description": "The shafts of the thick filaments, formed by the tails of many myosin molecules. They lie in the centre of the sarcomere and make up the A band.",
+   "facts": [
+    "Made of myosin",
+    "Held in place at the M-line"
+   ],
+   "center": [
+    0.0,
+    0.72233,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "myosin-heads",
+   "mesh": "myosin-heads",
+   "name": "Myosin heads",
+   "group": "thick",
+   "parent": "thick-filaments",
+   "description": "The heads of the myosin molecules, which project from the thick filament. They bind to actin, pivot, and pull the thin filaments toward the centre of the sarcomere.",
+   "facts": [
+    "Use ATP to power each pull",
+    "Bind to actin to form cross-bridges"
+   ],
+   "center": [
+    0.0,
+    0.72233,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.932,
+    -0.0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "m-line",
+   "mesh": "m-line",
+   "name": "M-line",
+   "group": "thick",
+   "parent": null,
+   "description": "The middle of the sarcomere, where proteins link neighbouring thick filaments and hold them in an orderly lattice.",
+   "facts": [
+    "Located at the centre of the sarcomere"
+   ],
+   "center": [
+    0.0,
+    0.72233,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "actin",
+   "mesh": "actin",
+   "name": "Actin (thin filaments)",
+   "group": "thin",
+   "parent": null,
+   "description": "The main protein of the thin filaments. Actin monomers form two strands twisted into a helix, and each monomer has a binding site for a myosin head.",
+   "facts": [
+    "Anchored to the Z-disc",
+    "Slides toward the centre of the sarcomere during contraction"
+   ],
+   "center": [
+    0.0,
+    0.72199,
+    -0.00014
+   ],
+   "explode": [
+    0.0,
+    0.5825,
+    -1.165
+   ],
+   "layer": 1
+  },
+  {
+   "id": "tropomyosin",
+   "mesh": "tropomyosin",
+   "name": "Tropomyosin",
+   "group": "thin",
+   "parent": "actin",
+   "description": "A rope-like protein that winds along the groove of the actin helix. At rest it covers the myosin-binding sites on actin.",
+   "facts": [
+    "Blocks the binding sites when the muscle is relaxed"
+   ],
+   "center": [
+    0.0,
+    0.72232,
+    -1e-05
+   ],
+   "explode": [
+    0.0,
+    1.3398,
+    -1.165
+   ],
+   "layer": 2
+  },
+  {
+   "id": "troponin",
+   "mesh": "troponin",
+   "name": "Troponin",
+   "group": "thin",
+   "parent": "actin",
+   "description": "A small protein complex attached to tropomyosin. When it binds calcium ions, tropomyosin shifts and the myosin-binding sites on actin are exposed.",
+   "facts": [
+    "Binds calcium ions",
+    "Acts as the calcium switch for contraction"
+   ],
+   "center": [
+    0.0,
+    0.71986,
+    0.0
+   ],
+   "explode": [
+    0.0,
+    2.0971,
+    -1.165
+   ],
+   "layer": 2
+  },
+  {
+   "id": "titin",
+   "mesh": "titin",
+   "name": "Titin",
+   "group": "titin",
+   "parent": null,
+   "description": "A very large, elastic protein that stretches from the Z-disc to the M-line. It keeps the thick filaments centred and helps the sarcomere recoil after it is stretched.",
+   "facts": [
+    "Spans from Z-disc to M-line",
+    "Provides elasticity"
+   ],
+   "center": [
+    -4e-05,
+    0.7238,
+    -0.00152
+   ],
+   "explode": [
+    0.0,
+    0.3495,
+    1.165
+   ],
+   "layer": 1
+  },
+  {
+   "id": "a-band",
+   "mesh": "a-band",
+   "name": "A band",
+   "group": "bands",
+   "parent": null,
+   "description": "The dark band that covers the full length of the thick filaments, including where thin filaments overlap them. It stays the same length when the muscle contracts.",
+   "facts": [
+    "Contains thick filaments",
+    "Stays the same length during contraction"
+   ],
+   "center": [
+    0.0,
+    0.72233,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "layer": 4
+  },
+  {
+   "id": "i-band",
+   "mesh": "i-band",
+   "name": "I band",
+   "group": "bands",
+   "parent": null,
+   "description": "The lighter band that contains only thin filaments. It runs across each Z-disc and gets narrower when the sarcomere shortens.",
+   "facts": [
+    "Contains only thin filaments",
+    "Shortens during contraction"
+   ],
+   "center": [
+    0.0,
+    0.72233,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "layer": 4
+  },
+  {
+   "id": "h-zone",
+   "mesh": "h-zone",
+   "name": "H zone",
+   "group": "bands",
+   "parent": null,
+   "description": "The central part of the A band, where there are only thick filaments and no thin filaments. It narrows or disappears when the sarcomere shortens.",
+   "facts": [
+    "Contains only thick filaments",
+    "Narrows during contraction"
+   ],
+   "center": [
+    0.0,
+    0.72233,
+    -0.0
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "layer": 4
+  }
+ ]
+}

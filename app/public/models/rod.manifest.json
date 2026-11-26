@@ -1,0 +1,401 @@
+{
+ "subject": "rod",
+ "parentLevel": "retina",
+ "scale": "About 2 \u00b5m wide and 100 \u00b5m long",
+ "title": "Rod photoreceptor",
+ "model": "/models/rod.glb",
+ "units": "meters",
+ "up": "y",
+ "attribution": "Procedural model by Anatomica, based on OpenStax Anatomy and Physiology 2e (CC BY 4.0)",
+ "groups": [
+  {
+   "id": "outer-segment",
+   "name": "Outer segment",
+   "color": "#4d9bff",
+   "description": "The light-sensing end of the rod. Stacked membrane discs packed with the visual pigment rhodopsin sit inside the plasma membrane. In the retina this end points away from the incoming light, towards the pigmented epithelium."
+  },
+  {
+   "id": "connecting-cilium",
+   "name": "Connecting cilium",
+   "color": "#ffe14d",
+   "description": "A thin bridge that links the outer segment to the inner segment. Proteins made in the inner segment travel through it to the outer segment."
+  },
+  {
+   "id": "inner-segment",
+   "name": "Inner segment",
+   "color": "#ff8a3d",
+   "description": "The metabolic part of the rod. The ellipsoid is packed with mitochondria that supply the energy the cell needs, and the myoid region holds the Golgi apparatus and endoplasmic reticulum that make and sort proteins."
+  },
+  {
+   "id": "cell-body",
+   "name": "Cell body",
+   "color": "#9b7bff",
+   "description": "The part of the rod that holds the nucleus. In the retina, the nuclei of rods and cones together form the outer nuclear layer."
+  },
+  {
+   "id": "synaptic",
+   "name": "Axon and synaptic terminal",
+   "color": "#4cd8ff",
+   "description": "A short axon carries signals to the rod spherule, the synaptic terminal where the rod passes its signal on to bipolar and horizontal cells. Glutamate is released from synaptic vesicles here."
+  }
+ ],
+ "parts": [
+  {
+   "id": "os-plasma-membrane",
+   "mesh": "Outer segment membrane",
+   "name": "Outer segment membrane",
+   "group": "outer-segment",
+   "parent": null,
+   "description": "The plasma membrane that encloses the outer segment. It is shown cut open so the discs inside are visible.",
+   "facts": [
+    "Encloses the stack of discs",
+    "Separate from the disc membranes"
+   ],
+   "center": [
+    0.0,
+    0.46,
+    -0.0
+   ],
+   "explode": [
+    0.6,
+    0.0,
+    0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "os-discs",
+   "mesh": "Outer segment discs",
+   "name": "Outer segment discs",
+   "group": "outer-segment",
+   "parent": "os-plasma-membrane",
+   "description": "Flattened membrane discs stacked inside the outer segment, about 30 to 40 of them shown here. Their membranes are crowded with rhodopsin, which gives a large surface for catching light.",
+   "facts": [
+    "Real rods hold many hundreds of discs",
+    "New discs form at the base and old ones are shed at the tip"
+   ],
+   "center": [
+    0.0,
+    0.4155,
+    -0.0
+   ],
+   "explode": [
+    0,
+    0.0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "exposed-disc",
+   "mesh": "Exposed disc",
+   "name": "Exposed disc",
+   "group": "outer-segment",
+   "parent": "os-discs",
+   "description": "One disc drawn tilted out of the stack so its face can be seen. Its membrane carries the rhodopsin molecules.",
+   "facts": [
+    "Shown tilted for clarity only"
+   ],
+   "center": [
+    0.045,
+    0.5,
+    0.045
+   ],
+   "explode": [
+    -0.3,
+    0.0,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "rhodopsin",
+   "mesh": "Rhodopsin",
+   "name": "Rhodopsin",
+   "group": "outer-segment",
+   "parent": "exposed-disc",
+   "description": "Rhodopsin molecules embedded in a disc membrane. Each one is a protein bound to retinal, a molecule made from vitamin A. When a photon is absorbed, retinal changes shape and starts the signal that is passed on in the rod.",
+   "facts": [
+    "Rhodopsin is the visual pigment of rods",
+    "Retinal is made from vitamin A",
+    "Shown larger than true scale"
+   ],
+   "center": [
+    0.05823,
+    0.52381,
+    0.05808
+   ],
+   "explode": [
+    -0.3,
+    0.0,
+    0
+   ],
+   "layer": 1
+  },
+  {
+   "id": "connecting-cilium",
+   "mesh": "Connecting cilium",
+   "name": "Connecting cilium",
+   "group": "connecting-cilium",
+   "parent": null,
+   "description": "A narrow cilium joining the outer segment to the inner segment. It is the only direct link between them.",
+   "facts": [
+    "Proteins for the outer segment pass through it"
+   ],
+   "center": [
+    0.0,
+    0.92,
+    -0.0
+   ],
+   "explode": [
+    0.3,
+    0.22,
+    0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "cilium-microtubules",
+   "mesh": "Cilium microtubules",
+   "name": "Cilium microtubules",
+   "group": "connecting-cilium",
+   "parent": "connecting-cilium",
+   "description": "Nine pairs of microtubules run along the connecting cilium. This is the structural core of the cilium.",
+   "facts": [
+    "Nine microtubule pairs in a ring"
+   ],
+   "center": [
+    0.0009,
+    0.9,
+    -0.0
+   ],
+   "explode": [
+    0,
+    0.22,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "is-plasma-membrane",
+   "mesh": "Inner segment membrane",
+   "name": "Inner segment membrane",
+   "group": "inner-segment",
+   "parent": null,
+   "description": "The plasma membrane around the inner segment. It is shown cut open to reveal the organelles inside.",
+   "facts": [
+    "Continuous with the rest of the cell membrane"
+   ],
+   "center": [
+    0.0,
+    1.29,
+    -0.0
+   ],
+   "explode": [
+    0.6,
+    0.44,
+    0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "mitochondria",
+   "mesh": "Mitochondria",
+   "name": "Mitochondria",
+   "group": "inner-segment",
+   "parent": "is-plasma-membrane",
+   "description": "Mitochondria packed into the ellipsoid of the inner segment. They produce the ATP that keeps the rod working.",
+   "facts": [
+    "Rods use a lot of energy",
+    "ATP is made by cell respiration"
+   ],
+   "center": [
+    7e-05,
+    1.29656,
+    7e-05
+   ],
+   "explode": [
+    0,
+    0.44,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "golgi-apparatus",
+   "mesh": "Golgi apparatus",
+   "name": "Golgi apparatus",
+   "group": "inner-segment",
+   "parent": "is-plasma-membrane",
+   "description": "A stack of flattened sacs in the myoid region. It modifies and sorts proteins on their way to the membrane and the outer segment.",
+   "facts": [
+    "Receives proteins from the endoplasmic reticulum"
+   ],
+   "center": [
+    0.03,
+    1.74,
+    0.03571
+   ],
+   "explode": [
+    0,
+    0.66,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "endoplasmic-reticulum",
+   "mesh": "Endoplasmic reticulum",
+   "name": "Endoplasmic reticulum",
+   "group": "inner-segment",
+   "parent": "is-plasma-membrane",
+   "description": "A network of membrane tubes in the myoid region, where the cell makes proteins and lipids, including the opsin protein of rhodopsin.",
+   "facts": [
+    "Continuous with the nuclear envelope"
+   ],
+   "center": [
+    0.00113,
+    1.74968,
+    -0.00176
+   ],
+   "explode": [
+    0,
+    0.66,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "cell-body-membrane",
+   "mesh": "Cell body membrane",
+   "name": "Cell body membrane",
+   "group": "cell-body",
+   "parent": null,
+   "description": "The plasma membrane around the myoid and nucleus region of the cell body. It is shown cut open.",
+   "facts": [
+    "Continuous with the membranes of the inner segment and axon"
+   ],
+   "center": [
+    0.0,
+    1.99,
+    -0.0
+   ],
+   "explode": [
+    0.6,
+    0.84,
+    0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "nucleus",
+   "mesh": "Nucleus",
+   "name": "Nucleus",
+   "group": "cell-body",
+   "parent": "cell-body-membrane",
+   "description": "The nucleus of the rod, holding its DNA. It is part of the outer nuclear layer of the retina.",
+   "facts": [
+    "Rod nuclei lie in the outer nuclear layer"
+   ],
+   "center": [
+    -0.00307,
+    2.09794,
+    -0.00048
+   ],
+   "explode": [
+    0,
+    0.84,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "axon",
+   "mesh": "Axon",
+   "name": "Axon",
+   "group": "synaptic",
+   "parent": null,
+   "description": "A thin extension that carries the rod signal from the cell body to the synaptic terminal.",
+   "facts": [
+    "Very short in rods"
+   ],
+   "center": [
+    0.00185,
+    2.45987,
+    -0.00185
+   ],
+   "explode": [
+    0,
+    1.04,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "spherule",
+   "mesh": "Spherule",
+   "name": "Spherule",
+   "group": "synaptic",
+   "parent": null,
+   "description": "The rod synaptic terminal, called a spherule. It releases the neurotransmitter glutamate onto bipolar and horizontal cells.",
+   "facts": [
+    "Glutamate release is highest in darkness"
+   ],
+   "center": [
+    0.00022,
+    2.69983,
+    -0.00031
+   ],
+   "explode": [
+    0.6,
+    1.24,
+    0
+   ],
+   "layer": 2
+  },
+  {
+   "id": "synaptic-ribbon",
+   "mesh": "Synaptic ribbon",
+   "name": "Synaptic ribbon",
+   "group": "synaptic",
+   "parent": "spherule",
+   "description": "A ribbon-shaped protein structure in the terminal that holds synaptic vesicles close to the release site. Ribbon synapses allow release to be continuous and finely graded.",
+   "facts": [
+    "Found in photoreceptors and bipolar cells"
+   ],
+   "center": [
+    0.0,
+    2.6675,
+    -0.0
+   ],
+   "explode": [
+    0,
+    1.24,
+    0
+   ],
+   "layer": 0
+  },
+  {
+   "id": "synaptic-vesicles",
+   "mesh": "Synaptic vesicles",
+   "name": "Synaptic vesicles",
+   "group": "synaptic",
+   "parent": "spherule",
+   "description": "Small membrane sacs filled with glutamate. Some line up along the ribbon, ready to be released.",
+   "facts": [
+    "Contain the neurotransmitter glutamate"
+   ],
+   "center": [
+    0.0,
+    2.69563,
+    -0.00125
+   ],
+   "explode": [
+    0,
+    1.24,
+    0
+   ],
+   "layer": 0
+  }
+ ]
+}
