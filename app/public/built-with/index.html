@@ -25,6 +25,10 @@ a { color:var(--accent-ink); }
 .side a:hover { background:#f3f5f9; }
 .side a.on { background:var(--tint); color:var(--accent-ink); }
 
+.sites { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 14px; }
+.sites a { text-decoration:none; color:var(--body); background:var(--panel); border:1px solid var(--line); border-radius:999px; padding:4px 12px; font-size:13px; font-weight:500; }
+.sites a:hover { color:var(--accent-ink); }
+.sites a.on { background:var(--tint); color:var(--accent-ink); border-color:transparent; }
 main h1 { font-size:28px; line-height:1.2; margin:4px 0 6px; letter-spacing:-.01em; }
 main .intro { color:var(--body); margin:0 0 8px; max-width:720px; }
 main h2 { font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:32px 2px 12px; }
@@ -86,6 +90,7 @@ code { background:#f3f5f9; border-radius:6px; padding:1px 6px; font-size:13px; }
   </nav>
 
   <main>
+    <nav class="sites"><a href="/">Anatomica app</a><a class="on" href="/built-with/">Built with the skill</a><a href="https://sujalpradhan.github.io/anatomica-videos/">Video Lab</a><a href="https://github.com/SujalPradhan/anatomica">GitHub</a></nav>
     <h1>Built with Exploded Explorer</h1>
     <p class="intro">Where the exploded-explorer skill has been used, and what each model built with it. Every output is a single web page you can explode, peel and go inside, level by level.</p>
 
